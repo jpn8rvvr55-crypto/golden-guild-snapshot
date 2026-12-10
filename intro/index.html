@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#0b1424">
+<title>Golden Guild · Built to Move Up</title>
+<link rel="stylesheet" href="intro.css">
+</head>
+<body class="ggi">
+<main id="splash" class="ggi-splash" aria-labelledby="ggi-title">
+  <div class="ggi-glow" aria-hidden="true"></div>
+  <div class="ggi-ice" aria-hidden="true"></div>
+  <div class="ggi-inner">
+    <!-- Shows the logo currently selected in the map's logo study (owner-uploaded files, unmodified). -->
+    <div class="ggi-logo-slot"><img id="ggi-logo" src="../assets/brand/gghl-logo-1-crown-shield.jpg" alt="Golden Guild Hockey League logo"></div>
+    <p class="ggi-kicker"><span>Golden Guild</span></p>
+    <h1 id="ggi-title" class="ggi-word" aria-label="Golden Guild: Built to Move Up">
+      <span class="ggi-word-line" aria-hidden="true">Built to</span>
+      <span class="ggi-word-line ggi-word-gold" aria-hidden="true">Move Up</span>
+    </h1>
+    <div class="ggi-rule" aria-hidden="true"></div>
+    <p class="ggi-tag"><span>Start here.</span> <span>Grow here.</span> <span>Move up.</span></p>
+    <button id="enter" class="ggi-enter" type="button">
+      <span class="ggi-enter-label">Enter</span>
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <a class="ggi-quiet" href="../map/">Skip to the market map</a>
+  </div>
+</main>
+
+<section id="film" class="ggi-film" aria-label="Built to Move Up narration video" hidden>
+  <video id="vid" playsinline preload="metadata"></video>
+  <div class="ggi-film-shade" aria-hidden="true"></div>
+  <div class="ggi-film-bar">
+    <button id="unmute" class="ggi-btn ggi-btn-gold" type="button" hidden>Tap for sound</button>
+    <button id="cc" class="ggi-btn" type="button" aria-pressed="false">Captions</button>
+    <button id="skip" class="ggi-btn" type="button">Skip <span aria-hidden="true">›</span></button>
+  </div>
+  <div class="ggi-progress" aria-hidden="true"><i id="prog"></i></div>
+</section>
+
+<div id="wipe" class="ggi-wipe" aria-hidden="true"><span>Market map</span></div>
+<noscript><p class="ggi-noscript">This intro needs JavaScript. <a href="../map/">Open the market map</a>.</p></noscript>
+<script src="config.js"></script>
+<script src="intro.js"></script>
+</body>
+</html>

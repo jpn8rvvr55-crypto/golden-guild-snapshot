@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#0b1424">
+<title>Golden Guild · Top 100 target markets</title>
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="map.css">
+</head>
+<body class="ggm">
+<header class="ggm-head">
+  <span class="ggm-logo-slot"><img id="hdr-logo" class="ggm-logo-img" src="../assets/brand/gghl-logo-1-crown-shield.jpg" alt="Golden Guild Hockey League logo 1"></span>
+  <a class="ggm-back" href="../">‹ Back to snapshot</a>
+</header>
+
+<main>
+<section class="ggm-hero" aria-labelledby="ggm-h1">
+  <p class="ggm-kicker">Golden Guild expansion screen</p>
+  <h1 id="ggm-h1">Top 100 target markets</h1>
+  <p class="ggm-lede">The top 100 overall ranks from the expansion scoring system, pinned across the lower 48. Tap any star or pin for its scores.</p>
+  <div class="ggm-study" aria-labelledby="ggm-study-h">
+    <p id="ggm-study-h" class="ggm-study-h">Logo study <span>· comparison only, owner-uploaded files shown unmodified</span></p>
+    <div class="ggm-tabs" role="tablist" aria-label="Logo study" id="logo-tabs"></div>
+    <div class="ggm-pal" id="logo-pal" aria-label="Palette sampled from the selected logo"></div>
+  </div>
+</section>
+
+<section class="ggm-mapwrap" aria-label="3D market map">
+  <div id="map" class="ggm-map" role="region" aria-label="Map of the top 100 markets"></div>
+  <div class="ggm-brand"><img id="map-logo" class="ggm-logo-img" src="../assets/brand/gghl-logo-1-crown-shield.jpg" alt=""></div>
+  <div class="ggm-ctrl" role="group" aria-label="Map controls">
+    <button type="button" class="ggm-cbtn" id="zin" aria-label="Zoom in">+</button>
+    <button type="button" class="ggm-cbtn" id="zout" aria-label="Zoom out">−</button>
+    <button type="button" class="ggm-cbtn ggm-cbtn-txt" id="reset" aria-label="Reset view">Reset</button>
+  </div>
+  <button type="button" id="lock" class="ggm-lock" aria-pressed="false">Tap to explore the map</button>
+  <div id="ggm-loading" class="ggm-loading" aria-hidden="true"></div>
+</section>
+
+<section class="ggm-legend" aria-labelledby="ggm-legend-h">
+  <h2 id="ggm-legend-h" class="ggm-h2">Legend</h2>
+  <div class="ggm-chips" role="group" aria-label="Show or hide a category">
+    <button type="button" class="ggm-chip" data-cat="hockey" aria-pressed="true"><i class="ggm-sw ggm-sw-hockey"></i>Top 10 hockey</button>
+    <button type="button" class="ggm-chip" data-cat="basketball" aria-pressed="true"><i class="ggm-sw ggm-sw-basketball"></i>Top 10 basketball</button>
+    <button type="button" class="ggm-chip" data-cat="dual" aria-pressed="true"><i class="ggm-sw ggm-sw-dual"></i>Top 10 dual-sport</button>
+    <button type="button" class="ggm-chip" data-cat="pin" aria-pressed="true"><i class="ggm-sw ggm-sw-pin"></i>Other top-100 markets</button>
+  </div>
+  <details class="ggm-how">
+    <summary>How the stars are chosen</summary>
+    <p>Rank is the overall Expansion Score rank. Sport categories come from the scoring system's facility check of each market's arenas (1,000-seat minimum):</p>
+    <ul>
+      <li><b>Dual-sport</b>: both a rink and a court pass the check.</li>
+      <li><b>Hockey</b>: a rink passes; no court is documented as passing.</li>
+      <li><b>Basketball</b>: a court passes; no qualifying rink (the basketball-only track).</li>
+    </ul>
+    <p>Each category's star goes to its ten best-ranked markets. Markets with no rink or court documented yet show as neutral pins. Ties share a rank.</p>
+  </details>
+  <p class="ggm-src" id="ggm-src"></p>
+</section>
+
+<section class="ggm-stars" aria-labelledby="ggm-stars-h">
+  <h2 id="ggm-stars-h" class="ggm-h2">The 30 star markets</h2>
+  <div id="starlists" class="ggm-starlists"></div>
+</section>
+
+<section class="ggm-road" id="roadmap" aria-labelledby="ggm-road-h">
+  <p class="ggm-kicker">Roadmap</p>
+  <h2 id="ggm-road-h" class="ggm-h2 ggm-h2-big">From onboarding to double-A</h2>
+  <p class="ggm-lede" id="road-intro"></p>
+  <ol id="stages" class="ggm-stages"></ol>
+</section>
+</main>
+
+<aside id="card" class="ggm-card" role="dialog" aria-modal="false" aria-labelledby="card-title" hidden>
+  <button type="button" class="ggm-x" id="card-x" aria-label="Close">×</button>
+  <div id="card-body"></div>
+</aside>
+
+<footer class="ggm-foot"><a class="ggm-back" href="../">‹ Back to snapshot</a> <a class="ggm-back" href="../intro/">Replay intro</a>
+  <p>Screening model, not a forecast. Map: US Census Bureau state boundaries. Rendered with MapLibre GL JS.</p></footer>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="data/markets.js"></script>
+<script src="data/roadmap.js"></script>
+<script src="data/logos.js"></script>
+<script src="map.js"></script>
+</body>
+</html>

@@ -1,0 +1,517 @@
+{
+ "Madison, Wisconsin": {
+  "lat": 43.07469,
+  "lon": -89.3841663,
+  "display": "Madison, Dane County, Wisconsin, United States"
+ },
+ "Columbia, South Carolina": {
+  "lat": 34.000754,
+  "lon": -81.0352313,
+  "display": "Columbia, Richland County, South Carolina, United States"
+ },
+ "Orlando, Florida": {
+  "lat": 28.5421218,
+  "lon": -81.379045,
+  "display": "Orlando, Orange County, Florida, United States"
+ },
+ "Provo, Utah": {
+  "lat": 40.2337289,
+  "lon": -111.6587085,
+  "display": "Provo, Utah County, Utah, United States"
+ },
+ "Raleigh, North Carolina": {
+  "lat": 35.7803977,
+  "lon": -78.6390989,
+  "display": "Raleigh, Wake County, North Carolina, United States"
+ },
+ "Orem, Utah": {
+  "lat": 40.2981599,
+  "lon": -111.6944313,
+  "display": "Orem, Utah County, Utah, United States"
+ },
+ "Omaha, Nebraska": {
+  "lat": 41.2587459,
+  "lon": -95.9383758,
+  "display": "Omaha, Douglas County, Nebraska, United States"
+ },
+ "Columbus, Ohio": {
+  "lat": 39.9622601,
+  "lon": -83.0007065,
+  "display": "Columbus, Franklin County, Ohio, United States"
+ },
+ "Louisville, Kentucky": {
+  "lat": 38.2542376,
+  "lon": -85.759407,
+  "display": "Louisville, Jefferson County, Kentucky, United States"
+ },
+ "Austin, Texas": {
+  "lat": 30.2649261,
+  "lon": -97.7474086,
+  "display": "Austin, Travis County, Texas, United States"
+ },
+ "New Haven, Connecticut": {
+  "lat": 41.3082138,
+  "lon": -72.9250518,
+  "display": "New Haven, South Central Connecticut Planning Region, Connecticut, United States"
+ },
+ "Knoxville, Tennessee": {
+  "lat": 35.9603948,
+  "lon": -83.9210261,
+  "display": "Knoxville, Knox County, East Tennessee, Tennessee, United States"
+ },
+ "Springfield, Missouri": {
+  "lat": 37.2081729,
+  "lon": -93.2922715,
+  "display": "Springfield, Greene County, Missouri, United States"
+ },
+ "East Lansing, Michigan": {
+  "lat": 42.7320307,
+  "lon": -84.4721678,
+  "display": "East Lansing, Ingham County, Michigan, United States"
+ },
+ "Providence, Rhode Island": {
+  "lat": 41.8239891,
+  "lon": -71.4128343,
+  "display": "Providence, Providence County, Rhode Island, United States"
+ },
+ "Richmond, Virginia": {
+  "lat": 37.5385087,
+  "lon": -77.43428,
+  "display": "Richmond, Virginia, United States"
+ },
+ "Gainesville, Florida": {
+  "lat": 29.6519684,
+  "lon": -82.3249846,
+  "display": "Gainesville, Alachua County, Florida, United States"
+ },
+ "Baton Rouge, Louisiana": {
+  "lat": 30.4494155,
+  "lon": -91.1869659,
+  "display": "Baton Rouge, East Baton Rouge Parish, Louisiana, United States"
+ },
+ "Syracuse, New York": {
+  "lat": 43.0481221,
+  "lon": -76.1474244,
+  "display": "City of Syracuse, Onondaga County, New York, United States"
+ },
+ "Santa Barbara, California": {
+  "lat": 34.4221319,
+  "lon": -119.702667,
+  "display": "Santa Barbara, Santa Barbara County, California, United States"
+ },
+ "Albany, New York": {
+  "lat": 42.6511674,
+  "lon": -73.754968,
+  "display": "City of Albany, Albany County, New York, United States"
+ },
+ "Ann Arbor, Michigan": {
+  "lat": 42.2813722,
+  "lon": -83.7484616,
+  "display": "Ann Arbor, Washtenaw County, Michigan, United States"
+ },
+ "Fort Myers, Florida": {
+  "lat": 26.640628,
+  "lon": -81.8723084,
+  "display": "Fort Myers, Lee County, Florida, United States"
+ },
+ "Bozeman, Montana": {
+  "lat": 45.6794293,
+  "lon": -111.044047,
+  "display": "Bozeman, Gallatin County, Montana, United States"
+ },
+ "Ogden, Utah": {
+  "lat": 41.2230048,
+  "lon": -111.9738464,
+  "display": "Ogden, Weber County, Utah, United States"
+ },
+ "Chapel Hill, North Carolina": {
+  "lat": 35.9131542,
+  "lon": -79.05578,
+  "display": "Chapel Hill, Orange County, North Carolina, United States"
+ },
+ "Boulder, Colorado": {
+  "lat": 40.0149856,
+  "lon": -105.270545,
+  "display": "Boulder, Boulder County, Colorado, United States"
+ },
+ "Tallahassee, Florida": {
+  "lat": 30.4380832,
+  "lon": -84.2809332,
+  "display": "Tallahassee, Leon County, Florida, United States"
+ },
+ "San Marcos, Texas": {
+  "lat": 29.8826436,
+  "lon": -97.9405828,
+  "display": "San Marcos, Hays County, Texas, 78666, United States"
+ },
+ "Des Moines, Iowa": {
+  "lat": 41.5868654,
+  "lon": -93.6249494,
+  "display": "Des Moines, Polk County, Iowa, United States"
+ },
+ "St. Louis, Missouri": {
+  "lat": 38.6254063,
+  "lon": -90.190009,
+  "display": "Saint Louis, Missouri, United States"
+ },
+ "Tempe, Arizona": {
+  "lat": 33.4255117,
+  "lon": -111.940016,
+  "display": "Tempe, Maricopa County, Arizona, United States"
+ },
+ "Worcester, Massachusetts": {
+  "lat": 42.2625621,
+  "lon": -71.8018877,
+  "display": "Worcester, Worcester County, Massachusetts, United States"
+ },
+ "Storrs, Connecticut": {
+  "lat": 41.8084314,
+  "lon": -72.2495231,
+  "display": "Storrs, Mansfield, Capitol Planning Region, Connecticut, 06269, United States"
+ },
+ "Atlanta, Georgia": {
+  "lat": 33.7544657,
+  "lon": -84.3898151,
+  "display": "Atlanta, Fulton County, Georgia, United States"
+ },
+ "Grand Rapids, Michigan": {
+  "lat": 42.9632425,
+  "lon": -85.6678639,
+  "display": "Grand Rapids, Kent County, Michigan, United States"
+ },
+ "Greensboro, North Carolina": {
+  "lat": 36.0726355,
+  "lon": -79.7919754,
+  "display": "Greensboro, Guilford County, North Carolina, United States"
+ },
+ "Dayton, Ohio": {
+  "lat": 39.7589478,
+  "lon": -84.1916069,
+  "display": "Dayton, Montgomery County, Ohio, United States"
+ },
+ "Cincinnati, Ohio": {
+  "lat": 39.1012809,
+  "lon": -84.5127405,
+  "display": "Cincinnati, Hamilton County, Ohio, United States"
+ },
+ "Lexington, Kentucky": {
+  "lat": 38.0464066,
+  "lon": -84.4970393,
+  "display": "Lexington, Fayette County, Kentucky, United States"
+ },
+ "Allendale, Michigan": {
+  "lat": 42.9722455,
+  "lon": -85.9536535,
+  "display": "Allendale, Allendale Charter Township, Ottawa County, Michigan, 49401, United States"
+ },
+ "Greenville, South Carolina": {
+  "lat": 34.851354,
+  "lon": -82.3984882,
+  "display": "Greenville, Greenville County, South Carolina, United States"
+ },
+ "Auburn, Alabama": {
+  "lat": 32.6098566,
+  "lon": -85.4807825,
+  "display": "Auburn, Lee County, Alabama, United States"
+ },
+ "Columbia, Missouri": {
+  "lat": 38.951883,
+  "lon": -92.3337366,
+  "display": "Columbia, Columbia Township, Boone County, Missouri, United States"
+ },
+ "Tuscaloosa, Alabama": {
+  "lat": 33.2095614,
+  "lon": -87.5675258,
+  "display": "Tuscaloosa, Tuscaloosa County, Alabama, United States"
+ },
+ "Fayetteville, Arkansas": {
+  "lat": 36.0625843,
+  "lon": -94.1574328,
+  "display": "Fayetteville, Washington County, Arkansas, United States"
+ },
+ "Nashville, Tennessee": {
+  "lat": 36.1622767,
+  "lon": -86.7742984,
+  "display": "Nashville, Davidson County, Middle Tennessee, Tennessee, United States"
+ },
+ "Lubbock, Texas": {
+  "lat": 33.5855677,
+  "lon": -101.8470215,
+  "display": "Lubbock, Lubbock County, Texas, United States"
+ },
+ "Burlington, Vermont": {
+  "lat": 44.4761601,
+  "lon": -73.212906,
+  "display": "Burlington, Chittenden County, Vermont, United States"
+ },
+ "Tucson, Arizona": {
+  "lat": 32.2228765,
+  "lon": -110.974847,
+  "display": "Tucson, Pima County, Arizona, United States"
+ },
+ "West Lafayette, Indiana": {
+  "lat": 40.4258686,
+  "lon": -86.9080655,
+  "display": "West Lafayette, Tippecanoe County, Indiana, United States"
+ },
+ "Winston-Salem, North Carolina": {
+  "lat": 36.0998131,
+  "lon": -80.2440518,
+  "display": "Winston-Salem, Forsyth County, North Carolina, United States"
+ },
+ "Fargo, North Dakota": {
+  "lat": 46.877229,
+  "lon": -96.789821,
+  "display": "Fargo, Cass County, North Dakota, United States"
+ },
+ "Pittsburgh, Pennsylvania": {
+  "lat": 40.4406968,
+  "lon": -80.0025666,
+  "display": "Pittsburgh, Allegheny County, Pennsylvania, United States"
+ },
+ "Charleston, South Carolina": {
+  "lat": 32.8210095,
+  "lon": -79.9561147,
+  "display": "Charleston, Charleston County, South Carolina, United States"
+ },
+ "Rochester, New York": {
+  "lat": 43.157285,
+  "lon": -77.615214,
+  "display": "City of Rochester, Monroe County, New York, United States"
+ },
+ "Boise, Idaho": {
+  "lat": 43.6166163,
+  "lon": -116.200886,
+  "display": "Boise, Ada County, Idaho, United States"
+ },
+ "Clemson, South Carolina": {
+  "lat": 34.6850749,
+  "lon": -82.8364111,
+  "display": "Clemson, Pickens County, South Carolina, 29631, United States"
+ },
+ "College Station, Texas": {
+  "lat": 30.6183939,
+  "lon": -96.3455991,
+  "display": "College Station, Brazos County, Texas, United States"
+ },
+ "Pensacola, Florida": {
+  "lat": 30.421309,
+  "lon": -87.2169149,
+  "display": "Pensacola, Escambia County, Florida, United States"
+ },
+ "Logan, Utah": {
+  "lat": 41.7313063,
+  "lon": -111.834914,
+  "display": "Logan, Cache County, Utah, United States"
+ },
+ "Jacksonville, Florida": {
+  "lat": 30.3262247,
+  "lon": -81.6579179,
+  "display": "Jacksonville, Duval County, Florida, United States"
+ },
+ "Notre Dame, Indiana": {
+  "lat": 41.6992003,
+  "lon": -86.2373691,
+  "display": "Notre Dame, Saint Joseph County, Indiana, 46556, United States"
+ },
+ "Princeton, New Jersey": {
+  "lat": 40.3496953,
+  "lon": -74.6597376,
+  "display": "Princeton, Mercer County, New Jersey, United States"
+ },
+ "Savannah, Georgia": {
+  "lat": 32.0790074,
+  "lon": -81.0921335,
+  "display": "Savannah, Chatham County, Georgia, United States"
+ },
+ "Salt Lake City, Utah": {
+  "lat": 40.7596198,
+  "lon": -111.886797,
+  "display": "Salt Lake City, Salt Lake County, Utah, United States"
+ },
+ "Lincoln, Nebraska": {
+  "lat": 40.8088861,
+  "lon": -96.7077751,
+  "display": "Lincoln, Lancaster County, Nebraska, United States"
+ },
+ "Kingston, Rhode Island": {
+  "lat": 41.4801166,
+  "lon": -71.5227103,
+  "display": "Kingston, South Kingstown, South County, Rhode Island, 02881, United States"
+ },
+ "San Diego, California": {
+  "lat": 32.7157062,
+  "lon": -117.1638284,
+  "display": "San Diego, San Diego County, California, United States"
+ },
+ "Daytona Beach, Florida": {
+  "lat": 29.2108147,
+  "lon": -81.0228331,
+  "display": "Daytona Beach, Volusia County, Florida, United States"
+ },
+ "Poughkeepsie, New York": {
+  "lat": 41.7065539,
+  "lon": -73.9283672,
+  "display": "City of Poughkeepsie, Dutchess County, New York, 12601, United States"
+ },
+ "Birmingham, Alabama": {
+  "lat": 33.5206824,
+  "lon": -86.8024326,
+  "display": "Birmingham, Jefferson County, Alabama, United States"
+ },
+ "Iowa City, Iowa": {
+  "lat": 41.6612561,
+  "lon": -91.5299106,
+  "display": "Iowa City, Johnson County, Iowa, United States"
+ },
+ "Amherst, Massachusetts": {
+  "lat": 42.3731948,
+  "lon": -72.5198761,
+  "display": "Amherst, Hampshire County, Massachusetts, United States"
+ },
+ "Athens, Georgia": {
+  "lat": 33.9597677,
+  "lon": -83.376398,
+  "display": "Athens, Clarke County, Georgia, United States"
+ },
+ "Manhattan, Kansas": {
+  "lat": 39.1836082,
+  "lon": -96.5716694,
+  "display": "Manhattan, Riley County, Kansas, United States"
+ },
+ "Riverside, California": {
+  "lat": 33.9732079,
+  "lon": -117.3730926,
+  "display": "Riverside, Riverside County, California, United States"
+ },
+ "Durham, North Carolina": {
+  "lat": 35.996653,
+  "lon": -78.9018053,
+  "display": "Durham, Durham County, North Carolina, United States"
+ },
+ "San Antonio, Texas": {
+  "lat": 29.4246002,
+  "lon": -98.4951405,
+  "display": "San Antonio, Bexar County, Texas, United States"
+ },
+ "Ypsilanti, Michigan": {
+  "lat": 42.241051,
+  "lon": -83.6117646,
+  "display": "Ypsilanti, Washtenaw County, Michigan, United States"
+ },
+ "Fort Collins, Colorado": {
+  "lat": 40.5871782,
+  "lon": -105.0770113,
+  "display": "Fort Collins, Larimer County, Colorado, United States"
+ },
+ "Cheney, Washington": {
+  "lat": 47.4892246,
+  "lon": -117.579304,
+  "display": "Cheney, Spokane County, Washington, United States"
+ },
+ "Baltimore, Maryland": {
+  "lat": 39.2908816,
+  "lon": -76.610759,
+  "display": "Baltimore, Maryland, United States"
+ },
+ "Indianapolis, Indiana": {
+  "lat": 39.7683331,
+  "lon": -86.1583502,
+  "display": "Indianapolis, Center Township, Marion County, Indiana, United States"
+ },
+ "Kansas City, Missouri": {
+  "lat": 39.100105,
+  "lon": -94.5781416,
+  "display": "Kansas City, Jackson County, Missouri, United States"
+ },
+ "Fairfield, Connecticut": {
+  "lat": 41.1412078,
+  "lon": -73.2637258,
+  "display": "Fairfield, Greater Bridgeport Planning Region, Connecticut, United States"
+ },
+ "Toledo, Ohio": {
+  "lat": 41.6529143,
+  "lon": -83.5378173,
+  "display": "Toledo, Lucas County, Ohio, United States"
+ },
+ "Blacksburg, Virginia": {
+  "lat": 37.2296566,
+  "lon": -80.4136767,
+  "display": "Blacksburg, Montgomery County, Virginia, United States"
+ },
+ "Morgantown, West Virginia": {
+  "lat": 39.6296809,
+  "lon": -79.9559437,
+  "display": "Morgantown, Monongalia County, West Virginia, United States"
+ },
+ "Fort Wayne, Indiana": {
+  "lat": 41.0799898,
+  "lon": -85.1386015,
+  "display": "Fort Wayne, Allen County, Indiana, United States"
+ },
+ "Sioux Falls, South Dakota": {
+  "lat": 43.5476008,
+  "lon": -96.7293629,
+  "display": "Sioux Falls, Sioux Falls Township, Minnehaha County, South Dakota, United States"
+ },
+ "Edinburg, Texas": {
+  "lat": 26.3013982,
+  "lon": -98.1624501,
+  "display": "Edinburg, Hidalgo County, Texas, United States"
+ },
+ "La Crosse, Wisconsin": {
+  "lat": 43.8122836,
+  "lon": -91.2514355,
+  "display": "La Crosse, La Crosse County, Wisconsin, United States"
+ },
+ "Fresno, California": {
+  "lat": 36.7394421,
+  "lon": -119.78483,
+  "display": "Fresno, Fresno County, California, United States"
+ },
+ "Charlotte, North Carolina": {
+  "lat": 35.2272086,
+  "lon": -80.8430827,
+  "display": "Charlotte, Mecklenburg County, North Carolina, United States"
+ },
+ "Greeley, Colorado": {
+  "lat": 40.4233142,
+  "lon": -104.7091322,
+  "display": "Greeley, Weld County, Colorado, United States"
+ },
+ "Wilmington, North Carolina": {
+  "lat": 34.2352853,
+  "lon": -77.9487284,
+  "display": "Wilmington, New Hanover County, North Carolina, United States"
+ },
+ "Charlottesville, Virginia": {
+  "lat": 38.029306,
+  "lon": -78.4766781,
+  "display": "Charlottesville, Virginia, United States"
+ },
+ "Bakersfield, California": {
+  "lat": 35.3738712,
+  "lon": -119.019463,
+  "display": "Bakersfield, Kern County, California, United States"
+ },
+ "Huntsville, Alabama": {
+  "lat": 34.729847,
+  "lon": -86.5859011,
+  "display": "Huntsville, Madison County, Alabama, United States"
+ },
+ "Wichita, Kansas": {
+  "lat": 37.6922361,
+  "lon": -97.3375448,
+  "display": "Wichita, Sedgwick County, Kansas, United States"
+ },
+ "Kalamazoo, Michigan": {
+  "lat": 42.291707,
+  "lon": -85.5872286,
+  "display": "Kalamazoo, Kalamazoo County, Michigan, United States"
+ },
+ "Bowling Green, Ohio": {
+  "lat": 41.3747744,
+  "lon": -83.6513229,
+  "display": "Bowling Green, Wood County, Ohio, United States"
+ }
+}
