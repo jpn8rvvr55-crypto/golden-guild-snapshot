@@ -1,0 +1,209 @@
+<!doctype html>
+<!--
+  Golden Guild snapshot: flagship redesign PREVIEW (pending owner approval).
+  Content:  ../assets/data/report.js   (same single content file as the live root page)
+  Report renderer: ../assets/js/app.js (shared with the root page)
+  Flagship layer:  assets/js/flagship.js (intro, hero, five beats, effects, touch, sound)
+  Styling:         assets/css/flagship.css
+  Plain HTML/CSS/JS, no build step.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#07111f">
+  <title>Golden Guild: Built to Move Up</title>
+  <link rel="icon" href="assets/img/gg-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/flagship.css">
+  <script>document.documentElement.className += " js";</script>
+</head>
+<body data-pkg-view="paired">
+
+<!-- ===== Signature intro: animated Golden Guild mark (plays on load; tap to skip) ===== -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro-inner">
+    <svg class="mark mark-intro" viewBox="0 0 120 120" fill="none">
+      <path class="m-frame" pathLength="1" d="M38 6 H82 L114 38 V82 L82 114 H38 L6 82 V38 Z"/>
+      <path class="m-g" pathLength="1" d="M85 37 A34 34 0 1 0 94 60 H76"/>
+      <path class="m-c1" pathLength="1" d="M39 57 L52 45 L65 57"/>
+      <path class="m-c2" pathLength="1" d="M39 73 L52 61 L65 73"/>
+    </svg>
+    <div class="intro-word"><span>Golden</span> <span>Guild</span></div>
+    <div class="intro-line" aria-hidden="true"></div>
+  </div>
+</div>
+
+<!-- ===== Top bar ===== -->
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top" aria-label="Golden Guild, back to top">
+    <svg class="mark mark-small" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+      <path class="m-frame" d="M38 6 H82 L114 38 V82 L82 114 H38 L6 82 V38 Z"/>
+      <path class="m-g" d="M85 37 A34 34 0 1 0 94 60 H76"/>
+      <path class="m-c1" d="M39 57 L52 45 L65 57"/>
+      <path class="m-c2" d="M39 73 L52 61 L65 73"/>
+    </svg>
+    <span class="brand-word">Golden Guild</span>
+  </a>
+  <div class="topbar-actions">
+    <button type="button" class="icon-btn" id="sound-toggle" aria-pressed="false" aria-label="Ambient sound off. Turn on">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="snd-on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/><path class="snd-off" d="M16.5 9.5l5 5M21.5 9.5l-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="icon-btn-t">Sound <b class="snd-state">off</b></span>
+    </button>
+    <button type="button" class="icon-btn" id="menu-btn" aria-expanded="false" aria-controls="menu-sheet">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <span class="icon-btn-t">Sections</span>
+    </button>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-bar"></span></div>
+</header>
+
+<div class="menu-sheet" id="menu-sheet" role="dialog" aria-modal="true" aria-label="Sections" hidden>
+  <div class="menu-sheet-inner">
+    <div class="menu-head">
+      <p class="menu-title">Jump to a section</p>
+      <button type="button" class="icon-btn" id="menu-close" aria-label="Close sections menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="icon-btn-t">Close</span>
+      </button>
+    </div>
+    <div class="menu-body" id="menu-body"><a class="chip" href="#beats">Built to Move Up: the five beats</a></div>
+  </div>
+</div>
+
+<main id="top">
+  <!-- ===== Hero: narration video scales and blurs as you scroll ===== -->
+  <section class="hero" id="hero" aria-labelledby="hero-title">
+    <div class="hero-sticky">
+      <div class="hero-media" id="hero-media">
+        <video class="hero-video" id="hero-video" playsinline muted loop preload="metadata"
+          poster="../assets/media/btmu-poster-hockey.jpg"
+          aria-label="Narrated video: an AI voice reads Golden Guild: Built to Move Up over cinematic hockey-rink visuals.">
+          <source src="../assets/media/btmu-narrated-hockey.mp4" type="video/mp4">
+        </video>
+        <div class="hero-shade" aria-hidden="true"></div>
+      </div>
+      <canvas class="fx-canvas" id="fx-hero" aria-hidden="true"></canvas>
+      <div class="hero-rink" aria-hidden="true" data-depth="0.25">
+        <svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="150" /><circle cx="200" cy="200" r="8"/><path d="M0 200H400"/></svg>
+      </div>
+      <div class="hero-copy" id="hero-copy">
+        <p class="kicker">Sales presentation opener</p>
+        <h1 class="hero-title" id="hero-title"><span class="ht-pre">Golden Guild</span><span class="ht-main">Built to <em>Move&nbsp;Up</em></span></h1>
+        <p class="hero-lead">Start here. Grow here. Move up.</p>
+        <div class="hero-ctas">
+          <button type="button" class="btn-gold" id="play-film">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+            <span class="pf-label">Play the narrated film</span>
+          </button>
+          <a class="btn-ghost" href="#beats">Explore the five beats</a>
+        </div>
+        <p class="hero-cap">Narrated by an AI voice · 58 seconds</p>
+      </div>
+      <a class="scroll-cue" href="#beats" aria-label="Scroll to the five beats"><span></span></a>
+    </div>
+  </section>
+
+  <!-- ===== Five beats: trailer-style lead-in ===== -->
+  <section class="beats" id="beats" aria-labelledby="beats-title">
+    <canvas class="fx-canvas" id="fx-beats" aria-hidden="true"></canvas>
+    <div class="beats-bg" aria-hidden="true">
+      <div class="bg-ice" data-depth="-0.12"></div>
+      <div class="bg-court" data-depth="0.18"></div>
+    </div>
+    <div class="beats-inner">
+      <header class="beats-head reveal">
+        <p class="kicker">Sales presentation opener</p>
+        <h2 class="beats-title" id="beats-title">Golden Guild: Built to Move Up</h2>
+      </header>
+
+      <div class="progress" role="tablist" aria-label="Presentation beats" id="beat-tabs">
+        <button type="button" class="prog-seg" role="tab" data-go="0" aria-selected="true"  aria-controls="beat-stage"><span class="prog-bar"><i></i></span><span class="prog-lbl"><b>01</b> Entry</span></button>
+        <button type="button" class="prog-seg" role="tab" data-go="1" aria-selected="false" aria-controls="beat-stage"><span class="prog-bar"><i></i></span><span class="prog-lbl"><b>02</b> Development</span></button>
+        <button type="button" class="prog-seg" role="tab" data-go="2" aria-selected="false" aria-controls="beat-stage"><span class="prog-bar"><i></i></span><span class="prog-lbl"><b>03</b> Financial Strength</span></button>
+        <button type="button" class="prog-seg" role="tab" data-go="3" aria-selected="false" aria-controls="beat-stage"><span class="prog-bar"><i></i></span><span class="prog-lbl"><b>04</b> Advancement</span></button>
+        <button type="button" class="prog-seg" role="tab" data-go="4" aria-selected="false" aria-controls="beat-stage"><span class="prog-bar"><i></i></span><span class="prog-lbl"><b>05</b> Closing</span></button>
+      </div>
+
+      <div class="stage" id="beat-stage" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Built to Move Up, beat 1 of 5. Use left and right arrow keys or swipe.">
+        <div class="stage-track">
+          <article class="beat is-active" data-beat="0" aria-hidden="false">
+            <span class="beat-num" aria-hidden="true">01</span>
+            <h3 class="beat-name">Entry</h3>
+            <p class="beat-text">Every Golden Guild market starts with a door wide open. New markets join at single-A, and that's where we develop them: we build the team, the fan base and the finances that make the next step possible.</p>
+          </article>
+          <article class="beat" data-beat="1" aria-hidden="true">
+            <span class="beat-num" aria-hidden="true">02</span>
+            <h3 class="beat-name">Development</h3>
+            <p class="beat-text">Our job is to get every franchisee ready to rise, on the ice and court and on the balance sheet, so when double-A calls, they're ready to answer.</p>
+          </article>
+          <article class="beat" data-beat="2" aria-hidden="true">
+            <span class="beat-num" aria-hidden="true">03</span>
+            <h3 class="beat-name">Financial Strength</h3>
+            <p class="beat-text">The cycle never closes. New markets come in, grow up through the levels and step into double-A, including the double-A levels the League builds next.</p>
+          </article>
+          <article class="beat" data-beat="3" aria-hidden="true">
+            <span class="beat-num" aria-hidden="true">04</span>
+            <h3 class="beat-name">Advancement</h3>
+            <p class="beat-text">Entry, development, financial strength, advancement. That climb is how we're organized, how we present ourselves, and the reason behind everything we do for our franchisees.</p>
+          </article>
+          <article class="beat beat-close" data-beat="4" aria-hidden="true">
+            <span class="beat-num" aria-hidden="true">05</span>
+            <h3 class="beat-name">Closing</h3>
+            <p class="beat-sports">On the ice, on the court, and in whatever sport comes next.</p>
+            <p class="beat-trio"><span>Start here.</span> <span>Grow here.</span> <span>Move up.</span></p>
+          </article>
+        </div>
+        <div class="wipe" aria-hidden="true"></div>
+      </div>
+
+      <div class="stage-nav">
+        <button type="button" class="nav-btn" id="beat-prev" aria-label="Previous beat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="stage-count" aria-live="polite"><b id="beat-now">01</b><span> / 05</span></p>
+        <button type="button" class="nav-btn nav-next" id="beat-next" aria-label="Next beat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <p class="stage-hint">Swipe, tap the arrows or use the arrow keys.</p>
+
+      <details class="draft reveal">
+        <summary><span>Read the full draft</span><span class="draft-caret" aria-hidden="true"></span></summary>
+        <div class="draft-body">
+          <h3>Golden Guild: Built to Move Up</h3>
+          <p>Every Golden Guild market starts with a door wide open. New markets join at single-A, and that's where we develop them: we build the team, the fan base and the finances that make the next step possible. Our job is to get every franchisee ready to rise, on the ice and court and on the balance sheet, so when double-A calls, they're ready to answer.</p>
+          <p>The cycle never closes. New markets come in, grow up through the levels and step into double-A, including the double-A levels the League builds next. Entry, development, financial strength, advancement. That climb is how we're organized, how we present ourselves, and the reason behind everything we do for our franchisees.</p>
+          <p>On the ice, on the court, and in whatever sport comes next.</p>
+          <p class="draft-trio">Start here. Grow here. Move up.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ===== Snapshot report (rendered from ../assets/data/report.js by ../assets/js/app.js) ===== -->
+  <section class="report" aria-label="Company snapshot">
+    <div class="report-head reveal">
+      <p class="kicker">The snapshot</p>
+      <div id="report-intro"></div>
+    </div>
+    <div id="app" class="gg-wrap">
+      <noscript>This report needs JavaScript to show its content.</noscript>
+    </div>
+  </section>
+</main>
+
+<!-- Floating now-playing pill (appears when the narrated film is playing and the hero is off-screen) -->
+<button type="button" class="now-playing" id="now-playing" hidden>
+  <span class="np-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+  <span class="np-t">Narration playing · <b>Pause</b></span>
+</button>
+
+<script src="../assets/data/report.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="assets/js/flagship.js"></script>
+</body>
+</html>

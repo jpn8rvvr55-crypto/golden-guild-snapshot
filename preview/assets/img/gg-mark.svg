@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Golden Guild mark: original crest. Octagon frame, open "G" ring, two rising chevrons (single-A to double-A). -->
+  <path d="M38 6 H82 L114 38 V82 L82 114 H38 L6 82 V38 Z" stroke="#D4AF37" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M85 37 A34 34 0 1 0 94 60 H76" stroke="#F3DC8F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M39 57 L52 45 L65 57" stroke="#EEF6FB" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M39 73 L52 61 L65 73" stroke="#D4AF37" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
