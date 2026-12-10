@@ -55,8 +55,18 @@ body.ggi{overflow-x:hidden}
   .ggi-word-line,.ggi-tag span,.ggi-enter,.ggi-quiet{opacity:1;transform:none}
   }
 
-.ggi-bball{margin:var(--sp-4) 0 0;padding:10px 16px;min-height:44px;display:inline-flex;align-items:center;border:1.5px dashed rgba(243,220,143,.45);border-radius:14px;font-size:var(--fs-meta);color:var(--gg-ink-2);opacity:0;animation:ggi-up .8s 3.5s forwards}
 .ggi-loading{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--sp-3);background:rgba(0,0,0,.45);color:var(--ggi-ice);font-weight:600;letter-spacing:.06em;transition:opacity .4s}
 .ggi-loading.done{opacity:0;pointer-events:none}
 .ggi-film video{opacity:0;transition:opacity .6s}.ggi-film.is-ready video{opacity:1}
-@media (prefers-reduced-motion:reduce){.ggi-bball,.ggi-word-gold{opacity:1;transform:none;animation:none}.ggi-word-gold{color:var(--ggi-gold-l);-webkit-text-fill-color:currentColor;background:none}}
+@media (prefers-reduced-motion:reduce){.ggi-word-gold{opacity:1;transform:none;animation:none}.ggi-word-gold{color:var(--ggi-gold-l);-webkit-text-fill-color:currentColor;background:none}}
+
+/* ---- Matched set: approved hockey logo + approved basketball logo (B7) (owner, Dec 10, 2026, 5:14 PM CT) ---- */
+.ggi-pair{display:flex;justify-content:center;align-items:flex-start;gap:clamp(14px,4vw,36px);max-width:100%}
+.ggi-mark{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px;min-width:0}
+.ggi-pair .intro-logo{width:min(40vw,190px)}
+.ggi-mark figcaption{font:700 var(--fs-body)/1.35 var(--ggi-sans);letter-spacing:.06em;text-transform:uppercase;color:var(--gg-gold-3);opacity:0;animation:ggi-up .8s .35s forwards}
+.ggi-mark-bball .intro-logo{animation-delay:.2s}
+.ggi-mark-bball figcaption{animation-delay:.5s}
+@media (max-height:720px){.ggi-pair .intro-logo{width:min(30vw,150px)}.ggi-mark{gap:6px}}
+@media (max-height:460px){.ggi-pair .intro-logo{width:min(20vw,110px)}}
+@media (prefers-reduced-motion:reduce){.ggi-mark figcaption{opacity:1;animation:none}}
