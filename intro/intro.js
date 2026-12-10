@@ -10,8 +10,7 @@
   var leaving = false;
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  var LOGO_FILES = { "1": "gghl-logo-1-crown-shield.jpg", "2": "gghl-logo-2-black-chrome.jpg", "3": "gghl-logo-3-gghl-castle.jpg" };
-  try { var pick = localStorage.getItem("gg-logo-study"); if (LOGO_FILES[pick]) document.getElementById("ggi-logo").src = "../assets/brand/" + LOGO_FILES[pick]; } catch(e){}
+  try { sessionStorage.setItem("gg-intro", "1"); } catch(e){} // the splash is the intro; later pages skip their own load animation
   vid.src = C.videoSrc; if (C.poster) vid.poster = C.poster;
   if (C.captions) { var t = document.createElement("track"); t.kind = "captions"; t.srclang = "en"; t.label = "English"; t.src = C.captions; vid.appendChild(t); }
 
@@ -47,6 +46,10 @@
   skip.addEventListener("click", goMap);
   vid.addEventListener("ended", goMap);
   vid.addEventListener("error", function(){ if (!film.hidden) goMap(); });
+  var vload = document.getElementById("vload");
+  function ready(){ vload.classList.add("done"); film.classList.add("is-ready"); }
+  vid.addEventListener("playing", ready); vid.addEventListener("loadeddata", ready); vid.addEventListener("canplay", function(){ if (!vid.paused) ready(); });
+  vid.addEventListener("waiting", function(){ if (!film.hidden) vload.classList.remove("done"); });
   vid.addEventListener("timeupdate", function(){ if (vid.duration) prog.style.width = (100 * vid.currentTime / vid.duration) + "%"; });
   document.addEventListener("keydown", function(e){ if (e.key === "Escape" && !film.hidden) goMap(); });
 })();

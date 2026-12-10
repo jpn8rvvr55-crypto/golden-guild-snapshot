@@ -65,43 +65,7 @@ a { color: var(--gold-3); text-underline-offset: 3px; }
 }
 .kicker::before { content: ""; display: inline-block; width: 28px; height: 2px; margin-right: 12px; vertical-align: middle; background: linear-gradient(90deg, var(--gold), transparent); }
 
-/* ---- 3. Logo mark ---- */
-.mark .m-frame { stroke: var(--gold); stroke-width: 4; stroke-linejoin: round; }
-.mark .m-g { stroke: var(--gold-3); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
-.mark .m-c1 { stroke: var(--ice); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
-.mark .m-c2 { stroke: var(--gold); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
-
-/* ---- 4. Intro (signature load animation) ---- */
-.intro {
-  position: fixed; inset: 0; z-index: 100; display: grid; place-items: center;
-  background: radial-gradient(60% 50% at 50% 45%, #10233d 0%, var(--navy-0) 75%);
-  clip-path: inset(0 0 0 0); cursor: pointer;
-}
-html:not(.js) .intro { display: none; }
-.intro-inner { display: flex; flex-direction: column; align-items: center; gap: 18px; }
-.mark-intro { width: min(34vw, 150px); height: auto; filter: drop-shadow(0 0 24px rgba(212,175,55,.35)); }
-.mark-intro path { stroke-dasharray: 1; stroke-dashoffset: 1; }
-.intro.play .m-frame { animation: draw 1.1s var(--ease) .1s forwards; }
-.intro.play .m-g { animation: draw .9s var(--ease) .55s forwards; }
-.intro.play .m-c1 { animation: draw .45s var(--ease) 1.05s forwards; }
-.intro.play .m-c2 { animation: draw .45s var(--ease) 1.25s forwards; }
-.intro.play .mark-intro { animation: mark-pop 1.9s var(--ease) forwards; }
-.intro-word {
-  font-family: var(--display); font-weight: 700; font-size: clamp(30px, 8vw, 46px); letter-spacing: .18em; text-transform: uppercase;
-  color: var(--ice); display: flex; gap: .4em;
-}
-.intro-word span { display: inline-block; opacity: 0; transform: translateY(18px); }
-.intro.play .intro-word span { animation: rise .8s var(--ease) forwards; }
-.intro.play .intro-word span:nth-child(1) { animation-delay: 1.25s; }
-.intro.play .intro-word span:nth-child(2) { animation-delay: 1.4s; color: var(--gold-3); }
-.intro-line { width: 0; height: 2px; background: linear-gradient(90deg, transparent, var(--gold-3), transparent); }
-.intro.play .intro-line { animation: line 1s var(--ease) 1.5s forwards; }
-.intro.out { animation: intro-out .9s var(--ease-io) forwards; pointer-events: none; }
-@keyframes draw { to { stroke-dashoffset: 0; } }
-@keyframes mark-pop { 0% { transform: scale(.82) rotate(-8deg); } 60% { transform: scale(1.04) rotate(0); } 100% { transform: scale(1); } }
-@keyframes rise { to { opacity: 1; transform: none; } }
-@keyframes line { to { width: min(70vw, 340px); } }
-@keyframes intro-out { 0% { clip-path: inset(0 0 0 0); } 100% { clip-path: inset(0 0 100% 0); } }
+/* ---- 3-4. Logo and intro now come from ../assets/css/gg-intro.css (one unified intro) ---- */
 
 /* ---- 5. Top bar ---- */
 .topbar {
@@ -114,9 +78,9 @@ html:not(.js) .intro { display: none; }
   transition: background .4s var(--ease);
 }
 .brand { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 6px 0 0; text-decoration: none; color: var(--ice); border-radius: 12px; }
-.mark-small { width: 38px; height: 38px; transition: transform .5s var(--ease); }
-.brand:hover .mark-small, .brand:focus-visible .mark-small { transform: rotate(-12deg) scale(1.08); }
-.brand:active .mark-small { transform: scale(.92); }
+.brand-logo { width: 44px; height: 44px; object-fit: contain; background: #fff; border-radius: 12px; padding: 2px; box-shadow: 0 0 0 1.5px rgba(206,156,69,.7); transition: transform .5s var(--ease); }
+.brand:hover .brand-logo, .brand:focus-visible .brand-logo { transform: scale(1.08); }
+.brand:active .brand-logo { transform: scale(.92); }
 .brand-word { font-family: var(--display); font-weight: 700; font-size: 19px; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; }
 .topbar-actions { display: flex; gap: 8px; }
 .icon-btn {
@@ -468,7 +432,7 @@ body[data-pkg-view="dual"] .gg-side[data-pkg="single"] { display: none; }
 .ip-empty { border-style: dashed; font-size: 17px; }
 
 .site-footer { margin-top: 30px; padding: 24px 0 calc(24px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); font-size: 16px; font-weight: 700; text-align: center; color: var(--ink-2); }
-.site-footer::before { content: ""; display: block; width: 44px; height: 44px; margin: 0 auto 12px; background: url("../img/gg-mark.svg") center / contain no-repeat; opacity: .9; }
+.site-footer::before { content: ""; display: block; width: 72px; height: 72px; margin: 0 auto 12px; border: 4px solid #fff; border-radius: 18px; background: #fff url("../../../assets/brand/GGHL-hockey-logo-FINAL-approved-2026-12-10.jpg") center / contain no-repeat; box-shadow: 0 0 0 2px rgba(206,156,69,.7); }
 
 /* ---- 11. Scroll reveals ---- */
 .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
@@ -513,7 +477,6 @@ body[data-pkg-view="dual"] .gg-side[data-pkg="single"] { display: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-  .intro { display: none !important; }
   .js .reveal { opacity: 1; transform: none; }
   .beat .w { opacity: 1; transform: none; filter: none; }
   .wipe, .sec-wipe { display: none !important; }

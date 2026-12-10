@@ -1,0 +1,36 @@
+/* Golden Guild snapshot: shared design tokens for /preview/, /intro/ and /map/.
+   One font system, one type scale, one spacing scale, one palette. (The root page keeps its own stylesheet.) */
+:root {
+  /* palette (navy, gold, ice) */
+  --gg-navy-0: #040b16; --gg-navy-1: #07111f; --gg-navy-2: #0c1a2e; --gg-navy-3: #13263f; --gg-navy-4: #1b3354;
+  --gg-gold: #d4af37; --gg-gold-2: #e9c560; --gg-gold-3: #f3dc8f;
+  --gg-ice: #eef6fb; --gg-ice-2: #cfe6f3; --gg-cyan: #5fd3e6;
+  --gg-ink: #f4f7fa; --gg-ink-2: #c9d5e3; --gg-ink-3: #9fb0c5;
+  --gg-line: rgba(243, 220, 143, .28); --gg-line-2: rgba(238, 246, 251, .16);
+  /* approved hockey logo accents (navy #001D42, gold #CE9C45) */
+  --gg-logo-navy: #001d42; --gg-logo-gold: #ce9c45;
+  /* fonts: Fraunces for display, Manrope for text; system fallbacks */
+  --gg-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --gg-text: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  /* type scale (px): nothing under 15, body and labels 18+ */
+  --fs-meta: 15px; --fs-body: 18px; --fs-lead: 21px; --fs-h3: 24px; --fs-h2: clamp(28px, 6.4vw, 40px); --fs-h1: clamp(36px, 9vw, 64px);
+  /* spacing scale (px) */
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+  --gg-radius: 18px; --gg-tap: 44px;
+  --gg-ease: cubic-bezier(.22, .9, .24, 1); --gg-ease-io: cubic-bezier(.7, 0, .2, 1);
+}
+/* smooth page-to-page transitions (browsers without support simply navigate normally) */
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: gg-vt-out .28s ease both; }
+::view-transition-new(root) { animation: gg-vt-in .45s var(--gg-ease) both; }
+@keyframes gg-vt-out { to { opacity: 0; } }
+@keyframes gg-vt-in { from { opacity: 0; } }
+html { background: var(--gg-navy-1); }
+[hidden] { display: none !important; }
+/* shared loading spinner */
+.gg-spin { display: inline-block; width: 22px; height: 22px; border-radius: 50%; border: 3px solid rgba(243,220,143,.25); border-top-color: var(--gg-gold-3); animation: gg-spin 1s linear infinite; }
+@keyframes gg-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  .gg-spin { animation-duration: 2.4s; }
+}

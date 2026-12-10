@@ -6,28 +6,42 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="data:,">
 <meta name="theme-color" content="#0b1424">
-<title>Golden Guild · Built to Move Up</title>
+<title>Golden Guild: Built to Move Up · Intro</title>
+<meta name="description" content="Start here. Grow here. Move up. Enter the Golden Guild intro: a 58-second narrated film, then the top 100 target markets on an interactive map.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Golden Guild">
+<meta property="og:title" content="Golden Guild: Built to Move Up · Intro"><meta property="og:description" content="Start here. Grow here. Move up. Enter the Golden Guild intro: a 58-second narrated film, then the top 100 target markets on an interactive map.">
+<meta property="og:url" content="https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/intro/">
+<meta property="og:image" content="https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/assets/brand/share-1200x630.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Golden Guild Hockey League logo">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Golden Guild: Built to Move Up · Intro"><meta name="twitter:description" content="Start here. Grow here. Move up. Enter the Golden Guild intro: a 58-second narrated film, then the top 100 target markets on an interactive map.">
+<meta name="twitter:image" content="https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/assets/brand/share-1200x630.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/brand/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../assets/css/gg-tokens.css">
+<link rel="stylesheet" href="../assets/css/gg-intro.css">
 <link rel="stylesheet" href="intro.css">
 </head>
 <body class="ggi">
-<main id="splash" class="ggi-splash" aria-labelledby="ggi-title">
+<main id="splash" class="ggi-splash play" aria-labelledby="ggi-title">
   <div class="ggi-glow" aria-hidden="true"></div>
   <div class="ggi-ice" aria-hidden="true"></div>
   <div class="ggi-inner">
-    <!-- Shows the logo currently selected in the map's logo study (owner-uploaded files, unmodified). -->
-    <div class="ggi-logo-slot"><img id="ggi-logo" src="../assets/brand/gghl-logo-1-crown-shield.jpg" alt="Golden Guild Hockey League logo"></div>
-    <p class="ggi-kicker"><span>Golden Guild</span></p>
+    <img id="ggi-logo" class="intro-logo" src="../assets/brand/GGHL-hockey-logo-FINAL-approved-2026-12-10.jpg" alt="Golden Guild Hockey League logo" width="190" height="190">
+    <div class="intro-word" aria-hidden="true"><span>Golden</span> <span>Guild</span></div>
+    <div class="intro-line" aria-hidden="true"></div>
     <h1 id="ggi-title" class="ggi-word" aria-label="Golden Guild: Built to Move Up">
       <span class="ggi-word-line" aria-hidden="true">Built to</span>
       <span class="ggi-word-line ggi-word-gold" aria-hidden="true">Move Up</span>
     </h1>
-    <div class="ggi-rule" aria-hidden="true"></div>
     <p class="ggi-tag"><span>Start here.</span> <span>Grow here.</span> <span>Move up.</span></p>
     <button id="enter" class="ggi-enter" type="button">
       <span class="ggi-enter-label">Enter</span>
       <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </button>
     <a class="ggi-quiet" href="../map/">Skip to the market map</a>
+    <p class="ggi-bball">Basketball logo — pending approval</p>
   </div>
 </main>
 
@@ -39,6 +53,7 @@
     <button id="cc" class="ggi-btn" type="button" aria-pressed="false">Captions</button>
     <button id="skip" class="ggi-btn" type="button">Skip <span aria-hidden="true">›</span></button>
   </div>
+  <div class="ggi-loading" id="vload" role="status" aria-live="polite"><i class="gg-spin" aria-hidden="true"></i><span>Loading the film</span></div>
   <div class="ggi-progress" aria-hidden="true"><i id="prog"></i></div>
 </section>
 

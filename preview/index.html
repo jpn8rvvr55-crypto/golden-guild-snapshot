@@ -5,7 +5,7 @@
   Report renderer: ../assets/js/app.js (shared with the root page)
   Flagship layer:  assets/js/flagship.js (intro, hero, five beats, effects, touch, sound)
   Styling:         assets/css/flagship.css
-  Plain HTML/CSS/JS, no build step.
+  Shared tokens + intro: ../assets/css/gg-tokens.css, ../assets/css/gg-intro.css. Plain HTML/CSS/JS, no build step.
 -->
 <html lang="en">
 <head>
@@ -14,38 +14,45 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#07111f">
   <title>Golden Guild: Built to Move Up</title>
-  <link rel="icon" href="assets/img/gg-mark.svg" type="image/svg+xml">
+  <meta name="description" content="Start here. Grow here. Move up. The Golden Guild company structure, financial snapshot and roadmap, opened by a 58-second narrated film.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Golden Guild">
+  <meta property="og:title" content="Golden Guild: Built to Move Up">
+  <meta property="og:description" content="Start here. Grow here. Move up. The Golden Guild company structure, financial snapshot and roadmap, opened by a 58-second narrated film.">
+  <meta property="og:url" content="https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/preview/">
+  <meta property="og:image" content="https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/assets/brand/share-1200x630.jpg">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Golden Guild Hockey League logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Golden Guild: Built to Move Up">
+  <meta name="twitter:description" content="Start here. Grow here. Move up. The Golden Guild company structure, financial snapshot and roadmap, opened by a 58-second narrated film.">
+  <meta name="twitter:image" content="https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/assets/brand/share-1200x630.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/css/gg-tokens.css">
+  <link rel="stylesheet" href="../assets/css/gg-intro.css">
   <link rel="stylesheet" href="assets/css/flagship.css">
   <script>document.documentElement.className += " js";</script>
 </head>
 <body data-pkg-view="paired">
 
-<!-- ===== Signature intro: animated Golden Guild mark (plays on load; tap to skip) ===== -->
+<!-- ===== Unified intro (same animation as /intro/ and /map/): approved hockey logo, wordmark, gold line. Tap to skip. ===== -->
 <div class="intro" id="intro" aria-hidden="true">
   <div class="intro-inner">
-    <svg class="mark mark-intro" viewBox="0 0 120 120" fill="none">
-      <path class="m-frame" pathLength="1" d="M38 6 H82 L114 38 V82 L82 114 H38 L6 82 V38 Z"/>
-      <path class="m-g" pathLength="1" d="M85 37 A34 34 0 1 0 94 60 H76"/>
-      <path class="m-c1" pathLength="1" d="M39 57 L52 45 L65 57"/>
-      <path class="m-c2" pathLength="1" d="M39 73 L52 61 L65 73"/>
-    </svg>
+    <img class="intro-logo" src="../assets/brand/GGHL-hockey-logo-FINAL-approved-2026-12-10.jpg" alt="">
     <div class="intro-word"><span>Golden</span> <span>Guild</span></div>
     <div class="intro-line" aria-hidden="true"></div>
+    <div class="intro-status"><i class="gg-spin" aria-hidden="true"></i><span>Loading</span></div>
   </div>
 </div>
 
 <!-- ===== Top bar ===== -->
 <header class="topbar" id="topbar">
-  <a class="brand" href="#top" aria-label="Golden Guild, back to top">
-    <svg class="mark mark-small" viewBox="0 0 120 120" fill="none" aria-hidden="true">
-      <path class="m-frame" d="M38 6 H82 L114 38 V82 L82 114 H38 L6 82 V38 Z"/>
-      <path class="m-g" d="M85 37 A34 34 0 1 0 94 60 H76"/>
-      <path class="m-c1" d="M39 57 L52 45 L65 57"/>
-      <path class="m-c2" d="M39 73 L52 61 L65 73"/>
-    </svg>
+  <a class="brand" href="#top" aria-label="Golden Guild Hockey League, back to top">
+    <img class="brand-logo" src="../assets/brand/GGHL-hockey-logo-FINAL-approved-2026-12-10.jpg" alt="" width="44" height="44">
     <span class="brand-word">Golden Guild</span>
   </a>
   <div class="topbar-actions">

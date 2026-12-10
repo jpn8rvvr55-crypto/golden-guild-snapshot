@@ -1,0 +1,449 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-10",
+  "intro": {
+    "text": "Golden Guild is a technology-driven platform with plug-and-play elements that make life more accessible, affordable, reliable, and entertaining for the communities it touches.",
+    "source": "Core positioning library (owner-approved Dec 7, 2026, quoted word for word)"
+  },
+  "statuses": {
+    "live": "Shown, no tag",
+    "approved": "Shown, no tag (approved, not yet live)",
+    "proposed": "Shown with a Proposed tag",
+    "retired": "Hidden"
+  },
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-10",
+      "change": "First data-driven version: six stages and their talking points moved out of the page into this file."
+    }
+  ],
+  "stages": [
+    {
+      "id": "onboarding",
+      "order": 10,
+      "title": "Onboarding",
+      "tagline": "Step-by-step setup",
+      "sources": [
+        "Golden Guild snapshot data (timeline node 'onb'; org tree functions)",
+        "AI Market Concierge architecture §7.4.3",
+        "Core positioning library NEG-T0-07"
+      ]
+    },
+    {
+      "id": "operations",
+      "order": 20,
+      "title": "Operations",
+      "tagline": "Scheduling, staffing, venues",
+      "sources": [
+        "Golden Guild snapshot data (org tree 'Operations'; card i02 note)",
+        "AI Market Concierge architecture §7.4.2",
+        "Core positioning library NEG-T0-05",
+        "Owner decision log entry 17"
+      ]
+    },
+    {
+      "id": "sales",
+      "order": 30,
+      "title": "Sales and marketing",
+      "tagline": "Local campaigns, sponsor support, lead handoff",
+      "sources": [
+        "Golden Guild snapshot data (org tree 'Sales and marketing')",
+        "AI Market Concierge architecture §7.4.2, §7.4.7, §7.4.8",
+        "Core positioning library NEG-T0-03",
+        "Owner decision log entry 17"
+      ]
+    },
+    {
+      "id": "fans",
+      "order": 40,
+      "title": "Fan engagement",
+      "tagline": "Fan GM Pass, Rookie Stars, tokens",
+      "sources": [
+        "Golden Guild snapshot data (org tree 'Fan engagement' and its parked item)",
+        "AI Market Concierge architecture §7.4.2, §7.4.8",
+        "Core positioning library (Parent / Family row)"
+      ]
+    },
+    {
+      "id": "content",
+      "order": 50,
+      "title": "Content",
+      "tagline": "Asset requests, social posting support, rights checks",
+      "sources": [
+        "Golden Guild snapshot data (org tree 'Content')",
+        "AI Market Concierge architecture §7.4.2, §7.4.8",
+        "Platform architecture notes (templates and franchise brand kits)"
+      ]
+    },
+    {
+      "id": "development",
+      "order": 60,
+      "title": "Team-to-league development",
+      "tagline": "Single-A to double-A",
+      "progression": [
+        "New market entry",
+        "Single-A development",
+        "Financial positioning",
+        "Double-A advancement"
+      ],
+      "sources": [
+        "Owner decision log entries 10 and 23",
+        "Approved Built to Move Up draft",
+        "Golden Guild snapshot data (org tree 'Team-to-league development')",
+        "AI Market Concierge architecture §7.4.1, §7.4.2"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "onboarding-01",
+      "stage": "onboarding",
+      "order": 10,
+      "title": "Concierge-guided setup",
+      "showTitle": false,
+      "summary": "Every new market partner is guided step by step by the AI Market Concierge, and progress is logged for League oversight.",
+      "sources": [
+        "Golden Guild snapshot data (onboarding milestone)"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "onboarding-02",
+      "stage": "onboarding",
+      "order": 20,
+      "title": "Five ordered gates",
+      "showTitle": false,
+      "summary": "Five gates, in order: identity verified, agreements signed, market and venues assigned, ready for League approval, then activated.",
+      "sources": [
+        "AI Market Concierge architecture §7.4.3"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "onboarding-03",
+      "stage": "onboarding",
+      "order": 30,
+      "title": "Pending account until League approval",
+      "showTitle": false,
+      "summary": "The market-admin account is prepared as pending and only goes live when a League admin approves the activation.",
+      "sources": [
+        "AI Market Concierge architecture §7.4.3"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "onboarding-04",
+      "stage": "onboarding",
+      "order": 40,
+      "title": "League sees every gate",
+      "showTitle": false,
+      "summary": "League admins are notified as each gate is reached, so the League sees every market come online.",
+      "sources": [
+        "AI Market Concierge architecture §7.4.3"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "onboarding-05",
+      "stage": "onboarding",
+      "order": 50,
+      "title": "Working within the League platform",
+      "showTitle": false,
+      "summary": "As a market partner, you work within the League's platform, with plug-and-play elements for operations, sales and marketing, fan engagement and content, and the League oversees every market.",
+      "sources": [
+        "Core positioning library (new market partner opener)"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "operations-01",
+      "stage": "operations",
+      "order": 10,
+      "title": "Market calendar and conversion buffers",
+      "showTitle": false,
+      "summary": "Each market runs its own calendar: request bookings and holds, and plan ice-to-court conversion buffers so shared use of the venue is planned explicitly.",
+      "sources": [
+        "Core positioning library (venue and arena operator opener)",
+        "AI Market Concierge architecture §7.4.2"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "operations-02",
+      "stage": "operations",
+      "order": 20,
+      "title": "Crew tasks drafted for review",
+      "showTitle": false,
+      "summary": "Staffing starts as crew tasks drafted inside the market, reviewed before they go out.",
+      "sources": [
+        "AI Market Concierge architecture §7.4.2"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "operations-03",
+      "stage": "operations",
+      "order": 30,
+      "title": "Venue paths: existing or leased",
+      "showTitle": false,
+      "summary": "Venue paths: existing facilities, and leasing is a valid entry path alongside building.",
+      "sources": [
+        "Golden Guild snapshot data (lease option note)"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "operations-04",
+      "stage": "operations",
+      "order": 40,
+      "title": "Modular Arena Kit Design Standard",
+      "showTitle": false,
+      "summary": "The Modular Arena Kit Design Standard applies to every tier: naked shell entry, ice kit and basketball court kit as the core, and one consistent design language from entry through Luxury.",
+      "sources": [
+        "Owner decision log entry 17"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "operations-05",
+      "stage": "operations",
+      "order": 50,
+      "title": "Cross-market items go to the League",
+      "showTitle": false,
+      "summary": "Anything that crosses markets, like a shared calendar across markets, goes to the League for approval.",
+      "sources": [
+        "AI Market Concierge architecture §7.4.2"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "sales-01",
+      "stage": "sales",
+      "order": 10,
+      "title": "Local campaigns from market segments",
+      "showTitle": false,
+      "summary": "Local campaigns start from the market's own audience segments, with campaign and drip content drafted for review.",
+      "sources": [
+        "AI Market Concierge architecture §7.4.2"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "sales-02",
+      "stage": "sales",
+      "order": 20,
+      "title": "Approval and consent before sending",
+      "showTitle": false,
+      "summary": "Sending a campaign goes through League approval, uses approved library language only, and reaches only people who have agreed to be contacted.",
+      "sources": [
+        "AI Market Concierge architecture §7.4.2, §7.4.8"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "sales-03",
+      "stage": "sales",
+      "order": 30,
+      "title": "Sponsor conversation",
+      "showTitle": false,
+      "summary": "For sponsors: a technology-driven platform that connects your brand with the communities it touches, with sponsorship measurement and utilization you can review.",
+      "sources": [
+        "Core positioning library (sponsor opener)"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "sales-04",
+      "stage": "sales",
+      "order": 40,
+      "title": "Sponsor branding as architecture",
+      "showTitle": false,
+      "summary": "Sponsor branding is built into the arena's exterior walls as elegant architecture, not signage.",
+      "sources": [
+        "Owner decision log entry 17"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "sales-05",
+      "stage": "sales",
+      "order": 50,
+      "title": "Lead handoff to the AI Sales Agent",
+      "showTitle": false,
+      "summary": "When a conversation turns into a lead, it is handed to the AI Sales Agent.",
+      "sources": [
+        "AI Market Concierge architecture §7.4.7"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "fans-01",
+      "stage": "fans",
+      "order": 10,
+      "title": "Fan portal, Fan GM, Rookie Stars",
+      "showTitle": false,
+      "summary": "Fans and families are reached through the fan portal, Fan GM, Rookie Stars and community events.",
+      "sources": [
+        "Core positioning library (parent and family row)"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "fans-02",
+      "stage": "fans",
+      "order": 20,
+      "title": "Fan GM Pass and tokens",
+      "showTitle": false,
+      "summary": "Fan GM Pass and tokens: tokens are non-transferable loyalty points.",
+      "sources": [
+        "AI Market Concierge architecture §7.4.8"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "fans-03",
+      "stage": "fans",
+      "order": 30,
+      "title": "Parent-controlled Rookie Stars",
+      "showTitle": false,
+      "summary": "Rookie Stars and the youth pathway are parent-controlled and consent-gated, and under-13 users are fully excluded from biometric features.",
+      "sources": [
+        "AI Market Concierge architecture §7.4.8"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "fans-04",
+      "stage": "fans",
+      "order": 40,
+      "title": "Token rules go through the League",
+      "showTitle": false,
+      "summary": "Token rule changes go through the League.",
+      "sources": [
+        "AI Market Concierge architecture §7.4.2"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "fans-05",
+      "stage": "fans",
+      "order": 50,
+      "title": "Gamified attendance is tabled",
+      "showTitle": false,
+      "summary": "Gamified attendance is a tabled future feature that builds in the background with zero impact on active build timelines or schedules.",
+      "sources": [
+        "Golden Guild snapshot data (parked item)"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "content-01",
+      "stage": "content",
+      "order": 10,
+      "title": "Shared asset library",
+      "showTitle": false,
+      "summary": "Markets search and attach brand assets from the shared asset library and draft studio edits.",
+      "sources": [
+        "AI Market Concierge architecture §7.4.2"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "content-02",
+      "stage": "content",
+      "order": 20,
+      "title": "Social posts through League approval",
+      "showTitle": false,
+      "summary": "Social posts are drafted in the market and published through League approval.",
+      "sources": [
+        "AI Market Concierge architecture §7.4.2"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "content-03",
+      "stage": "content",
+      "order": 30,
+      "title": "Rights checks first",
+      "showTitle": false,
+      "summary": "Rights checks come first: nothing is published without cleared releases, checked through signing.",
+      "sources": [
+        "AI Market Concierge architecture §7.4.8"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "content-04",
+      "stage": "content",
+      "order": 40,
+      "title": "Templates and brand kits",
+      "showTitle": false,
+      "summary": "Reusable templates and franchise brand kits (colours, fonts, logos) keep every market on brand.",
+      "sources": [
+        "Platform architecture notes (templates and brand kits)"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "development-01",
+      "stage": "development",
+      "order": 10,
+      "title": "Single-A to double-A goal",
+      "showTitle": false,
+      "summary": "The core goal: groom and position single-A franchisees to step up to double-A, and position them financially to support that move.",
+      "sources": [
+        "Owner decision log entry 23"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "development-02",
+      "stage": "development",
+      "order": 20,
+      "title": "Entry at single-A",
+      "showTitle": false,
+      "summary": "New markets join at single-A, and that's where we develop them: we build the team, the fan base and the finances that make the next step possible.",
+      "sources": [
+        "Approved Built to Move Up draft"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "development-03",
+      "stage": "development",
+      "order": 30,
+      "title": "The cycle never closes",
+      "showTitle": false,
+      "summary": "The cycle never closes. New markets keep coming in and moving up through the levels into double-A, including any double-A levels the League creates later.",
+      "sources": [
+        "Owner decision log entry 23"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "development-04",
+      "stage": "development",
+      "order": 40,
+      "title": "Team-to-league requests",
+      "showTitle": false,
+      "summary": "Team-to-league requests are logged, summarized and routed to the League, which decides. Teams are guests of the League, and the League keeps overriding authority.",
+      "sources": [
+        "AI Market Concierge architecture §7.4.1, §7.4.2"
+      ],
+      "status": "live"
+    },
+    {
+      "id": "development-05",
+      "stage": "development",
+      "order": 50,
+      "title": "League is its own governing body",
+      "showTitle": false,
+      "summary": "Golden Guild's League is its own governing body.",
+      "sources": [
+        "Owner decision log entry 10"
+      ],
+      "status": "live"
+    }
+  ]
+}

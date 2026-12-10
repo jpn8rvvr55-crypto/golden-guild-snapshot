@@ -4,43 +4,66 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="data:,">
 <meta name="theme-color" content="#0b1424">
-<title>Golden Guild · Top 100 target markets</title>
+<title>Top 100 target markets · Golden Guild</title>
+<meta name="description" content="The top 100 potential target markets from the Golden Guild expansion scoring system, pinned on an interactive 3D map of the lower 48, with the roadmap from onboarding to double-A.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Golden Guild">
+<meta property="og:title" content="Top 100 target markets · Golden Guild"><meta property="og:description" content="The top 100 potential target markets from the Golden Guild expansion scoring system, pinned on an interactive 3D map of the lower 48, with the roadmap from onboarding to double-A.">
+<meta property="og:url" content="https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/map/">
+<meta property="og:image" content="https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/assets/brand/share-1200x630.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Golden Guild Hockey League logo">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Top 100 target markets · Golden Guild"><meta name="twitter:description" content="The top 100 potential target markets from the Golden Guild expansion scoring system, pinned on an interactive 3D map of the lower 48, with the roadmap from onboarding to double-A.">
+<meta name="twitter:image" content="https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/assets/brand/share-1200x630.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/brand/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../assets/css/gg-tokens.css">
+<link rel="stylesheet" href="../assets/css/gg-intro.css">
 <link rel="stylesheet" href="vendor/maplibre-gl.css">
 <link rel="stylesheet" href="map.css">
+<script>document.documentElement.className += " js";</script>
 </head>
 <body class="ggm">
+<div class="intro" id="intro" aria-hidden="true" hidden>
+  <div class="intro-inner">
+    <img class="intro-logo" src="../assets/brand/GGHL-hockey-logo-FINAL-approved-2026-12-10.jpg" alt="">
+    <div class="intro-word"><span>Golden</span> <span>Guild</span></div>
+    <div class="intro-line" aria-hidden="true"></div>
+    <div class="intro-status"><i class="gg-spin" aria-hidden="true"></i><span>Loading the map</span></div>
+  </div>
+</div>
 <header class="ggm-head">
-  <span class="ggm-logo-slot"><img id="hdr-logo" class="ggm-logo-img" src="../assets/brand/gghl-logo-1-crown-shield.jpg" alt="Golden Guild Hockey League logo 1"></span>
+  <span class="ggm-logo-slot"><img id="hdr-logo" class="ggm-logo-img" src="../assets/brand/GGHL-hockey-logo-FINAL-approved-2026-12-10.jpg" alt="Golden Guild Hockey League logo"></span>
   <a class="ggm-back" href="../">‹ Back to snapshot</a>
 </header>
 
 <main>
-<section class="ggm-hero" aria-labelledby="ggm-h1">
+<section class="ggm-hero ggm-rv" aria-labelledby="ggm-h1">
   <p class="ggm-kicker">Golden Guild expansion screen</p>
   <h1 id="ggm-h1">Top 100 target markets</h1>
   <p class="ggm-lede">The top 100 overall ranks from the expansion scoring system, pinned across the lower 48. Tap any star or pin for its scores.</p>
   <div class="ggm-study" aria-labelledby="ggm-study-h">
-    <p id="ggm-study-h" class="ggm-study-h">Logo study <span>· comparison only, owner-uploaded files shown unmodified</span></p>
+    <p id="ggm-study-h" class="ggm-study-h">Logo study <span>· approved final first, then the three original concepts, all shown unmodified</span></p>
     <div class="ggm-tabs" role="tablist" aria-label="Logo study" id="logo-tabs"></div>
     <div class="ggm-pal" id="logo-pal" aria-label="Palette sampled from the selected logo"></div>
+    <p class="ggm-bslot"><span>Basketball logo — pending approval</span></p>
   </div>
 </section>
 
 <section class="ggm-mapwrap" aria-label="3D market map">
   <div id="map" class="ggm-map" role="region" aria-label="Map of the top 100 markets"></div>
-  <div class="ggm-brand"><img id="map-logo" class="ggm-logo-img" src="../assets/brand/gghl-logo-1-crown-shield.jpg" alt=""></div>
+  <div class="ggm-brand"><img id="map-logo" class="ggm-logo-img" src="../assets/brand/GGHL-hockey-logo-FINAL-approved-2026-12-10.jpg" alt=""></div>
   <div class="ggm-ctrl" role="group" aria-label="Map controls">
     <button type="button" class="ggm-cbtn" id="zin" aria-label="Zoom in">+</button>
     <button type="button" class="ggm-cbtn" id="zout" aria-label="Zoom out">−</button>
     <button type="button" class="ggm-cbtn ggm-cbtn-txt" id="reset" aria-label="Reset view">Reset</button>
   </div>
   <button type="button" id="lock" class="ggm-lock" aria-pressed="false">Tap to explore the map</button>
-  <div id="ggm-loading" class="ggm-loading" aria-hidden="true"></div>
+  <div id="ggm-loading" class="ggm-loading" role="status" aria-live="polite"><i class="gg-spin" aria-hidden="true"></i><span>Loading the map</span></div>
 </section>
 
-<section class="ggm-legend" aria-labelledby="ggm-legend-h">
+<section class="ggm-legend ggm-rv" aria-labelledby="ggm-legend-h">
   <h2 id="ggm-legend-h" class="ggm-h2">Legend</h2>
   <div class="ggm-chips" role="group" aria-label="Show or hide a category">
     <button type="button" class="ggm-chip" data-cat="hockey" aria-pressed="true"><i class="ggm-sw ggm-sw-hockey"></i>Top 10 hockey</button>
@@ -61,16 +84,17 @@
   <p class="ggm-src" id="ggm-src"></p>
 </section>
 
-<section class="ggm-stars" aria-labelledby="ggm-stars-h">
+<section class="ggm-stars ggm-rv" aria-labelledby="ggm-stars-h">
   <h2 id="ggm-stars-h" class="ggm-h2">The 30 star markets</h2>
   <div id="starlists" class="ggm-starlists"></div>
 </section>
 
-<section class="ggm-road" id="roadmap" aria-labelledby="ggm-road-h">
+<section class="ggm-road ggm-rv" id="roadmap" aria-labelledby="ggm-road-h">
   <p class="ggm-kicker">Roadmap</p>
   <h2 id="ggm-road-h" class="ggm-h2 ggm-h2-big">From onboarding to double-A</h2>
   <p class="ggm-lede" id="road-intro"></p>
   <ol id="stages" class="ggm-stages"></ol>
+  <p class="ggm-src" id="road-ver"></p>
 </section>
 </main>
 
@@ -84,7 +108,6 @@
 
 <script src="vendor/maplibre-gl.js"></script>
 <script src="data/markets.js"></script>
-<script src="data/roadmap.js"></script>
 <script src="data/logos.js"></script>
 <script src="map.js"></script>
 </body>

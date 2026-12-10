@@ -1,6 +1,6 @@
 (function(){
   "use strict";
-  var M = window.GG_MARKETS || [], META = window.GG_MARKETS_META || {}, RM = window.GG_ROADMAP || {stages:[]};
+  var M = window.GG_MARKETS || [], META = window.GG_MARKETS_META || {};
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var fine = window.matchMedia && matchMedia("(hover: hover) and (pointer: fine)").matches;
   var CAT = { hockey:"Top 10 hockey", basketball:"Top 10 basketball", dual:"Top 10 dual-sport" };
@@ -10,6 +10,25 @@
   var PIN = '<svg viewBox="-7 -7 14 14" aria-hidden="true"><circle r="5" fill="currentColor" stroke="#0b1424" stroke-width="1.5"/></svg>';
   function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
   function n(v){ return v == null ? "—" : Number(v).toLocaleString("en-US"); }
+
+  /* ---------- unified intro (first visit in a session only) + section reveals ---------- */
+  var introEl = document.getElementById("intro"), introMin = false, mapReady = false, introDone = true;
+  var seen = false; try { seen = sessionStorage.getItem("gg-intro") === "1"; } catch(e){}
+  if (introEl && !seen && !reduce && !/from=intro/.test(location.search)) {
+    introDone = false; introEl.hidden = false; introEl.classList.add("play"); document.body.style.overflow = "hidden";
+    setTimeout(function(){ introMin = true; finishIntro(); }, 2300);
+    introEl.addEventListener("click", function(){ introMin = true; finishIntro(true); });
+  } else if (introEl) { introEl.remove(); }
+  function finishIntro(force){
+    if (introDone || !(force || (introMin && mapReady))) return; introDone = true;
+    try { sessionStorage.setItem("gg-intro", "1"); } catch(e){}
+    introEl.classList.add("out"); document.body.style.overflow = "";
+    setTimeout(function(){ introEl.remove(); }, 950);
+  }
+  if ("IntersectionObserver" in window && !reduce) {
+    var rv = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("in"); rv.unobserve(e.target); } }); }, { threshold: 0.08 });
+    document.querySelectorAll(".ggm-rv").forEach(function(s){ rv.observe(s); });
+  } else { document.querySelectorAll(".ggm-rv").forEach(function(s){ s.classList.add("in"); }); }
 
   /* ---------- intro hand-off wipe ---------- */
   if (/from=intro/.test(location.search)) {
@@ -48,7 +67,7 @@
   map.on("load", function(){
     home = computeHome();
     map.setMinZoom(home.zoom - 0.5);
-    document.getElementById("ggm-loading").classList.add("done");
+    document.getElementById("ggm-loading").classList.add("done"); mapReady = true; finishIntro();
     if (reduce) { map.jumpTo(home); }
     else {
       map.jumpTo({ center: [-96.4, 36], zoom: home.zoom - 0.6, pitch: 0, bearing: -32 });
@@ -56,6 +75,7 @@
     }
     addMarkers();
   });
+  setTimeout(function(){ if (!mapReady) { var l = document.getElementById("ggm-loading"); l.querySelector("span").textContent = "The 3D map could not load on this device. The rankings below still work."; l.querySelector("i").hidden = true; mapReady = true; finishIntro(); } }, 15000);
   map.on("resize", function(){ if (map.loaded()) { home = computeHome(); map.setMinZoom(home.zoom - 0.5); } });
   document.getElementById("zin").onclick = function(){ map.zoomIn({ duration: reduce ? 0 : 400 }); };
   document.getElementById("zout").onclick = function(){ map.zoomOut({ duration: reduce ? 0 : 400 }); };
@@ -66,26 +86,25 @@
   function applyLogo(id){
     var L = LOGOS.filter(function(l){ return l.id === id; })[0] || LOGOS[0]; if (!L) return;
     ["hdr-logo", "map-logo"].forEach(function(i){ var im = document.getElementById(i); im.src = L.file; });
-    document.getElementById("hdr-logo").alt = "Golden Guild Hockey League " + L.name;
+    document.getElementById("hdr-logo").alt = "Golden Guild Hockey League logo (" + L.name + ")";
     document.body.style.setProperty("--acc", L.theme.accent); document.body.style.setProperty("--acc2", L.theme.accent2);
     tabs.querySelectorAll(".ggm-tab").forEach(function(t){ var on = t.dataset.id === L.id; t.setAttribute("aria-selected", on ? "true" : "false"); t.tabIndex = on ? 0 : -1; });
     pal.innerHTML = L.palette.map(function(h){ return '<i style="background:' + h + '" title="' + h + '"></i>'; }).join("");
     pal.setAttribute("aria-label", "Palette sampled from " + L.name + ": " + L.palette.join(", "));
     function paint(){ map.setPaintProperty("states-glow", "line-color", L.theme.accent); map.setPaintProperty("states-line", "line-color", L.theme.line); }
     if (map.isStyleLoaded()) paint(); else map.once("load", paint);
-    try { localStorage.setItem("gg-logo-study", L.id); } catch(e){}
     document.body.dataset.logo = L.id;
   }
   LOGOS.forEach(function(L){
     var b = document.createElement("button"); b.type = "button"; b.className = "ggm-tab"; b.setAttribute("role", "tab"); b.dataset.id = L.id;
-    b.innerHTML = '<img src="' + L.file + '" alt="">' + '<span>' + L.name.replace(" · ", "<br>") + '</span>';
+    b.innerHTML = '<img src="' + L.file + '" alt="">' + '<span>' + L.name.replace(" · ", "<br>") + '<small>' + (L.badge === "Approved" ? "" : L.badge) + '</small></span>';
+    if (L.badge === "Approved") b.classList.add("is-final");
     b.addEventListener("click", function(){ applyLogo(L.id); });
     b.addEventListener("keydown", function(e){ if (e.key === "ArrowRight" || e.key === "ArrowLeft") { var i = LOGOS.indexOf(L) + (e.key === "ArrowRight" ? 1 : -1); var nx = LOGOS[(i + LOGOS.length) % LOGOS.length]; applyLogo(nx.id); tabs.querySelector('[data-id="' + nx.id + '"]').focus(); } });
     tabs.appendChild(b);
   });
-  var startLogo = (location.search.match(/[?&]logo=(\d)/) || [])[1];
-  if (!startLogo) { try { startLogo = localStorage.getItem("gg-logo-study"); } catch(e){} }
-  applyLogo(startLogo || "1");
+  var startLogo = (location.search.match(/[?&]logo=(\w+)/) || [])[1];
+  applyLogo(LOGOS.some(function(l){ return l.id === startLogo; }) ? startLogo : "final");
 
   /* ---------- scroll-safe interaction lock ---------- */
   var lockBtn = document.getElementById("lock"), active = false;
@@ -186,28 +205,43 @@
     lists.appendChild(box);
   });
 
-  /* ---------- roadmap ---------- */
-  document.getElementById("road-intro").textContent = RM.intro || "";
+  /* ---------- roadmap (rendered at runtime from ../roadmap/roadmap.json) ---------- */
   var ol = document.getElementById("stages"), openStage = null, pinned = false;
-  RM.stages.forEach(function(st){
-    var li = document.createElement("li"); li.className = "ggm-stage"; li.id = "stage-" + st.id;
-    var bodyId = "sb-" + st.id;
-    li.innerHTML = '<div class="ggm-sbox">' +
-      '<button type="button" class="ggm-shead" aria-expanded="false" aria-controls="' + bodyId + '"><span class="ggm-sn">' + esc(st.n) + '</span><span><span class="ggm-st">' + esc(st.title) + '</span><span class="ggm-stl">' + esc(st.tagline) + '</span></span></button>' +
-      '<button type="button" class="ggm-sx" aria-label="Close ' + esc(st.title) + '"></button>' +
-      '<div class="ggm-sbody" id="' + bodyId + '"><div>' +
-        (st.progression ? '<ul class="ggm-prog" aria-label="Progression cycle">' + st.progression.map(function(p){ return '<li>' + esc(p) + '</li>'; }).join("") + '</ul>' : '') +
-        '<ul>' + st.points.map(function(p){ return '<li>' + esc(p) + '</li>'; }).join("") + '</ul>' +
-      '</div></div></div>';
-    ol.appendChild(li);
-    var head = li.querySelector(".ggm-shead"), x = li.querySelector(".ggm-sx");
-    head.addEventListener("click", function(){ if (openStage === li && pinned) closeStage(); else { openStageFn(li); pinned = true; } });
-    x.addEventListener("click", function(e){ e.stopPropagation(); closeStage(); head.focus({ preventScroll: true }); });
-    if (fine) {
-      li.addEventListener("mouseenter", function(){ if (!pinned) openStageFn(li); });
-      li.addEventListener("mouseleave", function(){ if (!pinned && openStage === li) closeStage(); });
-    }
-  });
+  ol.innerHTML = '<li class="ggm-rmload" role="status"><i class="gg-spin" aria-hidden="true"></i><span>Loading the roadmap</span></li>';
+  function renderRoadmap(R){
+    document.getElementById("road-intro").textContent = (R.intro && R.intro.text) || "";
+    var meta = document.getElementById("road-ver"); if (meta) meta.textContent = "Roadmap v" + R.version + " · updated " + R.updated;
+    ol.innerHTML = "";
+    var stages = R.stages.slice().sort(function(a, b){ return a.order - b.order; });
+    stages.forEach(function(st, si){
+      var items = R.items.filter(function(it){ return it.stage === st.id && it.status !== "retired"; }).sort(function(a, b){ return a.order - b.order; });
+      var li = document.createElement("li"); li.className = "ggm-stage"; li.id = "stage-" + st.id;
+      var bodyId = "sb-" + st.id, num = (si < 9 ? "0" : "") + (si + 1);
+      li.innerHTML = '<div class="ggm-sbox">' +
+        '<button type="button" class="ggm-shead" aria-expanded="false" aria-controls="' + bodyId + '"><span class="ggm-sn">' + num + '</span><span><span class="ggm-st">' + esc(st.title) + '</span><span class="ggm-stl">' + esc(st.tagline) + '</span></span></button>' +
+        '<button type="button" class="ggm-sx" aria-label="Close ' + esc(st.title) + '"></button>' +
+        '<div class="ggm-sbody" id="' + bodyId + '"><div>' +
+          (st.progression ? '<ul class="ggm-prog" aria-label="Progression cycle">' + st.progression.map(function(p){ return '<li>' + esc(p) + '</li>'; }).join("") + '</ul>' : '') +
+          '<ul>' + items.map(function(it){
+            return '<li data-id="' + esc(it.id) + '">' + (it.showTitle ? '<b>' + esc(it.title) + '. </b>' : '') + esc(it.summary) +
+              (it.status === "proposed" ? ' <span class="ggm-ptag">Proposed</span>' : '') + '</li>'; }).join("") + '</ul>' +
+        '</div></div></div>';
+      ol.appendChild(li);
+      var head = li.querySelector(".ggm-shead"), x = li.querySelector(".ggm-sx");
+      head.addEventListener("click", function(){ if (openStage === li && pinned) closeStage(); else { openStageFn(li); pinned = true; } });
+      x.addEventListener("click", function(e){ e.stopPropagation(); closeStage(); head.focus({ preventScroll: true }); });
+      if (fine) {
+        li.addEventListener("mouseenter", function(){ if (!pinned) openStageFn(li); });
+        li.addEventListener("mouseleave", function(){ if (!pinned && openStage === li) closeStage(); });
+      }
+    });
+    if ("IntersectionObserver" in window && !reduce) {
+      var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }); }, { threshold: 0.15 });
+      ol.querySelectorAll(".ggm-stage").forEach(function(s){ io.observe(s); });
+    } else { ol.querySelectorAll(".ggm-stage").forEach(function(s){ s.classList.add("in"); }); }
+  }
+  fetch("../roadmap/roadmap.json", { cache: "no-cache" }).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }).then(renderRoadmap)
+    .catch(function(){ ol.innerHTML = '<li class="ggm-rmload"><span>The roadmap could not be loaded. Please refresh the page.</span></li>'; });
   function openStageFn(li){
     if (openStage && openStage !== li) { openStage.classList.remove("is-open"); openStage.querySelector(".ggm-shead").setAttribute("aria-expanded", "false"); pinned = false; }
     openStage = li; li.classList.add("is-open"); li.querySelector(".ggm-shead").setAttribute("aria-expanded", "true");
@@ -219,8 +253,4 @@
   }
   document.addEventListener("pointerdown", function(e){ if (openStage && !(e.target.closest && e.target.closest(".ggm-stage"))) closeStage(); });
   document.addEventListener("keydown", function(e){ if (e.key === "Escape") { closeCard(); closeStage(); } });
-  if ("IntersectionObserver" in window && !reduce) {
-    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }); }, { threshold: 0.15 });
-    document.querySelectorAll(".ggm-stage").forEach(function(s){ io.observe(s); });
-  } else { document.querySelectorAll(".ggm-stage").forEach(function(s){ s.classList.add("in"); }); }
 })();
