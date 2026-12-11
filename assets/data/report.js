@@ -2314,7 +2314,6 @@ window.GG_REPORT = {
         "cue": "Next: the proof",
         "parts": [
           "benefits",
-          "included",
           "ladder"
         ]
       },
@@ -2382,7 +2381,7 @@ window.GG_REPORT = {
     },
     "cta2": {
       "label": "Everything included",
-      "href": "#included"
+      "href": "#included-franchise-benefits"
     },
     "chips": [
       {

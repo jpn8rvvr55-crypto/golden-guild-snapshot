@@ -469,3 +469,4 @@ ol.mp::before { content: ""; position: absolute; left: 29px; top: 30px; bottom: 
   .ib-g-c { grid-column: 2; grid-row: 1; justify-self: end; }
   .ib-g-n { grid-column: 1 / -1; grid-row: 2; font-size: 16px; overflow-wrap: normal; word-break: normal; hyphens: none; }
 }
+#sec-org .ib { background: #F4F5F7; margin-top: 26px; }

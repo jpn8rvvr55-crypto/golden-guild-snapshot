@@ -455,7 +455,8 @@
       '<div class="org-support"><div class="org-support-h">' + icon("people", "vi vi-s") + esc(o.supportTitle) + '</div><div class="og-support">' +
       (o.support || []).map(function (s) { s = Object.assign({ dashed: true }, s); return keep(s) ? '<div class="og-legacy">' + orgNode(s) + '</div>' : orgTile(s); }).join("") + '</div>' +
       (o.supportNote ? '<p class="org-note">' + esc(o.supportNote) + '</p>' : "") + '</div>' +
-      (o.reviewPanel ? '<div id="rp-host">' + reviewPanel(o.reviewPanel) + '</div>' : "");
+      (o.reviewPanel ? '<div id="rp-host">' + reviewPanel(o.reviewPanel) + '</div>' : "") +
+      includedBenefitsBlock();
   }
 
   /* ---------- 4b. Review panel: open seats (owner directive, voice, Dec 10, 2026, 6:17 PM CT) ----------
@@ -708,6 +709,7 @@
     var c = /due diligence/i.test(st) ? " vchip-dd" : /owner approval/i.test(st) ? " vchip-own" : "";
     return '<span class="vchip ib-st' + c + '">' + esc(st) + '</span>';
   }
+  function includedBenefitsBlock() { return partIncluded(); }
   function partIncluded() {
     var I = R.includedBenefits; if (!I || !(I.categories || []).length) return "";
     var cats = I.categories, total = 0;
@@ -728,7 +730,7 @@
             sbcArt(t.icon) + '<span class="ib-txt"><span class="ib-name">' + esc(t.name) + '</span><span class="ib-line">' + esc(t.line) + '</span>' + ibChip(t.status) + '</span></button>' + popSrc(t.name, d) + '</div>';
         }).join("") + '</div></div>';
     }).join("");
-    return '<div class="ib" id="included" data-rv><div class="ib-head"><h3 class="ib-h">' + icon("trophy", "vi ib-h-ic") + esc(I.title) + '</h3><span class="vchip vchip-pill ib-total">' + total + ' included</span></div>' +
+    return '<div class="ib" id="included-franchise-benefits" data-rv><div class="ib-head"><h3 class="ib-h">' + icon("trophy", "vi ib-h-ic") + esc(I.title) + '</h3><span class="vchip vchip-pill ib-total">' + total + ' included</span></div>' +
       '<p class="ib-sub">' + esc(I.sub) + '</p>' + hub + '<div class="ib-body">' + groups + '</div>' + (I.note ? '<p class="ib-note">' + icon("shield", "vi vi-s") + esc(I.note) + '</p>' : "") + '</div>';
   }
   function ibWire(root) {
@@ -909,7 +911,7 @@
     });
     // Review panel seat buttons (saved on this device only)
     rpWire(document.getElementById("rp-host"));
-    ibWire(document.getElementById("included"));
+    ibWire(document.getElementById("included-franchise-benefits"));
   }
 
   /* Motion: reveal once on entering view; scroll-linked camera (transform only, rAF, passive listeners,
