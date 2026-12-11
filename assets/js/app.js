@@ -552,8 +552,8 @@
     return '<section class="btmu" aria-labelledby="btmu-title">' + radios +
       '<p class="btmu-kicker" id="btmu-title">' + icon("film", "vi vi-s") + ' The film \u00b7 Golden Guild: Built to Move Up</p>' +
       '<div class="btmu-layout"><div class="btmu-media">' +
-      '<video class="btmu-video" controls playsinline preload="none" poster="' + BASE + 'intro/media/btmu-poster-premium-v2.jpg" aria-label="Narrated video: an AI voice reads Golden Guild: Built to Move Up over cinematic hockey-rink visuals.">' +
-      '<source src="' + BASE + 'intro/media/btmu-narrated-premium-v2.mp4" type="video/mp4"></video>' +
+      '<video class="btmu-video" controls playsinline preload="none" poster="' + BASE + 'intro/media/btmu-poster-premium-v3.jpg" aria-label="Narrated video: an AI voice reads Golden Guild: Built to Move Up over cinematic hockey-rink visuals.">' +
+      '<source src="' + BASE + 'intro/media/btmu-narrated-premium-v3.mp4" type="video/mp4"></video>' +
       '<p class="btmu-cap">' + icon("film", "vi vi-s") + 'Narrated by an AI voice.</p></div>' +
       '<div class="btmu-stage"><div class="btmu-tabs" role="group" aria-label="Presentation beats">' + tabs + '</div>' +
       '<div class="btmu-panels" aria-live="polite">' + panels + '</div>' +
