@@ -206,27 +206,6 @@ body[data-pkg-view="dual"] .gg-side[data-pkg="single"] { display: none; }
 .tl-branch-svg { display: block; width: 60px; height: 40px; margin-left: -24px; }
 .tl-branch-card .tl-btn { border: 2px dashed var(--tl-branch); background: #e9e9e7; }
 
-/* ---- 11. Personal-content scan ---- */
-.scan-list { display: flex; flex-direction: column; gap: 10px; }
-.scan-row {
-  display: flex; justify-content: space-between; align-items: center; gap: 12px;
-  border: 1.5px solid var(--gg-line); border-radius: 12px; padding: 14px 18px;
-}
-.scan-name { font-size: 18px; font-weight: 700; }
-.scan-count { font-size: 24px; font-weight: 700; }
-
-/* ---- 12. Creative IP Log ---- */
-.ip-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 14px; }
-.ip-card { display: flex; flex-direction: column; gap: 8px; }
-.ip-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
-.ip-status { display: inline-block; border-radius: 999px; padding: 4px 14px; font-size: 16px; font-weight: 700; border: 1.5px solid var(--gg-line); }
-.ip-status-active { background: #e6f4ea; }
-.ip-status-parked { background: #fdf3d7; }
-.ip-status-retired { background: #ececec; }
-.ip-grid { display: grid; grid-template-columns: minmax(0,1fr); gap: 8px 16px; }
-.ip-id { font-size: 15px; font-weight: 700; color: var(--gg-sec); margin-right: 6px; }
-.ip-status-superseded { background: #ececec; }
-.ip-empty { border: 2px dashed var(--gg-line); border-radius: 12px; padding: 18px; font-size: 17px; }
 
 /* ---- 13. Footer ---- */
 .site-footer { margin-top: 28px; padding: 16px 0; border-top: 2px solid var(--gg-line); font-size: 16px; font-weight: 700; text-align: center; }
@@ -249,7 +228,6 @@ body[data-pkg-view="dual"] .gg-side[data-pkg="single"] { display: none; }
   .gg-gcards { display: none; }
   .org-fns { grid-template-columns: repeat(3, minmax(0,1fr)); }
   .org-support-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); }
-  .ip-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .tl-wrap { padding: 24px; }
   .tl-item { grid-template-columns: 56px minmax(0,1fr); }
   .tl-rail::before { left: 26px; }
@@ -390,7 +368,7 @@ label.btmu-next { background: var(--tl-gold); color: #0f1b2d; }
      Organization tree / company structure).
    Data-heavy areas: soft neutral #F4F5F7.
      Root page: sections 2-9 (financial snapshot, timeline, market tracks, fees,
-     footnotes, personal-content scan, Creative IP Log, Breakout Roadmap) and footer.
+     footnotes, Breakout Roadmap) and footer.
    Styles only: no content changes. The page canvas is navy; data sections paint
    a full-bleed neutral band with a box-shadow spread, clipped horizontally so
    phones never scroll sideways.
@@ -424,7 +402,7 @@ body { background: var(--gg-brand-navy); }
 #app > header :focus-visible, .site-tools :focus-visible, #sec-org > .gg-sec-sum:focus-visible, #sec-org .org-toolbar :focus-visible { outline-color: var(--gg-on-navy-gold); }
 
 /* Neutral band: data sections 2-9 and footer */
-#sec-financial, #sec-timeline, #sec-market, #sec-fees, #sec-footnotes, #sec-scan, #sec-iplog, #sec-breakout-roadmap,
+#sec-financial, #sec-timeline, #sec-market, #sec-fees, #sec-footnotes, #sec-breakout-roadmap,
 .site-footer {
   position: relative; z-index: 0;
   margin-left: -16px; margin-right: -16px; padding-left: 16px; padding-right: 16px;
@@ -437,7 +415,7 @@ body { background: var(--gg-brand-navy); }
 .site-footer { clip-path: inset(0 -100vmax -100vmax -100vmax); } /* carry the neutral band to the bottom edge */
 
 @media (min-width: 820px) {
-  #sec-financial, #sec-timeline, #sec-market, #sec-fees, #sec-footnotes, #sec-scan, #sec-iplog, #sec-breakout-roadmap,
+  #sec-financial, #sec-timeline, #sec-market, #sec-fees, #sec-footnotes, #sec-breakout-roadmap,
   .site-footer { margin-left: -24px; margin-right: -24px; padding-left: 24px; padding-right: 24px; }
 }
 @media print {

@@ -187,7 +187,7 @@ a { color: var(--gold-3); text-underline-offset: 3px; }
 .beats-inner { position: relative; max-width: 1180px; margin: 0 auto; padding: 0 18px; }
 .beats-title { margin: 0 0 26px; font-family: var(--display); font-weight: 700; font-size: clamp(32px, 8.4vw, 60px); line-height: 1.08; color: var(--ice); }
 
-.progress { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; margin-bottom: 18px; }
+.progress { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin-bottom: 18px; }
 .prog-seg { appearance: none; border: 0; background: none; color: var(--ink-2); padding: 12px 2px 6px; min-height: 52px; cursor: pointer; text-align: left; font: inherit; display: flex; flex-direction: column; gap: 10px; border-radius: 10px; touch-action: manipulation; transition: color .3s var(--ease), transform .2s var(--ease); }
 .prog-seg:hover, .prog-seg:focus-visible { color: var(--ice); }
 .prog-seg:active { transform: scale(.96); }
@@ -315,7 +315,7 @@ a { color: var(--gold-3); text-underline-offset: 3px; }
 .gg-h3 { font-family: var(--display); font-size: 24px; line-height: 1.3; font-weight: 700; margin: 26px 0 10px; color: var(--gold-3); }
 .gg-cnt { font-family: var(--text); font-size: 16px; font-weight: 600; color: var(--ink-2); margin-left: 8px; }
 .gg-cards { display: flex; flex-direction: column; gap: 14px; }
-.gg-card, .gg-pair, .scan-row, .ip-empty {
+.gg-card, .gg-pair {
   border: 1px solid var(--line-2); border-radius: 16px; padding: 18px; background: rgba(4,11,22,.35);
   transition: transform .35s var(--ease), border-color .35s var(--ease), box-shadow .35s var(--ease);
 }
@@ -415,21 +415,6 @@ body[data-pkg-view="dual"] .gg-side[data-pkg="single"] { display: none; }
 .tl-branch-svg { display: block; width: 60px; height: 40px; margin-left: -24px; }
 .tl-branch-card .tl-btn { border: 1.5px dashed var(--line-2); background: rgba(238,246,251,.05); }
 
-/* Scan + IP log */
-.scan-list { display: flex; flex-direction: column; gap: 10px; }
-.scan-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 18px; }
-.scan-name { font-size: 18px; font-weight: 800; }
-.scan-count { font-family: var(--display); font-size: 28px; font-weight: 700; color: var(--gold-3); }
-.ip-filters { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0 16px; }
-.ip-card { display: flex; flex-direction: column; gap: 8px; }
-.ip-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
-.ip-status { display: inline-block; border-radius: 999px; padding: 4px 14px; font-size: 15px; font-weight: 800; border: 1px solid var(--line-2); }
-.ip-status-active { background: rgba(110, 210, 150, .16); color: #b9f0cf; border-color: rgba(110,210,150,.5); }
-.ip-status-parked { background: rgba(212,175,55,.16); color: var(--gold-3); border-color: var(--line); }
-.ip-status-retired, .ip-status-superseded { background: rgba(238,246,251,.08); color: var(--ink-2); }
-.ip-grid { display: grid; grid-template-columns: minmax(0,1fr); gap: 6px 16px; }
-.ip-id { font-size: 15px; font-weight: 800; color: var(--gold-3); margin-right: 6px; }
-.ip-empty { border-style: dashed; font-size: 17px; }
 
 .site-footer { margin-top: 30px; padding: 24px 0 calc(24px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); font-size: 16px; font-weight: 700; text-align: center; color: var(--ink-2); }
 .site-footer::before { content: ""; display: block; width: 72px; height: 72px; margin: 0 auto 12px; border: 4px solid #fff; border-radius: 18px; background: #fff url("../../../assets/brand/GGHL-hockey-logo-FINAL-approved-2026-12-10.jpg") center / contain no-repeat; box-shadow: 0 0 0 2px rgba(206,156,69,.7); }
@@ -463,8 +448,6 @@ body[data-pkg-view="dual"] .gg-side[data-pkg="single"] { display: none; }
   .gg-gcards { display: none; }
   .org-fns { grid-template-columns: repeat(3, minmax(0,1fr)); }
   .org-support-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); }
-  .ip-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
-  .ip-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); }
   .tl-wrap { padding: 26px; }
   .tl-item { grid-template-columns: 56px minmax(0,1fr); }
   .tl-rail::before { left: 26px; }

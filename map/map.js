@@ -82,7 +82,8 @@
   document.getElementById("reset").onclick = function(){ if (home) map.easeTo(Object.assign({ duration: reduce ? 0 : 1400 }, home)); closeCard(); };
 
   /* ---------- logo study ---------- */
-  var LOGOS = window.GG_LOGOS || [], tabs = document.getElementById("logo-tabs"), pal = document.getElementById("logo-pal");
+  /* Retired concepts are off the public map (Seat 41 brief, owner directives Dec 10, 2026): approved finals only. */
+  var LOGOS = (window.GG_LOGOS || []).filter(function(l){ return l.badge === "Approved"; }), tabs = document.getElementById("logo-tabs"), pal = document.getElementById("logo-pal");
   function applyLogo(id){
     var L = LOGOS.filter(function(l){ return l.id === id; })[0] || LOGOS[0]; if (!L) return;
     ["hdr-logo", "map-logo"].forEach(function(i){ var im = document.getElementById(i); im.src = L.file; });
@@ -209,31 +210,24 @@
   var ol = document.getElementById("stages"), openStage = null, pinned = false;
   ol.innerHTML = '<li class="ggm-rmload" role="status"><i class="gg-spin" aria-hidden="true"></i><span>Loading the roadmap</span></li>';
   function renderRoadmap(R){
-    document.getElementById("road-intro").textContent = (R.intro && R.intro.text) || "";
-    var meta = document.getElementById("road-ver"); if (meta) meta.textContent = "Roadmap v" + R.version + " · updated " + R.updated;
+    var iw = document.getElementById("road-intro-w"), it = (R.intro && R.intro.text) || "";
+    if (iw && it) iw.innerHTML = '<button type="button" class="ggm-info" data-pop aria-haspopup="dialog" aria-expanded="false" data-pop-title="Golden Guild" data-excerpt="' + esc(it.split(/,/)[0]) + '">About Golden Guild</button><div class="pop-src" hidden><p>' + esc(it) + '</p></div>';
     ol.innerHTML = "";
     var stages = R.stages.slice().sort(function(a, b){ return a.order - b.order; });
     stages.forEach(function(st, si){
       var items = R.items.filter(function(it){ return it.stage === st.id && it.status !== "retired"; }).sort(function(a, b){ return a.order - b.order; });
       var li = document.createElement("li"); li.className = "ggm-stage"; li.id = "stage-" + st.id;
       var bodyId = "sb-" + st.id, num = (si < 9 ? "0" : "") + (si + 1);
+      /* Stage = one tap target: a long-press (or mouse hover) shows its tagline, a tap opens its talking points in a pop-up. */
       li.innerHTML = '<div class="ggm-sbox">' +
-        '<button type="button" class="ggm-shead" aria-expanded="false" aria-controls="' + bodyId + '"><span class="ggm-sn">' + num + '</span><span><span class="ggm-st">' + esc(st.title) + '</span><span class="ggm-stl">' + esc(st.tagline) + '</span></span></button>' +
-        '<button type="button" class="ggm-sx" aria-label="Close ' + esc(st.title) + '"></button>' +
-        '<div class="ggm-sbody" id="' + bodyId + '"><div>' +
+        '<button type="button" class="ggm-shead" data-pop aria-haspopup="dialog" aria-expanded="false" data-pop-title="' + esc(st.title) + '" data-excerpt="' + esc(st.tagline) + '"><span class="ggm-sn">' + num + '</span><span><span class="ggm-st">' + esc(st.title) + '</span><span class="ggm-stl">' + esc(st.tagline) + '</span></span></button>' +
+        '<div class="pop-src" hidden id="' + bodyId + '"><div>' +
           (st.progression ? '<ul class="ggm-prog" aria-label="Progression cycle">' + st.progression.map(function(p){ return '<li>' + esc(p) + '</li>'; }).join("") + '</ul>' : '') +
           '<ul>' + items.map(function(it){
             return '<li data-id="' + esc(it.id) + '">' + (it.showTitle ? '<b>' + esc(it.title) + '. </b>' : '') + esc(it.summary) +
               (it.status === "proposed" ? ' <span class="ggm-ptag">Proposed</span>' : '') + '</li>'; }).join("") + '</ul>' +
         '</div></div></div>';
       ol.appendChild(li);
-      var head = li.querySelector(".ggm-shead"), x = li.querySelector(".ggm-sx");
-      head.addEventListener("click", function(){ if (openStage === li && pinned) closeStage(); else { openStageFn(li); pinned = true; } });
-      x.addEventListener("click", function(e){ e.stopPropagation(); closeStage(); head.focus({ preventScroll: true }); });
-      if (fine) {
-        li.addEventListener("mouseenter", function(){ if (!pinned) openStageFn(li); });
-        li.addEventListener("mouseleave", function(){ if (!pinned && openStage === li) closeStage(); });
-      }
     });
     if ("IntersectionObserver" in window && !reduce) {
       var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }); }, { threshold: 0.15 });

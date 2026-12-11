@@ -4,22 +4,22 @@ window.GG_REPORT = {
   "_comment": "Golden Guild interactive report content. Edit values here; index.html + assets/js/app.js render them. See README 'How to edit'.",
   "meta": {
     "title": "Golden Guild: company structure, financial snapshot and roadmap",
-    "subtitle": "Internal report as of Dec 9, 2026. Top-to-bottom org tree, financial snapshot, timeline, market tracks and footnotes.",
-    "footer": "Internal — not for distribution · AI-prepared, not legal or financial advice",
+    "subtitle": "Snapshot as of Dec 9, 2026. Fees, financial snapshot, market tracks, timeline, roadmap, org tree and footnotes.",
+    "footer": "AI-prepared, not legal or financial advice",
     "lastUpdated": "Dec 9, 2026, 5:42 PM CT"
   },
-  /* ===== SECTION LIST: order, numbers and titles of the collapsible sections ===== */
+  /* ===== SECTION LIST: section numbers follow their order of appearance in the seven-step arc (see "arc" below) ===== */
   "sections": [
     {
       "id": "org",
-      "number": "1",
+      "number": "2",
       "title": "Organization tree",
       "type": "org",
       "navTitle": "Organization tree"
     },
     {
       "id": "financial",
-      "number": "2",
+      "number": "5",
       "title": "Financial snapshot",
       "type": "blocks",
       "blocks": [
@@ -73,8 +73,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Buy-In: $225K",
                 "detail": "Only when both sports are bought together, one-time"
-              },
-              "source": "fee-sections draft §2.1–2.3"
+              }
             },
             {
               "id": "p05",
@@ -86,8 +85,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport: $45K · $112.5K · $67.5K",
                 "detail": "Deposit at signing ($22.5K non-refundable) · 7 days before the combine · 7 days before Jamboree Series filming"
-              },
-              "source": "fee-sections draft §2.4"
+              }
             },
             {
               "id": "p06",
@@ -99,8 +97,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Add Other Sport: N/A",
                 "detail": "Applies only to single-sport buyers"
-              },
-              "source": "fee-sections draft §2.7"
+              }
             },
             {
               "id": "p07",
@@ -112,8 +109,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Clawback: $25K, once in total",
                 "detail": "Only if a franchise ends early by the Dual Owner's default"
-              },
-              "source": "fee-sections draft §2.6"
+              }
             },
             {
               "id": "p08",
@@ -125,8 +121,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Royalty: 5% of gross",
                 "detail": "Paid monthly · same for both packages (fee-sections draft §3.1; DR-1, Dec 9, 12:03 PM CT) · see footnote 6"
-              },
-              "source": "fee-sections draft §3.1; ROADMAP DR-1"
+              }
             },
             {
               "id": "p09",
@@ -138,8 +133,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Marketing Fund: 2.5% of gross",
                 "detail": "Same for both packages (fee-sections draft §4.1)"
-              },
-              "source": "fee-sections draft §4.1"
+              }
             },
             {
               "id": "p10",
@@ -151,8 +145,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport License/yr: $22.5K (from S2, no stacking)",
                 "detail": "Per franchise per League season, from the franchise's own season 2; does not stack by default"
-              },
-              "source": "fee-sections draft §5.1–5.5; ROADMAP DR-1"
+              }
             },
             {
               "id": "p11",
@@ -164,8 +157,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Min Royalty: $12.5K/franchise/season (from own S3)",
                 "detail": "Separate minimum for each team · same for both packages (fee-sections draft §6.2)"
-              },
-              "source": "fee-sections draft §6.1–6.3"
+              }
             },
             {
               "id": "p12",
@@ -177,8 +169,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Tech Fee: $299/Location/month",
                 "detail": "One CRM account covers both franchises; same base price for both packages (fee-sections draft §7.2)"
-              },
-              "source": "fee-sections draft §7.2, §7.5, §7.7"
+              }
             },
             {
               "id": "p13",
@@ -188,8 +179,7 @@ window.GG_REPORT = {
               },
               "dual": {
                 "headline": "Dual-Sport Renewal Fee: not on file"
-              },
-              "source": "fee-sections draft §9.4"
+              }
             },
             {
               "id": "p14",
@@ -199,8 +189,7 @@ window.GG_REPORT = {
               },
               "dual": {
                 "headline": "Dual-Sport Transfer Fee: not on file"
-              },
-              "source": "fee-sections draft §9.5"
+              }
             }
           ]
         },
@@ -221,7 +210,6 @@ window.GG_REPORT = {
               "id": "i16",
               "label": "Tier 2 Markets: mall or casino retrofit; 110 found · 47 cleared",
               "pill": "Screened Dec 10",
-              "source": "mall-arena-study/tier2-retrofit-search-20261210 golden-guild-tier2-retrofit-candidates.xlsx",
               "notes": [
                 "Retrofit standard: Two-story anchor conversion (e.g., Dillard's): open floor as arena floor, upper level for seating and concourse concessions, three-tier bowl; gates: room for ~1,000 seats and event parking (ADA per due diligence).",
                 "Top 10 by Tier 2 score (0–100): Valley West Mall, West Des Moines IA 77.8 · Towne Mall Galleria, Middletown OH 73.4 · Eastpoint Mall, Dundalk MD 72.9 · Enfield Square, Enfield CT 72.9 · Sunrise Mall, East Massapequa NY 72.3 · Heritage Park Mall, Midwest City OK 71.7 · Galleria at White Plains, White Plains NY 70.2 · DeSoto Square Mall, Bradenton FL 69.8 · Oak View Mall, Omaha NE 68.8 · Northlake Mall, Tucker GA 68.7. Plus 37 more cleared.",
@@ -262,7 +250,6 @@ window.GG_REPORT = {
               "notes": [
                 "Separate track from the Tier 2 retrofit target."
               ],
-              "source": "mall-arena-study/feasibility-study.md §5; expansion-screen.xlsx Tier Summary",
               "type": "card"
             },
             {
@@ -271,7 +258,6 @@ window.GG_REPORT = {
               "notes": [
                 "Leasing is a valid entry path alongside building. See footnote 8."
               ],
-              "source": "lease-research/lease-research.md",
               "type": "card"
             },
             {
@@ -280,7 +266,6 @@ window.GG_REPORT = {
               "notes": [
                 "Separate track from the modular baseline."
               ],
-              "source": "Owner decision, Dec 9, 3:19 PM CT",
               "type": "card"
             },
             {
@@ -289,13 +274,11 @@ window.GG_REPORT = {
               "notes": [
                 "Downgraded to info only by owner directive, Dec 10, 2026, 6:21 PM CT (footnote 5)."
               ],
-              "source": "expansion-screen.xlsx Tier Methodology",
               "type": "card"
             },
             {
               "id": "i23",
               "label": "Tier 1 Reference Cost: Per due diligence",
-              "source": "mall-arena-study golden-guild-mall-arena-feasibility.xlsx Missing_Inputs",
               "type": "card"
             },
             {
@@ -304,7 +287,6 @@ window.GG_REPORT = {
               "notes": [
                 "Per due diligence."
               ],
-              "source": "mall-arena-study feasibility.xlsx Side_by_Side",
               "type": "card"
             },
             {
@@ -313,7 +295,6 @@ window.GG_REPORT = {
               "notes": [
                 "Reference only, not the Golden Guild baseline. All three fail the $15M modular-baseline gate."
               ],
-              "source": "mall-arena-study/feasibility-study.md §5",
               "type": "card"
             },
             {
@@ -322,13 +303,11 @@ window.GG_REPORT = {
               "notes": [
                 "Pass/fail against the $15M modular-baseline gate. Break-even about 61,100 sf."
               ],
-              "source": "mall-arena-study feasibility.xlsx Side_by_Side",
               "type": "card"
             },
             {
               "id": "i27",
               "label": "Basketball-Only Build-Out Cost and Timeline: Per due diligence",
-              "source": "expansion-screen.xlsx T1B Basketball-Only",
               "type": "card"
             },
             {
@@ -337,7 +316,6 @@ window.GG_REPORT = {
               "notes": [
                 "48 casino venues with no ice documented."
               ],
-              "source": "expansion-screen.xlsx Tier Summary",
               "type": "card"
             },
             {
@@ -346,7 +324,6 @@ window.GG_REPORT = {
               "notes": [
                 "Venue rent is not deductible from Gross Revenue."
               ],
-              "source": "legal/franchise-agreement-fee-sections-draft.md §1.7(c)",
               "type": "card"
             },
             {
@@ -355,13 +332,11 @@ window.GG_REPORT = {
               "notes": [
                 "Per 10,000 leasable sf per year. Scenarios, not forecasts."
               ],
-              "source": "mall-arena-study/feasibility-study.md §7",
               "type": "card"
             },
             {
               "id": "i31",
               "label": "Modular and Tier 1 Timelines: not on file",
-              "source": "mall-arena-study feasibility.xlsx Missing_Inputs",
               "type": "card"
             },
             {
@@ -370,7 +345,6 @@ window.GG_REPORT = {
               "notes": [
                 "No separate discovery or venue-upgrade cost path is named in the files."
               ],
-              "source": "Searched mall-arena-study, expansion-screen.xlsx",
               "type": "card"
             }
           ]
@@ -387,7 +361,6 @@ window.GG_REPORT = {
               "notes": [
                 "Hockey and basketball launch together under one League franchisor."
               ],
-              "source": "legal/franchise-agreement-fee-sections-draft.md (product structure note)",
               "type": "card"
             }
           ]
@@ -409,8 +382,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Buy-In: $225K",
                 "detail": "Only when both sports are bought together, one-time"
-              },
-              "source": "fee-sections draft §2.1–2.3"
+              }
             },
             {
               "id": "p35",
@@ -422,8 +394,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport: $45K · $112.5K · $67.5K",
                 "detail": "Deposit at signing ($22.5K non-refundable) · 7 days before the combine · 7 days before Jamboree Series filming"
-              },
-              "source": "fee-sections draft §2.4"
+              }
             },
             {
               "id": "p36",
@@ -435,8 +406,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Add Other Sport: N/A",
                 "detail": "Applies only to single-sport buyers"
-              },
-              "source": "fee-sections draft §2.7"
+              }
             },
             {
               "id": "p37",
@@ -448,8 +418,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Clawback: $25K, once in total",
                 "detail": "Only if a franchise ends early by the Dual Owner's default"
-              },
-              "source": "fee-sections draft §2.6"
+              }
             },
             {
               "id": "p38",
@@ -461,8 +430,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Royalty: 5% of gross",
                 "detail": "Paid monthly · same for both packages (fee-sections draft §3.1; DR-1, Dec 9, 12:03 PM CT) · see footnote 6"
-              },
-              "source": "fee-sections draft §3.1; ROADMAP DR-1"
+              }
             },
             {
               "id": "p39",
@@ -474,8 +442,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Marketing Fund: 2.5% of gross",
                 "detail": "Same for both packages (fee-sections draft §4.1)"
-              },
-              "source": "fee-sections draft §4.1"
+              }
             },
             {
               "id": "p40",
@@ -487,8 +454,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport License/yr: $22.5K (from S2, no stacking)",
                 "detail": "Per franchise per League season, from the franchise's own season 2; does not stack by default"
-              },
-              "source": "fee-sections draft §5.1–5.5; ROADMAP DR-1"
+              }
             },
             {
               "id": "p41",
@@ -500,8 +466,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Min Royalty: $12.5K/franchise/season (from own S3)",
                 "detail": "Separate minimum for each team · same for both packages (fee-sections draft §6.2)"
-              },
-              "source": "fee-sections draft §6.1–6.3"
+              }
             },
             {
               "id": "p42",
@@ -513,8 +478,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Tech Fee: $299/Location/month",
                 "detail": "One CRM account covers both franchises; same base price for both packages (fee-sections draft §7.2)"
-              },
-              "source": "fee-sections draft §7.2, §7.5, §7.7"
+              }
             },
             {
               "id": "p43",
@@ -524,8 +488,7 @@ window.GG_REPORT = {
               },
               "dual": {
                 "headline": "Dual-Sport Renewal Fee: not on file"
-              },
-              "source": "fee-sections draft §9.4"
+              }
             },
             {
               "id": "p44",
@@ -535,8 +498,7 @@ window.GG_REPORT = {
               },
               "dual": {
                 "headline": "Dual-Sport Transfer Fee: not on file"
-              },
-              "source": "fee-sections draft §9.5"
+              }
             }
           ]
         },
@@ -552,19 +514,16 @@ window.GG_REPORT = {
               "notes": [
                 "Includes tickets, local sponsorship, merchandise, concessions, local media, camps and youth programs, fan memberships, parking and facility sub-rentals. Excludes taxes, refunds, and revenue the League or Golden Guild collects and distributes."
               ],
-              "source": "fee-sections draft §1.7(a)–(b)",
               "type": "card"
             },
             {
               "id": "i46",
               "label": "Ticket Price: not on file",
-              "source": "gamified-attendance model, Inputs GG-07",
               "type": "card"
             },
             {
               "id": "i47",
               "label": "Sponsorship Pricing: not on file",
-              "source": "gamified-attendance model, Inputs GG-07, D-18",
               "type": "card"
             },
             {
@@ -573,7 +532,6 @@ window.GG_REPORT = {
               "notes": [
                 "Tokens are closed-loop with no cash value."
               ],
-              "source": "gg-repo/docs/parked/gamified-attendance-ideas.md",
               "type": "card"
             }
           ]
@@ -600,7 +558,6 @@ window.GG_REPORT = {
               "notes": [
                 "Extra net per franchise, before Golden Guild cost inputs that are still missing."
               ],
-              "source": "gamified-attendance/golden-guild-gamified-attendance-model.xlsx Monetization_Schedule",
               "type": "card"
             },
             {
@@ -619,7 +576,6 @@ window.GG_REPORT = {
               "notes": [
                 "Same basis."
               ],
-              "source": "gamified-attendance model, Monetization_Schedule",
               "type": "card"
             },
             {
@@ -638,7 +594,6 @@ window.GG_REPORT = {
               "notes": [
                 "Same basis."
               ],
-              "source": "gamified-attendance model, Monetization_Schedule",
               "type": "card"
             }
           ]
@@ -655,7 +610,6 @@ window.GG_REPORT = {
               "notes": [
                 "Enrollment and population are not gates."
               ],
-              "source": "expansion-screen.xlsx Tier Methodology",
               "type": "card"
             },
             {
@@ -664,7 +618,6 @@ window.GG_REPORT = {
               "notes": [
                 "107 of the passes are scored."
               ],
-              "source": "expansion-screen.xlsx Tier Summary",
               "type": "card"
             },
             {
@@ -673,7 +626,6 @@ window.GG_REPORT = {
               "notes": [
                 "Separate track from the modular baseline."
               ],
-              "source": "Owner decision, Dec 9, 3:19 PM CT",
               "type": "card"
             },
             {
@@ -682,7 +634,6 @@ window.GG_REPORT = {
               "notes": [
                 "Separate track from the Tier 2 retrofit target."
               ],
-              "source": "mall-arena-study/feasibility-study.md §5",
               "type": "card"
             },
             {
@@ -691,13 +642,11 @@ window.GG_REPORT = {
               "notes": [
                 "Condition rating and cost vs the modular baseline are now Per due diligence (info only). See footnote 5."
               ],
-              "source": "mall-arena-study/tier2-retrofit-search-20261210 golden-guild-tier2-retrofit-candidates.xlsx Method",
               "type": "card"
             },
             {
               "id": "i57",
               "label": "Under-Threshold Mall Sub-Study: 39 markets · 31 cleared under the Dec 10 gates (was 0)",
-              "source": "mall-arena-study/tier2-retrofit-search-20261210 golden-guild-tier2-retrofit-candidates.xlsx",
               "type": "card"
             },
             {
@@ -706,13 +655,11 @@ window.GG_REPORT = {
               "notes": [
                 "Court of 1,000+ seats, no qualifying rink."
               ],
-              "source": "expansion-screen.xlsx Tier Summary",
               "type": "card"
             },
             {
               "id": "i59",
               "label": "Casino Retrofit Group (Tier 2): 6 showrooms under 1,000 seats + MGM Grand Garden Arena; 0 cleared (4 route to Tier 1, 2 footprint unverified, 1 too small)",
-              "source": "mall-arena-study/tier2-retrofit-search-20261210 golden-guild-tier2-retrofit-candidates.xlsx Casino Retrofit",
               "type": "card"
             }
           ]
@@ -729,7 +676,7 @@ window.GG_REPORT = {
     },
     {
       "id": "market",
-      "number": "4",
+      "number": "1",
       "title": "Market tracks: mall-revitalization arena study, basketball-only and casinos",
       "type": "blocks",
       "blocks": [
@@ -789,7 +736,7 @@ window.GG_REPORT = {
                 },
                 {
                   "k": "Status",
-                  "v": "0 pass all gates; 39 pending."
+                  "v": "31 of 39 cleared under the Dec 10 gates (was 0 pass, 39 pending)."
                 }
               ],
               "type": "card"
@@ -892,7 +839,7 @@ window.GG_REPORT = {
     },
     {
       "id": "fees",
-      "number": "5",
+      "number": "6",
       "title": "Fee structure and other terms",
       "type": "blocks",
       "blocks": [
@@ -913,8 +860,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Buy-In: $225K",
                 "detail": "Only when both sports are bought together, one-time"
-              },
-              "source": "fee-sections draft §2.1–2.3"
+              }
             },
             {
               "id": "p69",
@@ -926,8 +872,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport: $45K · $112.5K · $67.5K",
                 "detail": "Deposit at signing ($22.5K non-refundable) · 7 days before the combine · 7 days before Jamboree Series filming"
-              },
-              "source": "fee-sections draft §2.4"
+              }
             },
             {
               "id": "p70",
@@ -939,8 +884,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Add Other Sport: N/A",
                 "detail": "Applies only to single-sport buyers"
-              },
-              "source": "fee-sections draft §2.7"
+              }
             },
             {
               "id": "p71",
@@ -952,8 +896,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Clawback: $25K, once in total",
                 "detail": "Only if a franchise ends early by the Dual Owner's default"
-              },
-              "source": "fee-sections draft §2.6"
+              }
             },
             {
               "id": "p72",
@@ -965,8 +908,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Royalty: 5% of gross",
                 "detail": "Paid monthly · same for both packages (fee-sections draft §3.1; DR-1, Dec 9, 12:03 PM CT) · see footnote 6"
-              },
-              "source": "fee-sections draft §3.1; ROADMAP DR-1"
+              }
             },
             {
               "id": "p73",
@@ -978,8 +920,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Marketing Fund: 2.5% of gross",
                 "detail": "Same for both packages (fee-sections draft §4.1)"
-              },
-              "source": "fee-sections draft §4.1"
+              }
             },
             {
               "id": "p74",
@@ -991,8 +932,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport License/yr: $22.5K (from S2, no stacking)",
                 "detail": "Per franchise per League season, from the franchise's own season 2; does not stack by default"
-              },
-              "source": "fee-sections draft §5.1–5.5; ROADMAP DR-1"
+              }
             },
             {
               "id": "p75",
@@ -1004,8 +944,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Min Royalty: $12.5K/franchise/season (from own S3)",
                 "detail": "Separate minimum for each team · same for both packages (fee-sections draft §6.2)"
-              },
-              "source": "fee-sections draft §6.1–6.3"
+              }
             },
             {
               "id": "p76",
@@ -1017,8 +956,7 @@ window.GG_REPORT = {
               "dual": {
                 "headline": "Dual-Sport Tech Fee: $299/Location/month",
                 "detail": "One CRM account covers both franchises; same base price for both packages (fee-sections draft §7.2)"
-              },
-              "source": "fee-sections draft §7.2, §7.5, §7.7"
+              }
             },
             {
               "id": "p77",
@@ -1028,8 +966,7 @@ window.GG_REPORT = {
               },
               "dual": {
                 "headline": "Dual-Sport Renewal Fee: not on file"
-              },
-              "source": "fee-sections draft §9.4"
+              }
             },
             {
               "id": "p78",
@@ -1039,8 +976,7 @@ window.GG_REPORT = {
               },
               "dual": {
                 "headline": "Dual-Sport Transfer Fee: not on file"
-              },
-              "source": "fee-sections draft §9.5"
+              }
             }
           ]
         },
@@ -1156,15 +1092,14 @@ window.GG_REPORT = {
               "detail": "1. Legal review: Per due diligence. Counsel needs to review the sweepstakes and drawing rules, protections for minors, the token and points structure, earnings-claim exposure and sponsor data use. 2. Check-in scanning: a technical way to verify attendance (scanning at check-in) needs to be defined and built before anything can launch.",
               "emphasis": false
             }
-          ],
-          "source": "gamified-attendance/golden-guild-gamified-attendance-model.xlsx; gg-repo/docs/parked/gamified-attendance-ideas.md"
+          ]
         }
       ],
       "navTitle": "Fees and terms"
     },
     {
       "id": "footnotes",
-      "number": "6",
+      "number": "7",
       "title": "Footnotes: figures that differ from the request",
       "type": "blocks",
       "blocks": [
@@ -1233,7 +1168,7 @@ window.GG_REPORT = {
               "id": "i100",
               "label": "8 · Facilities lease range",
               "notes": [
-                "Public SPHL rents were found for 4 leases, 3 of them at the Columbus Civic Center. Pro leases are priced per game; monthly = season rent ÷ 12, over 28–30 home games. Typical single-A range is $7,000–$9,500/month. Outliers left out: Stockton $49K/month and Evansville $2.3K/month. Source notes: /workspace/lease-research/lease-research.md."
+                "Public SPHL rents were found for 4 leases, 3 of them at the Columbus Civic Center. Pro leases are priced per game; monthly = season rent ÷ 12, over 28–30 home games. Typical single-A range is $7,000–$9,500/month. Outliers left out: Stockton $49K/month and Evansville $2.3K/month. Source notes: the lease research file."
               ],
               "type": "card"
             }
@@ -1243,23 +1178,9 @@ window.GG_REPORT = {
       "navTitle": "Footnotes"
     },
     {
-      "id": "scan",
-      "number": "7",
-      "title": "Personal-content scan",
-      "type": "scan",
-      "navTitle": "Content scan"
-    },
-    {
-      "id": "iplog",
-      "number": "8",
-      "title": "Creative IP Log",
-      "navTitle": "Creative IP Log",
-      "type": "iplog"
-    },
-    {
-      "_comment": "9. BREAKOUT ROADMAP: internal planning concept (owner, voice, Dec 9, 2026, 5:38 PM CT). Not offered in the franchise disclosure.",
+      "_comment": "4. BREAKOUT ROADMAP: internal planning concept (owner, voice, Dec 9, 2026, 5:38 PM CT). Not offered in the franchise disclosure.",
       "id": "breakout-roadmap",
-      "number": "9",
+      "number": "4",
       "title": "Breakout Roadmap",
       "type": "blocks",
       "navTitle": "Breakout Roadmap",
@@ -1267,6 +1188,8 @@ window.GG_REPORT = {
         {
           "type": "cards",
           "id": "9-breakout-roadmap-cards",
+          "view": "path",
+          "bannerFirst": true,
           "items": [
             {
               "id": "i101",
@@ -1275,7 +1198,6 @@ window.GG_REPORT = {
               "notes": [
                 "The Breakout Roadmap is an internal planning concept. It is not a commitment and is not part of the franchise offering."
               ],
-              "source": "Owner (voice, Dec 9, 2026, 5:38 PM CT)",
               "type": "card"
             },
             {
@@ -1356,7 +1278,7 @@ window.GG_REPORT = {
       ]
     }
   ],
-  /* ===== 1. ORGANIZATION TREE: root node, its children, cross-entity support ===== */
+  /* ===== 2. ORGANIZATION TREE: root node, its children, cross-entity support ===== */
   "org": {
     "root": {
       "id": "holdings",
@@ -1400,8 +1322,7 @@ window.GG_REPORT = {
                   "parked": {
                     "tag": "Future Feature / Tabled",
                     "title": "Gamified attendance",
-                    "body": "Builds in the background with zero impact on active build timelines or schedules.",
-                    "path": "Ideas: docs/parked/gamified-attendance-ideas.md"
+                    "body": "Builds in the background with zero impact on active build timelines or schedules."
                   }
                 },
                 {
@@ -1633,7 +1554,7 @@ window.GG_REPORT = {
         "track": "Arena study",
         "name": "Under-Threshold Mall Sub-Study",
         "date": "Target date TBD",
-        "status": "39 markets; 0 pass all Tier 2 gates; 39 pending",
+        "status": "39 markets; 31 cleared under the Dec 10 Tier 2 gates (was 0)",
         "notes": [
           "39 qualifying vacant-mall markets (19 qualifying, 17 caution, 3 dying).",
           "Mall condition rating / site inspection: Per due diligence."
@@ -1775,481 +1696,182 @@ window.GG_REPORT = {
       ]
     }
   },
-  /* ===== 7. PERSONAL-CONTENT SCAN: neutral counts by classification only ===== */
-  "scan": {
-    "caption": "Results of the personal-content scan, shown as counts by classification only.",
-    "rows": [
+  "arc": {
+    "_comment": "SALES ARC (owner directive, voice, Dec 10, 2026, 6:49 PM CT): the site-wide seven-step flow. Each step maps page parts to a sales beat, a theme (navy = brand step, neutral = data step), a hype beat and a forward cue. Parts are generic templates rendered by assets/js/app.js: hero, film, leagues, mapTeaser, benefits, ladder, tabs:<section ids>, section:<id>, checkpoints, footnotes:<id>, cta. See FRAMEWORK.md.",
+    "steps": [
       {
-        "id": "kb",
-        "classification": "Keep business",
-        "count": 7
+        "id": "hook",
+        "n": 1,
+        "name": "Hook",
+        "theme": "navy",
+        "title": "Built to Move Up",
+        "cue": "Next: two Leagues, one launch",
+        "parts": [
+          "hero",
+          "film"
+        ]
       },
       {
-        "id": "kw",
-        "classification": "Keep Wyoming anonymity",
-        "count": 4
+        "id": "connect",
+        "n": 2,
+        "name": "Connect",
+        "theme": "navy",
+        "title": "Two Leagues. One launch.",
+        "cue": "Next: find your market",
+        "parts": [
+          "leagues"
+        ]
       },
       {
-        "id": "kl",
-        "classification": "Keep legally required",
-        "count": 2
+        "id": "discover",
+        "n": 3,
+        "name": "Discover",
+        "theme": "neutral",
+        "title": "Find your market",
+        "cue": "Next: the franchise package",
+        "parts": [
+          "mapTeaser",
+          "section:market"
+        ]
       },
       {
-        "id": "rd",
-        "classification": "Redact",
-        "count": 2
+        "id": "present",
+        "n": 4,
+        "name": "Present",
+        "theme": "navy",
+        "title": "The franchise package",
+        "cue": "Next: the proof",
+        "parts": [
+          "benefits",
+          "ladder"
+        ]
       },
       {
-        "id": "rm",
-        "classification": "Remove",
-        "count": 0
+        "id": "prove",
+        "n": 5,
+        "name": "Prove",
+        "theme": "neutral",
+        "title": "The proof",
+        "cue": "Next: fees, clearly",
+        "parts": [
+          "tabs:org,timeline,breakout-roadmap,financial"
+        ]
       },
       {
-        "id": "ar",
-        "classification": "Archive",
-        "count": 0
+        "id": "reassure",
+        "n": 6,
+        "name": "Reassure",
+        "theme": "neutral",
+        "title": "Clear fees, clear checkpoints",
+        "cue": "Next: your next step",
+        "parts": [
+          "section:fees",
+          "checkpoints",
+          "footnotes:footnotes"
+        ]
+      },
+      {
+        "id": "close",
+        "n": 7,
+        "name": "Close",
+        "theme": "navy",
+        "title": "Your next step",
+        "parts": [
+          "cta"
+        ]
       }
-    ],
-    "redactions": [
-      "Redaction 1: a personal-category item excluded from the company report.",
-      "Redaction 2: a personal-category item excluded from the company report."
     ]
   },
-  "ipLogSource": "/workspace/creative-ip-log/creative-ip-log.json",
-  /* Creative IP Log: entries come from /workspace/creative-ip-log/creative-ip-log.json
-     (the source of truth, kept by another worker). Run scripts/sync-iplog.py to refresh
-     this array, or edit it here directly if that file is not available.
-     Fields: id, assetName, category, createdDate, creator, description, location,
-     status (active / parked / retired), notes. */
-  "ipLog": [
-    {
-      "id": "CIP-001",
-      "assetName": "Golden Guild Prospect List Page",
-      "category": "dashboard",
-      "createdDate": "Dec 7, 2026, 7:36 PM CT",
-      "creator": "Other Golden Guild bot: Lead Gen",
-      "description": "Interactive prospect list Page with a priority shortlist, intent signals, market snapshots and prospect detail.",
-      "location": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/2d9f88b7-0b5c-45fc-87dc-a799b843b737",
-      "status": "active",
-      "notes": "Earliest Page in the Library. Page contributor id 1186274f maps to Lead Gen (efficiency-monitor/SPEC.md)."
+  "leagues": {
+    "_comment": "Connect step: the two League marks, equal size (approved finals, Dec 10, 2026).",
+    "items": [
+      {
+        "name": "Golden Guild Hockey League",
+        "logo": "assets/brand/GGHL-hockey-logo-FINAL-approved-2026-12-10.jpg",
+        "scene": "assets/media/btmu-poster-hockey.jpg",
+        "sport": "hockey"
+      },
+      {
+        "name": "Golden Guild Basketball League",
+        "logo": "assets/brand/GGBL-basketball-logo-FINAL-approved-2026-12-10.jpg",
+        "scene": "",
+        "sport": "basketball"
+      }
+    ],
+    "tagline": "One franchisor for hockey and basketball, which launch together."
+  },
+  "benefits": {
+    "_comment": "Franchise package benefits entry tile (owner directive, voice, Dec 10, 2026, 6:49 PM CT). Every excerpt is quoted from existing site content; no earnings figures.",
+    "headline": "The franchise package",
+    "trio": "Start here. Grow here. Move up.",
+    "cta": {
+      "label": "See the package",
+      "href": "#arc-reassure"
     },
-    {
-      "id": "CIP-002",
-      "assetName": "Fan-engagement suite concepts (Fan GM, Fan GM Pass, tokens, Rookie Stars, youth pathway, sponsorship membership packages)",
-      "category": "concept",
-      "createdDate": "On or before Dec 7, 2026, 7:37 PM CT (approx)",
-      "creator": "Unverified",
-      "description": "Product concepts for fan engagement, carried into the CRM architecture as the \"suite concepts\".",
-      "location": "/workspace/gg-repo/docs/ARCHITECTURE.md (opening note, goals G6)",
-      "status": "active",
-      "notes": "The first repo commit (d603d65, Dec 7, 7:37 PM CT) calls them \"existing suite concepts\", so they predate the repo. Originator not recorded in files."
-    },
-    {
-      "id": "CIP-003",
-      "assetName": "CRM architecture diagram set (Mermaid)",
-      "category": "design",
-      "createdDate": "Dec 7, 2026, 7:37 PM CT",
-      "creator": "Other Golden Guild bot: Golden Guild CRM Builder",
-      "description": "Set of Mermaid flowcharts, sequence, state and entity-relationship diagrams illustrating the CRM architecture.",
-      "location": "/workspace/gg-repo/docs/ARCHITECTURE.md (29 ```mermaid blocks; first in git commit d603d65)",
-      "status": "active",
-      "notes": "Technical design visuals. Diagram count grew across later commits."
-    },
-    {
-      "id": "CIP-004",
-      "assetName": "CRM plan Page: Foundation Architecture v0.8 (early version)",
-      "category": "webpage",
-      "createdDate": "Dec 7, 2026 (Page created 8:22 PM CT; v0.8 snapshot saved 10:52 PM CT)",
-      "creator": "Other Golden Guild bot: Golden Guild CRM Builder",
-      "description": "Early version of the CRM plan Page, titled \"Foundation Architecture v0.8 (Sales Playbook updated: audience segments and drips)\", with timeline and Gantt views.",
-      "location": "Same Page as the Plan v1.0 Page: https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/f53b65fe-8e56-4277-8d9e-df4b7a8a3492; snapshot /tmp/v09/canvas_v08.txt",
-      "status": "superseded",
-      "notes": "Superseded by v0.9 and then Plan v1.0. The /tmp snapshot is temporary scratch and may be cleared."
-    },
-    {
-      "id": "CIP-005",
-      "assetName": "AI Sales Agent objection-handling library and negotiation copy",
-      "category": "copy",
-      "createdDate": "Dec 7, 2026, 10:12 PM CT",
-      "creator": "Other Golden Guild bot: Golden Guild CRM Builder",
-      "description": "Sales copy library: objection themes with approved responses and follow-up questions for the AI Sales Agent.",
-      "location": "/workspace/gg-repo/docs/sales/OBJECTION_LIBRARY.md; dataset /workspace/gg-repo/data/sales/negotiation_dataset.jsonl (git commit 9024f1b)",
-      "status": "active",
-      "notes": "Updated Dec 8, 9:35 AM CT with the 40-expert panel insights. Proposed PR-cleanup copies exist in /workspace/pr-cleanup/gg-repo/ (not applied to the originals)."
-    },
-    {
-      "id": "CIP-006",
-      "assetName": "Sales playbook dataset v2 (combined expert panel results)",
-      "category": "copy",
-      "createdDate": "Dec 7, 2026, 10:36 PM CT",
-      "creator": "Other Golden Guild bot: Golden Guild CRM Builder",
-      "description": "Version 2 of the sales playbook copy dataset, combining expert panel results and capital-type routing.",
-      "location": "/workspace/gg-repo/data/sales/ (git commit 490cf1a)",
-      "status": "active",
-      "notes": "Working copies of the earlier dataset: /workspace/sales-v09/."
-    },
-    {
-      "id": "CIP-007",
-      "assetName": "Audience segments and segment-specific drip campaign copy",
-      "category": "marketing",
-      "createdDate": "Dec 7, 2026, 10:43 PM CT",
-      "creator": "Other Golden Guild bot: Golden Guild CRM Builder",
-      "description": "Six audience segments with proposed drip sequences, an onboarding message template and a sponsor-conversation opener.",
-      "location": "/workspace/gg-repo/docs/sales/AUDIENCE_SEGMENTS.md (git commit d84826b)",
-      "status": "active",
-      "notes": "Drip sequences are marked PROPOSALS. The file records the six segments as owner-approved. Proposed PR-cleanup copy exists in /workspace/pr-cleanup/gg-repo/docs/sales/."
-    },
-    {
-      "id": "CIP-008",
-      "assetName": "CRM plan Page: Foundation Architecture v0.9 three-lane plan (early version)",
-      "category": "webpage",
-      "createdDate": "Dec 7, 2026, 10:55 PM CT (approx)",
-      "creator": "Other Golden Guild bot: Golden Guild CRM Builder",
-      "description": "Second early version of the CRM plan Page: three-lane parallel build plan with lane timeline and three-lane Gantt.",
-      "location": "Same Page as the Plan v1.0 Page: https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/f53b65fe-8e56-4277-8d9e-df4b7a8a3492; snapshot /tmp/v09/canvas_v09.txt; source doc /workspace/gg-repo/analysis/capacity-v1/ROADMAP_v0.9_effort_source.md",
-      "status": "superseded",
-      "notes": "ARCHITECTURE.md marks the v0.9 timeline, Gantt and sprint map as superseded. The parking Page (later entry) uses this v0.9 source for its what-if analysis."
-    },
-    {
-      "id": "CIP-009",
-      "assetName": "AI Market Concierge concept (M1.C) for market partners",
-      "category": "concept",
-      "createdDate": "Dec 7, 2026, 10:56 PM CT",
-      "creator": "Other Golden Guild bot: Golden Guild CRM Builder",
-      "description": "Concept for an AI concierge that acts for market partners: narrow-only rights, League-gated actions, onboarding gates and audit.",
-      "location": "/workspace/gg-repo (git commit 0f67bee); drafts /workspace/concierge/",
-      "status": "active",
-      "notes": "Commit message: \"M1.C AI Market Concierge integration (after core permissions layer §7.3; Foundation, Core lane)\"."
-    },
-    {
-      "id": "CIP-010",
-      "assetName": "Core positioning statement (owner-approved standing messaging)",
-      "category": "copy",
-      "createdDate": "Dec 7, 2026, 10:59 PM CT",
-      "creator": "Owner",
-      "description": "The owner-approved lead-framing statement used in outreach, onboarding and sponsor conversations, with per-audience adaptations (theme T0).",
-      "location": "/workspace/gg-repo/docs/sales/OBJECTION_LIBRARY.md (Core positioning section); /workspace/positioning/core_section.md; /workspace/positioning/t0_theme.md (git commit 9868557)",
-      "status": "active",
-      "notes": "Marked owner-approved, verbatim, Dec 7, 2026. Proposed PR-cleanup copies exist in /workspace/pr-cleanup/positioning/."
-    },
-    {
-      "id": "CIP-011",
-      "assetName": "CRM plan Page: Plan v1.0 (12 lanes, beta W8, production W16, multi-use W24)",
-      "category": "webpage",
-      "createdDate": "Dec 7, 2026, about 11:25 PM CT (approx); the Page itself was created 8:22 PM CT as an earlier version",
-      "creator": "Other Golden Guild bot: Golden Guild CRM Builder",
-      "description": "Current CRM plan Page: 12 lanes, module map, timeline and Gantt, simulation, team and lanes; keeps a \"v0.9 timeline (superseded)\" section.",
-      "location": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/f53b65fe-8e56-4277-8d9e-df4b7a8a3492",
-      "status": "active",
-      "notes": "Page contributor id 00c431f2 maps to CRM Builder (efficiency-monitor/SPEC.md)."
-    },
-    {
-      "id": "CIP-013",
-      "assetName": "Golden Guild 40-Person Panel Review Page (Dec 8, 2026)",
-      "category": "dashboard",
-      "createdDate": "Dec 8, 2026, 10:35 AM CT",
-      "creator": "Other Golden Guild bot: Golden Guild Voice Assistant",
-      "description": "Panel review Page: summary, results table, verdict distribution and mean score per item chart for the AI-simulated 40-person panel.",
-      "location": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/836fdf5a-72d5-4e7c-8fca-5ceab196c8f4; source files /workspace/mom-approval-package/panel-results/",
-      "status": "active",
-      "notes": "AI-simulated panel, not real people. Retired-label tags added Dec 9, 3:41 PM CT (contributor AI Market Concierge). Backup before tagging: source.canvas.tsx.pre-retired-label.bak in the Page folder."
-    },
-    {
-      "id": "CIP-014",
-      "assetName": "Golden Guild 40-Person Rebuttal Panel (Run 2) Page (Dec 8, 2026)",
-      "category": "dashboard",
-      "createdDate": "Dec 8, 2026, 11:31 AM CT",
-      "creator": "Other Golden Guild bot: Golden Guild Voice Assistant",
-      "description": "Run 2 rebuttal panel Page: per-item results, biggest movers, still-flagged items and run 2 against run 1 mean scores.",
-      "location": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/64540c69-b5d9-44d4-a9ab-f0457afd2f8f; source files /workspace/mom-approval-package/panel-rebuttal-run2/",
-      "status": "active",
-      "notes": "AI-simulated panel, not real people. Retired-label tags added Dec 9, 3:41 PM CT (contributor AI Market Concierge)."
-    },
-    {
-      "id": "CIP-015",
-      "assetName": "Strategic-hire agreement overview Page (DRAFT)",
-      "category": "document-design",
-      "createdDate": "Dec 8, 2026, 12:28 PM CT",
-      "creator": "Other Golden Guild bot: Golden Guild Voice Assistant",
-      "description": "Draft overview Page for a strategic-hire agreement: key terms, title options, domain matrix, allowed and banned phrases, risks.",
-      "location": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/53b9fe16-5651-42f6-84bb-db3762550879",
-      "status": "active",
-      "notes": "Page contributor id 5fe80f87 maps to the Voice Assistant. This is a strategic-hire agreement draft."
-    },
-    {
-      "id": "CIP-016",
-      "assetName": "CRM portal frontend scaffold (portal screen stubs)",
-      "category": "design",
-      "createdDate": "Dec 8, 2026, 12:39–12:45 PM CT (approx)",
-      "creator": "Other Golden Guild bot: Golden Guild CRM Builder",
-      "description": "Early frontend scaffold for the CRM portals (people, venues, bookings, memberships) using placeholder module-stub screens.",
-      "location": "/workspace/gg-repo apps/web/src/app/(portals)/ (lane/fe-portals)",
-      "status": "active",
-      "notes": "Placeholder screens only. No logo, brand image or CSS theme file exists in the repo or on the box."
-    },
-    {
-      "id": "CIP-017",
-      "assetName": "Golden Guild CRM competitive pricing analysis Page (AI pre-review)",
-      "category": "dashboard",
-      "createdDate": "Dec 8, 2026, 5:10 PM CT",
-      "creator": "AI Market Concierge",
-      "description": "Pricing comparison Page: competitor pricing, feature comparison and three pricing options for the CRM.",
-      "location": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/ef594b71-c50c-4d12-baa9-2a2ae9dd82d4; sources /workspace/crm-pricing-analysis/",
-      "status": "active",
-      "notes": "AI pre-review."
-    },
-    {
-      "id": "CIP-018",
-      "assetName": "Golden Guild franchise fee schedule benchmarks Page (AI pre-review)",
-      "category": "dashboard",
-      "createdDate": "Dec 8, 2026, 5:28 PM CT",
-      "creator": "AI Market Concierge",
-      "description": "Benchmark Page comparing league franchise fees, with three proposed packages (Charter, Standard, Premier).",
-      "location": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/42a60750-ac32-4e38-9d7c-550ac75ea219; sources /workspace/franchise-fee-analysis/",
-      "status": "active",
-      "notes": "AI pre-review. The current fee structure is the paired single-sport/dual-sport schedule shown in the company report."
-    },
-    {
-      "id": "CIP-019",
-      "assetName": "Expansion market screen workbook (tier scoring dashboard)",
-      "category": "dashboard",
-      "createdDate": "Dec 8, 2026, 10:51 PM CT (earliest backup)",
-      "creator": "Unverified",
-      "description": "Spreadsheet scoring and ranking expansion markets by tier (Tier 1 facility gate, Tier 2 mall retrofit, casino retrofit, basketball-only).",
-      "location": "/workspace/xlsx/expansion-SWI2KV/golden-guild-expansion-screen.xlsx; earlier versions in backup-pre-* folders",
-      "status": "active",
-      "notes": "Seven backup folders hold earlier versions (Dec 8, 10:51 PM CT to Dec 9, 1:56 PM CT)."
-    },
-    {
-      "id": "CIP-020",
-      "assetName": "Golden Guild ticket dashboard Page",
-      "category": "dashboard",
-      "createdDate": "Dec 9, 2026, 10:13 AM CT",
-      "creator": "AI Market Concierge",
-      "description": "Live ticket dashboard Page: tickets by status and priority, next due dates, archive.",
-      "location": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/8d004dc8-8043-4910-b067-3ac1570c4e86",
-      "status": "active",
-      "notes": "Earlier working copies: /workspace/ticket-dashboard/page_code.tsx (10:53 AM CT) and page_v2/page_v3.tsx (11:01–11:12 AM CT)."
-    },
-    {
-      "id": "CIP-021",
-      "assetName": "Ticket dashboard early iteration (working copy)",
-      "category": "dashboard",
-      "createdDate": "Dec 9, 2026, between 10:13 and 10:53 AM CT (approx; working copy saved 10:53 AM CT)",
-      "creator": "AI Market Concierge",
-      "description": "Earlier version of the ticket dashboard with fewer status labels (no Cleared, In progress or Open labels).",
-      "location": "/workspace/ticket-dashboard/page_code.tsx",
-      "status": "superseded",
-      "notes": "Superseded by the live ticket dashboard Page."
-    },
-    {
-      "id": "CIP-022",
-      "assetName": "FDD readiness checklist by company Page",
-      "category": "document-design",
-      "createdDate": "Dec 9, 2026, 11:27 AM CT",
-      "creator": "AI Market Concierge",
-      "description": "Checklist Page tracking franchise disclosure readiness for each Golden Guild company.",
-      "location": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/df888692-a93d-434b-a92e-833820b62f88",
-      "status": "active",
-      "notes": ""
-    },
-    {
-      "id": "CIP-023",
-      "assetName": "Mall-Revitalization Arena Study: Revised Dashboard Page",
-      "category": "dashboard",
-      "createdDate": "Dec 9, 2026, 12:44 PM CT",
-      "creator": "AI Market Concierge",
-      "description": "Dashboard Page for the mall-revitalization arena study: one pipeline with three tracks, scoring weights, go/no-go by tier, retrofit timeline and cost.",
-      "location": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/66896551-1360-44e0-b169-c6109c62b389; study /workspace/mall-arena-study/",
-      "status": "active",
-      "notes": "An earlier study version is kept as /workspace/mall-arena-study/feasibility-study-v1-madison-superseded.md."
-    },
-    {
-      "id": "CIP-024",
-      "assetName": "Under-Threshold Sub-Study: Tier 2 Mall-Retrofit Markets Page",
-      "category": "dashboard",
-      "createdDate": "Dec 9, 2026, 1:02 PM CT",
-      "creator": "AI Market Concierge",
-      "description": "Sub-study Page for under-threshold Tier 2 mall-retrofit markets: three gates, modular baseline timeline and mall condition ratings.",
-      "location": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/3a315806-b8cc-46ec-8331-c5daccf7baa7; workbook /workspace/mall-arena-study/under-threshold/",
-      "status": "active",
-      "notes": ""
-    },
-    {
-      "id": "CIP-025",
-      "assetName": "Gamified attendance model (workbook and 15-page PDF)",
-      "category": "gamification",
-      "createdDate": "Dec 9, 2026, 1:54 PM CT",
-      "creator": "Unverified",
-      "description": "Internal projection model for gamified attendance with closed-loop points: inputs, feasibility, monetization schedule, seat-uplift scenarios, benchmarks.",
-      "location": "/workspace/gamified-attendance/golden-guild-gamified-attendance-model.xlsx; /workspace/gamified-attendance/images/golden-guild-gamified-attendance-model.pdf",
-      "status": "parked",
-      "notes": "Feature tabled as a future feature (owner, Dec 9, 3:08 PM CT). Marked AI pre-review in the model."
-    },
-    {
-      "id": "CIP-026",
-      "assetName": "Company structure and financial snapshot Page",
-      "category": "webpage",
-      "createdDate": "Dec 9, 2026, 3:03 PM CT",
-      "creator": "AI Market Concierge",
-      "description": "Interactive Page \"Golden Guild: company structure and financial snapshot\": organization tree, financial snapshot A–E, roadmap, market tracks, fee structure, footnotes.",
-      "location": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/d97e7d0e-87d7-47a2-bbcb-6ced603569b3",
-      "status": "active",
-      "notes": "Working copies: /workspace/gg-page/canvas*.tsx. Section 3 now shows the futuristic timeline (updated 4:00 PM CT), matching the PDF and the GitHub-ready site."
-    },
-    {
-      "id": "CIP-027",
-      "assetName": "Organization tree visual",
-      "category": "visual",
-      "createdDate": "Dec 9, 2026, 3:03 PM CT (approx)",
-      "creator": "AI Market Concierge",
-      "description": "Top-to-bottom company structure tree: Holdings at top, League Franchisor and Technologies Group branches, cross-entity support row; expandable nodes in the interactive versions.",
-      "location": "Section 1 of the report Page https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/d97e7d0e-87d7-47a2-bbcb-6ced603569b3; /workspace/gg-report-site/assets/data/report.js (org); generator /workspace/gg-page/org.py",
-      "status": "active",
-      "notes": "Expanded in the GitHub-ready site with Expand all / Collapse all."
-    },
-    {
-      "id": "CIP-028",
-      "assetName": "Financial snapshot design (cards, groups A–E, paired fee lines)",
-      "category": "design",
-      "createdDate": "Dec 9, 2026, 3:03 PM CT (approx)",
-      "creator": "AI Market Concierge",
-      "description": "Card-based financial snapshot with headline labels, groups A–E, and fees shown as paired single-sport and dual-sport lines with a package toggle.",
-      "location": "Section 2 of the report Page and /workspace/gg-report-site/assets/data/report.js (financial)",
-      "status": "active",
-      "notes": "Two arena cost tracks are kept separate: Tier 2 Mall-Retrofit and Modular Arena Build Baseline."
-    },
-    {
-      "id": "CIP-029",
-      "assetName": "Gamified attendance parked idea collection",
-      "category": "gamification",
-      "createdDate": "Dec 9, 2026, 3:08 PM CT",
-      "creator": "Unverified",
-      "description": "Background collection of gamified-attendance ideas (closed-loop points, opt-in consent, minor protections, attendance drawings, team-versus, token economy, loyalty pricing).",
-      "location": "/workspace/gg-repo/docs/parked/gamified-attendance-ideas.md",
-      "status": "parked",
-      "notes": "Tabled as a future feature by owner decision (voice, Dec 9, 3:08 PM CT). Not committed to git."
-    },
-    {
-      "id": "CIP-030",
-      "assetName": "Company structure report: early HTML and PDF layout (document-style)",
-      "category": "document-design",
-      "createdDate": "Dec 9, 2026, 3:24 PM CT",
-      "creator": "AI Market Concierge",
-      "description": "First document-style layout of the company structure, financial snapshot and roadmap report, before fee pairing, lease line, Table D and timeline changes.",
-      "location": "/workspace/reports/gg-report.pre-relabel.html",
-      "status": "superseded",
-      "notes": "Later snapshots of the same lineage: gg-report.pre-lease.html (3:33 PM CT), gg-report.pre-tableD.html (3:36 PM CT), gg-report.pre-timeline.html (3:47 PM CT)."
-    },
-    {
-      "id": "CIP-031",
-      "assetName": "Phone-first visual design system for report Pages",
-      "category": "design",
-      "createdDate": "Dec 9, 2026 (owner directive 3:27 PM CT; CSS files 3:41–3:44 PM CT)",
-      "creator": "AI Market Concierge",
-      "description": "Mobile-first layout rules: 18px body and labels, nothing under 15px, high contrast, single column, headline-style labels; iPad inherits phone layout, MacBook widens at 1024px+.",
-      "location": "/workspace/gg-report-site/assets/css/styles.css; /workspace/gg-page/ggcss.css",
-      "status": "active",
-      "notes": "Applies to visual cards and Pages; PDFs stay document-style."
-    },
-    {
-      "id": "CIP-032",
-      "assetName": "Parking analysis Page: CRM Build, Sub-Features That Could Be Parked",
-      "category": "webpage",
-      "createdDate": "Dec 9, 2026, 3:31 PM CT",
-      "creator": "AI Market Concierge",
-      "description": "What-if Page ranking CRM sub-features that could be parked: locked items, remaining candidates, best sets and revised verdict.",
-      "location": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/ac0466f0-785f-407c-87b2-c37e843c2290; analysis /workspace/parking-analysis/",
-      "status": "active",
-      "notes": "Uses the superseded v0.9 roadmap as its effort source."
-    },
-    {
-      "id": "CIP-033",
-      "assetName": "GitHub-ready interactive report website (editable source folder)",
-      "category": "webpage",
-      "createdDate": "Dec 9, 2026, 3:41 PM CT",
-      "creator": "AI Market Concierge",
-      "description": "Standalone static website of the company structure, financial snapshot and timeline, driven by one editable data file (assets/data/report.js) for live collaborative edits.",
-      "location": "/workspace/gg-report-site/ (index.html, assets/, scripts/)",
-      "status": "active",
-      "notes": "Owner format preference (voice, Dec 9, 3:42 PM CT): the interactive webpage is the working format. Not pushed or published. Includes a Creative IP Log section fed from this log."
-    },
-    {
-      "id": "CIP-034",
-      "assetName": "Futuristic visionary timeline",
-      "category": "visual",
-      "createdDate": "Dec 9, 2026, 3:42 PM CT",
-      "creator": "AI Market Concierge",
-      "description": "Vertical glowing timeline on a night-blue panel with a gold-to-cyan rail, \"You are here\" marker (Dec 9, 2026), tappable nodes and a dashed side branch for the parked gamified-attendance item.",
-      "location": "Section 3 of /workspace/gg-report-site/ (timeline in assets/data/report.js); generator /workspace/gg-page/timeline.py; PDF pages 8–9 of /workspace/reports/golden-guild-company-structure-report.pdf",
-      "status": "active",
-      "notes": "Replaced the earlier \"3. Roadmap\" section."
-    },
-    {
-      "id": "CIP-035",
-      "assetName": "Timeline accent palette (gold, night blue, cyan)",
-      "category": "brand",
-      "createdDate": "Dec 9, 2026, 3:44 PM CT",
-      "creator": "AI Market Concierge",
-      "description": "Accent colors for the timeline: gold #c9a227, light gold #f2dc8a, night blue #0f1b2d/#172a44, cyan #5fd3e6.",
-      "location": "/workspace/gg-report-site/assets/css/styles.css (theme tokens)",
-      "status": "active",
-      "notes": "The CSS notes that no formal Golden Guild brand guide was found on file, so these reuse the gold/ink colors already in the report. Initial branding attempt, not an approved brand guide."
-    },
-    {
-      "id": "CIP-036",
-      "assetName": "Self-contained interactive HTML snapshot",
-      "category": "webpage",
-      "createdDate": "Dec 9, 2026, 3:45 PM CT",
-      "creator": "AI Market Concierge",
-      "description": "Single-file copy of the interactive report website (data, styles and renderer inlined) for opening from disk or sharing as one file.",
-      "location": "/workspace/reports/golden-guild-report-interactive.html; built by /workspace/gg-report-site/scripts/build-single.py",
-      "status": "active",
-      "notes": "Secondary to the editable source folder."
-    },
-    {
-      "id": "CIP-037",
-      "assetName": "Gamification \"Item / Detail\" table",
-      "category": "gamification",
-      "createdDate": "Dec 9, 2026, 3:46 PM CT (approx)",
-      "creator": "AI Market Concierge",
-      "description": "Table in section 5 of the report: mid-case projections plus the points, consent, minors, status and open-item terms from the parked ideas file.",
-      "location": "/workspace/gg-report-site/assets/data/report.js (gamification block); /workspace/reports/gg-report.html",
-      "status": "active",
-      "notes": "Presents parked context; the gamified-attendance feature itself is tabled."
-    },
-    {
-      "id": "CIP-038",
-      "assetName": "Company structure, financial snapshot and timeline report (PDF)",
-      "category": "document-design",
-      "createdDate": "Dec 9, 2026, 3:48 PM CT",
-      "creator": "AI Market Concierge",
-      "description": "Document-style PDF export of the report (14 pages), including the organization tree and the dark timeline.",
-      "location": "/workspace/reports/golden-guild-company-structure-report.pdf; source /workspace/reports/gg-report.html",
-      "status": "active",
-      "notes": "PDFs stay document-style (owner directive, 3:27 PM CT)."
-    },
-    {
-      "id": "CIP-039",
-      "assetName": "Breakout Roadmap section (interactive report)",
-      "category": "concept",
-      "createdDate": "Dec 9, 2026, ~5:38 PM CT",
-      "creator": "Owner (concept) / Concierge (build)",
-      "description": "New section 9 of the interactive company snapshot (items i101 to i107): an internal planning concept covering openness to sports beyond hockey and basketball, a post-year-two add-on targeting year three (indoor golf and indoor soccer, for mall facility utilization), a golf format of mini-arenas seating 500 to 1,000, long-term use by ongoing local rec leagues, arena football as a later add-on sport, and an Olympic-style Winter and Summer Games league concept. Its main model is a two-week single-site jamboree at existing Olympic-style training facilities (rowing venues, mountain sports, ice sports and so on) covering nearly all the Winter Olympic sports, then packing up and leaving; the same model applies to Summer sports and lesser-known sports, grouped Olympiad-style, to gauge which sports fans want launched next. Utah (Salt Lake City 2002 and 2034) is an illustrative example only, not the intended host; regional pods or quarterly deployments are a minor variant.",
-      "location": "/workspace/gg-report-site/assets/data/report.js (section id breakout-roadmap); single-file /workspace/reports/golden-guild-report-interactive.html; Page https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/d97e7d0e-87d7-47a2-bbcb-6ced603569b3",
-      "status": "active",
-      "notes": "Internal planning concept, not offered in the franchise disclosure. No revenue projections or costs on file. Not in the PDF. Arena football and the Olympic-style Winter and Summer Games league concept (owner, ~5:40 PM CT; item 6 revised ~5:42 PM CT) are folded into this one entry for the section. \"Olympic\" and \"Olympic Games\" are protected names under US law (the Ted Stevens Act, enforced by the USOPC), so \"Winter Games\" and \"Summer Games\" are working names only and need a trademark review before any outside use. Related: CIP-040 (Portable Modular Outdoor Arena concept, Winter Classic model)."
-    },
-    {
-      "id": "CIP-040",
-      "assetName": "Portable Modular Outdoor Arena concept (Winter Classic model)",
-      "category": "concept",
-      "createdDate": "Dec 9, 2026, ~6:11 PM CT (owner additions ~6:14, ~6:15, ~6:26 PM CT; owner request ~6:27 PM CT)",
-      "creator": "Owner",
-      "description": "A portable modular outdoor arena modeled on the NHL Winter Classic: existing public venues (high school football and baseball stadiums, softball fields, soccer fields with bleachers and chain-link fencing) converted temporarily into arena-like facilities with a temporary ice sheet on the field, portable modular locker-room buildings, concession tents, overhangs over the seating and foam or skip-panel side walls for a finished look, and a custom built-in anchoring system so two people can wheel or carry, place and anchor each piece; it breaks down fully so the venue goes back to its original use and redeploys identically for every game. Owner additions (6:14 PM CT): the full kit as a fourth entry path for franchisees with no location or build budget, using public park or high school facilities to keep the lease low (kept separate from Tier 2 Mall-Retrofit, Modular Baseline and Leasing); stadium-style modular seating and Lego-style interlocking wall panels for a walled-in, climate-controlled temporary arena; air generators and mechanicals in walled trailer enclosures with a small roof and city- or park-styled advertising, for an enclosed, heated outdoor game; an optional portable cover for open-sky or enclosed play; and one-day setup and one-day breakdown. Owner addition (6:15 PM CT): wall spec of foam skip panels in lightweight concrete or polyurethane, painted like exterior concrete accent pieces, held by interlocking cross pieces, able to go up fast or stay up while still counting as temporary. Owner additions (6:26 PM CT): long-term placement of the modular structure for the full 5–20 year lease term (the study finds time in service, not anchoring, decides temporary status under IBC 3103.1, so a long stay is permitted as a permanent relocatable modular building); permanent ice under the shell with heated locker-room tunnels, a semi-permanent outdoor-covered rink mode; and a parking-lot site option using a rented adjacent lot on game nights with app-based payment and entry (a CRM build item to scope, not in the franchise disclosure). Owner request (6:27 PM CT): a study section, \"How Long Can It Stay Installed?\", on portable real-ice and synthetic surfaces and boards left in place from 3 days to 10 years. Owner request (6:27 PM CT, lifecycle): a study section, \"Lifecycle and Replacement Cost Model\", comparing a portable surface plus boards (synthetic replaced every 5 years or every year; real ice with a permanent chiller plant) with the low end of the Modular Baseline track ($12M over 12 years, $1M a year), surface and boards only. Owner change and clarification (6:28–6:29 PM CT): synthetic ice is approved for League play under the League's own authority; any USA Hockey or international federation affiliation is optional branding, not a requirement. Owner statement (6:29 PM CT, second): the facility is not intended to attract NHL or Olympic organization use at all, not even as a practice facility; it is built only for Golden Guild League play. Owner design reference (6:35 PM CT): a bare-bones spring training ballpark look, with stadium seating and concessions outside in tents, booths and food trucks for a carnival or state-fair feel; owner's stated wall spec of aircrete (foamed lightweight concrete) panels with lightweight mesh rebar such as fiberglass or basalt mesh, with the earlier foam option kept as an alternative; a replacement word for \"arena\" is tabled, and \"arena\" stays in use for now. Owner principle (6:36 PM CT), study section \"Fan Engagement and Sponsor Activation\": JetBlue Park (Fenway South) as a named design reference for a polished but bare-bones spring training feel with carnival-type games and concessions in tents, booths and food trucks; vendor and sponsor time should feel like real social time, never a sales line; shared-activity games at sponsor booths, no badge-scanning or pressure tactics, and opt-in consent for any follow-up. Owner design mode (6:37 PM CT), study section \"Winter-Market Design Mode\": a season-long winter-wonderland mode for cold-weather markets with controlled-environment areas from non-flammable aircrete paneling, temporary curved panel windshields (wind design and ballast needed), bonfire areas outside the structures at fire-code distances (IFC 307: bonfires 50 ft, recreational fires 25 ft, portable outdoor fireplaces 15 ft; 20 ft from tents), and an indoor-outdoor hybrid layout; Great Wolf Lodge is inspiration only and not for outward marketing. Owner request and design (6:40 PM CT): a \"Contained fire pits vs bonfires\" clearance table (manufactured portable fire pits 15 ft per IFC 307.4.3, recreational fires 25 ft, bonfires 50 ft, 20 ft from public tents) and a \"Fire-Pit Lounge\" subsection with small contained fire-pit circles and seating, a hot cocoa stand, a cocktail and mocktail bar (liquor or event permit, age checks) and portable corner heaters. Owner designs (6:42–6:43 PM CT): a \"Seating-Area Design\" subsection with trailer-delivered boxed temporary seating modules, changeable vendor signage on opaque walls, outdoor LED lighting, attachable roof covers closing the seating on three sides with a short front wall, stair paths, and temporary foam enclosure walls anchored to the seating; and a mobile \"Cigar Lounge\" element (cigar stand and humidor in a truck, van or trailer) in the Fire-Pit Lounge, with 21+ tobacco sales, mobile-vendor licensing, no free samples, smoke-free rules and youth separation noted. Owner designs (6:44 PM CT): cigars rolled and sold from the back of the mobile unit with no permanent fixture (on-site rolling may make the operator a tobacco manufacturer; licensed vendor partner is the default); concessions replaced entirely by local vendor food trucks; temporary plexiglass across the full front of the three-walled seating building; and a Coliseum-style layout with two facing seating boxes along the long sides of the field joined by an archway entry, scaled to hockey and basketball (design reference only).",
-      "location": "/workspace/creative-ip-log/; feasibility study Page https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/8b128911-81d0-4f62-8e57-67f26025f6bb",
-      "status": "active",
-      "notes": "Internal planning concept, not offered in the franchise disclosure; no revenue projected. Study verdict: conditional go as a residency and showcase track, not a per-game real-ice rebuild; one-day setup works for the shell and synthetic ice only; walls left up 180 days or more fall outside IBC 3103.1 temporary rules (2024 IBC allows up to 1 year with approval); foam walls need IBC 2603 fire ratings or a thermal barrier. Related: CIP-039 (Breakout Roadmap)."
-    }
-  ]
+    "chips": [
+      {
+        "icon": "trophy",
+        "label": "Two Leagues, one launch",
+        "excerpt": "One franchisor for hockey and basketball, which launch together.",
+        "more": "#arc-connect"
+      },
+      {
+        "icon": "up",
+        "label": "A path up to double-A",
+        "excerpt": "Our job is to get every franchisee ready to rise, on the ice and court and on the balance sheet, so when double-A calls, they're ready to answer.",
+        "more": "#ladder"
+      },
+      {
+        "icon": "star",
+        "label": "Dual or single sport",
+        "excerpt": "Sells the dual-sport package (primary product), plus hockey-only and basketball-only packages.",
+        "more": "#sec-fees"
+      },
+      {
+        "icon": "people",
+        "label": "AI Market Concierge guidance",
+        "excerpt": "The AI Market Concierge guides onboarding and logs progress for League oversight.",
+        "more": "#sec-org"
+      },
+      {
+        "icon": "flag",
+        "label": "Step-by-step onboarding",
+        "excerpt": "Onboarding: Step-by-step setup.",
+        "more": "#sec-org"
+      },
+      {
+        "icon": "bldg",
+        "label": "Lease or build your venue",
+        "excerpt": "Leasing is a valid entry path alongside building.",
+        "more": "#sec-financial"
+      },
+      {
+        "icon": "pin",
+        "label": "Scored target markets",
+        "excerpt": "The top 100 overall ranks from the expansion scoring system, pinned across the lower 48.",
+        "more": "#arc-discover"
+      },
+      {
+        "icon": "chart",
+        "label": "Local sales and fan programs",
+        "excerpt": "Sales and marketing: local campaigns, sponsors, leads. Fan engagement: Fan GM Pass, Rookie Stars, tokens.",
+        "more": "#sec-org"
+      }
+    ]
+  },
+  "cta": {
+    "_comment": "Audience cards (hero and Close step). In-page destinations only.",
+    "cards": [
+      {
+        "icon": "up",
+        "label": "Franchisees: fees and the move-up path",
+        "href": "#arc-present"
+      },
+      {
+        "icon": "pin",
+        "label": "Market partners: find your market",
+        "href": "#arc-discover"
+      }
+    ]
+  }
 };

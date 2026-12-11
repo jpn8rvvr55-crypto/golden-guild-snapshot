@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="../assets/css/gg-intro.css">
 <link rel="stylesheet" href="vendor/maplibre-gl.css">
 <link rel="stylesheet" href="map.css">
+<link rel="stylesheet" href="../assets/css/gg-pop.css">
 <script>document.documentElement.className += " js";</script>
 </head>
 <body class="ggm">
@@ -34,29 +35,36 @@
   </div>
 </div>
 <header class="ggm-head">
-  <span class="ggm-logo-slot"><img id="hdr-logo" class="ggm-logo-img" src="../assets/brand/GGHL-hockey-logo-FINAL-approved-2026-12-10.jpg" alt="Golden Guild Hockey League logo"></span>
+  <span class="ggm-logo-slot ggm-logo-pair"><img id="hdr-logo" class="ggm-logo-img" src="../assets/brand/GGHL-hockey-logo-FINAL-approved-2026-12-10.jpg" alt="Golden Guild Hockey League logo"><img class="ggm-logo-img" src="../assets/brand/GGBL-basketball-logo-FINAL-approved-2026-12-10.jpg" alt="Golden Guild Basketball League logo"></span>
   <a class="ggm-back" href="../">‹ Back to snapshot</a>
 </header>
 
 <main>
 <section class="ggm-hero ggm-rv" aria-labelledby="ggm-h1">
-  <p class="ggm-kicker">Golden Guild expansion screen</p>
+  <p class="ggm-kicker ggm-step"><b>3</b>Discover · Golden Guild expansion screen</p>
   <h1 id="ggm-h1">Top 100 target markets</h1>
-  <p class="ggm-lede">The top 100 overall ranks from the expansion scoring system, pinned across the lower 48. Tap any star or pin for its scores.</p>
+  <p class="ggm-lede">Tap any star or pin for its scores.</p>
+  <div class="ggm-infow"><button type="button" class="ggm-info" data-pop aria-haspopup="dialog" aria-expanded="false" data-pop-title="About this map" data-excerpt="The top 100 overall ranks from the expansion scoring system, pinned across the lower 48.">About this map</button><div class="pop-src" hidden><p>The top 100 overall ranks from the expansion scoring system, pinned across the lower 48. Tap any star or pin for its scores.</p></div></div>
   <div class="ggm-study" aria-labelledby="ggm-study-h">
-    <p id="ggm-study-h" class="ggm-study-h">Logo study <span>· approved final first, then the three original concepts, all shown unmodified</span></p>
+    <p id="ggm-study-h" class="ggm-study-h">The two League marks <span>· approved finals</span></p>
     <div class="ggm-tabs" role="tablist" aria-label="Logo study" id="logo-tabs"></div>
     <div class="ggm-pal" id="logo-pal" aria-label="Palette sampled from the selected logo"></div>
-    <figure class="ggm-bslot">
-      <img class="ggm-bslot-img" src="../assets/brand/GGBL-basketball-logo-FINAL-approved-2026-12-10.jpg" width="1024" height="1024" alt="Final approved Golden Guild Basketball League logo: navy shield with gold frame, gold star with a basketball on top, and the Golden Guild Basketball League wordmark.">
-      <figcaption>Golden Guild Basketball League <span>Final approved basketball mark · matched set with the final hockey logo</span></figcaption>
-    </figure>
+    <div class="ggm-bpair">
+      <figure class="ggm-bslot">
+        <img class="ggm-bslot-img" src="../assets/brand/GGHL-hockey-logo-FINAL-approved-2026-12-10.jpg" width="1024" height="1024" alt="Final approved Golden Guild Hockey League logo.">
+        <figcaption>Golden Guild Hockey League <span>Final approved hockey mark</span></figcaption>
+      </figure>
+      <figure class="ggm-bslot">
+        <img class="ggm-bslot-img" src="../assets/brand/GGBL-basketball-logo-FINAL-approved-2026-12-10.jpg" width="1024" height="1024" alt="Final approved Golden Guild Basketball League logo: navy shield with gold frame, gold star with a basketball on top, and the Golden Guild Basketball League wordmark.">
+        <figcaption>Golden Guild Basketball League <span>Final approved basketball mark · matched set with the final hockey logo</span></figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
 <section class="ggm-mapwrap" aria-label="3D market map">
   <div id="map" class="ggm-map" role="region" aria-label="Map of the top 100 markets"></div>
-  <div class="ggm-brand"><img id="map-logo" class="ggm-logo-img" src="../assets/brand/GGHL-hockey-logo-FINAL-approved-2026-12-10.jpg" alt=""></div>
+  <div class="ggm-brand ggm-brand-pair"><img id="map-logo" class="ggm-logo-img" src="../assets/brand/GGHL-hockey-logo-FINAL-approved-2026-12-10.jpg" alt=""><img class="ggm-logo-img" src="../assets/brand/GGBL-basketball-logo-FINAL-approved-2026-12-10.jpg" alt=""></div>
   <div class="ggm-ctrl" role="group" aria-label="Map controls">
     <button type="button" class="ggm-cbtn" id="zin" aria-label="Zoom in">+</button>
     <button type="button" class="ggm-cbtn" id="zout" aria-label="Zoom out">−</button>
@@ -95,9 +103,9 @@
 <section class="ggm-road ggm-rv" id="roadmap" aria-labelledby="ggm-road-h">
   <p class="ggm-kicker">Roadmap</p>
   <h2 id="ggm-road-h" class="ggm-h2 ggm-h2-big">From onboarding to double-A</h2>
-  <p class="ggm-lede" id="road-intro"></p>
+  <div class="ggm-infow" id="road-intro-w"></div>
   <ol id="stages" class="ggm-stages"></ol>
-  <p class="ggm-src" id="road-ver"></p>
+  <a class="ggm-cue" href="../#arc-present">Next: the franchise package <span aria-hidden="true">→</span></a>
 </section>
 </main>
 
@@ -112,6 +120,7 @@
 <script src="vendor/maplibre-gl.js"></script>
 <script src="data/markets.js"></script>
 <script src="data/logos.js"></script>
+<script src="../assets/js/gg-pop.js"></script>
 <script src="map.js"></script>
 </body>
 </html>

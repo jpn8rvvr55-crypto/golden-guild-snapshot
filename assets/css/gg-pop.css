@@ -1,0 +1,46 @@
+/* Golden Guild shared pop-ups and touch rules (owner directives, voice, Dec 10, 2026, 6:34-6:38 PM CT).
+   Navy #001D42 and gold, nothing under 15px, 48px targets, no hover dependency. */
+:root { --ggp-navy: #001D42; --ggp-navy-2: #0A2A57; --ggp-gold: #F3DC8F; --ggp-gold-2: #CE9C45; --ggp-ink: #FFFFFF; --ggp-ink-2: #D6E0EE; }
+a, button, summary, label, [data-pop], [role="tab"] { touch-action: manipulation; -webkit-tap-highlight-color: rgba(206, 156, 69, .28); }
+[data-excerpt] { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+.pop-src { display: none !important; }
+
+.ggp-layer { position: fixed; inset: 0; z-index: 9000; background: rgba(0, 12, 30, .45); }
+.ggp-box {
+  position: fixed; left: 50%; top: 50%; width: min(600px, calc(100vw - 24px)); max-height: min(78vh, 680px);
+  overflow: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+  background: var(--ggp-navy); color: var(--ggp-ink); border: 2px solid var(--ggp-gold-2); border-radius: 18px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .45); padding: 0 20px 20px;
+  font-family: inherit; font-size: 18px; line-height: 1.6; text-align: left;
+  opacity: 0; transform: scale(.94); transform-origin: top center; transition: opacity .16s ease, transform .2s cubic-bezier(.22, .9, .24, 1);
+}
+.ggp-on .ggp-box { opacity: 1; transform: none; }
+.ggp-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: flex-start; gap: 12px; justify-content: space-between;
+  background: var(--ggp-navy); padding: 16px 0 10px; border-bottom: 1.5px solid rgba(243, 220, 143, .35); margin-bottom: 12px; }
+.ggp-title { margin: 0; font-size: 21px; line-height: 1.35; font-weight: 800; color: var(--ggp-gold); }
+.ggp-x { flex: 0 0 auto; width: 52px; height: 52px; border-radius: 50%; border: 2px solid var(--ggp-gold); background: var(--ggp-gold);
+  color: var(--ggp-navy); font-size: 30px; line-height: 1; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+.ggp-x:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 3px; }
+.ggp-body, .ggp-body * { color: var(--ggp-ink); font-size: max(15px, 1em); }
+.ggp-body p { margin: 0 0 10px; }
+.ggp-body b, .ggp-body strong { color: var(--ggp-gold); }
+.ggp-body a { color: var(--ggp-gold); font-weight: 700; display: inline-flex; align-items: center; min-height: 48px; }
+.ggp-body .pp-k { display: block; font-size: 15px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--ggp-gold) !important; margin-top: 10px; }
+.ggp-body .pp-v { display: block; font-size: 18px; }
+.ggp-body .pp-src { font-size: 15px; color: var(--ggp-ink-2) !important; margin-top: 12px; border-top: 1px dashed rgba(243, 220, 143, .35); padding-top: 8px; }
+.ggp-body .pp-chip { display: inline-block; font-size: 15px; font-weight: 700; border: 1.5px solid var(--ggp-gold); color: var(--ggp-gold) !important; border-radius: 999px; padding: 2px 12px; margin: 0 6px 8px 0; }
+.ggp-body ul { margin: 6px 0 10px; padding-left: 22px; }
+.ggp-body .gg-side { background: var(--ggp-navy-2); border-color: rgba(243, 220, 143, .5); }
+.ggp-body .gg-side-h { color: var(--ggp-gold) !important; }
+.ggp-body .gg-na { color: var(--ggp-ink); }
+/* phones: bottom sheet, always inside the viewport */
+.ggp-sheet .ggp-box { left: 8px !important; right: 8px; top: auto !important; bottom: 8px; width: auto; max-height: 82vh; transform: translateY(24px); }
+.ggp-sheet.ggp-on .ggp-box { transform: none; }
+.ggp-layer:not(.ggp-sheet) .ggp-box { transform-origin: top center; }
+.ggp-layer:not(.ggp-sheet):not(.ggp-on) .ggp-box { left: 50%; top: 50%; }
+
+/* one-line excerpt (long-press / hover / keyboard focus) */
+.ggp-tip { position: fixed; z-index: 9100; pointer-events: none; background: var(--ggp-navy); color: var(--ggp-ink); border: 1.5px solid var(--ggp-gold);
+  border-radius: 12px; padding: 10px 14px; font-size: 16px; line-height: 1.45; font-weight: 600; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); }
+@media (prefers-reduced-motion: reduce) { .ggp-box { transition: none; } }
+@media print { .ggp-layer, .ggp-tip { display: none !important; } .pop-src { display: block !important; } }

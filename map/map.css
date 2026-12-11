@@ -305,3 +305,27 @@ body.ggm :focus-visible { outline-color: #0b57d0; }
 .ggm-ptag { border-color: rgba(122, 92, 14, .55); color: #6b4f0a; background: #f8efdc; }
 .ggm-rmload { color: var(--ggl-ink2); }
 .ggm-foot p { color: var(--ggl-muted); }
+
+/* ---- Visual-first, touch-first pass (owner directives, voice, Dec 10, 2026, 6:34-6:49 PM CT; Seat 41 brief) ----
+   Step 3 of the sales arc (Discover). Both League marks at equal size; 48px targets; roadmap stages open as pop-ups. */
+.ggm-logo-pair, .ggm-brand-pair { display: inline-flex; gap: 10px; align-items: center; }
+.ggm-logo-pair .ggm-logo-img, .ggm-brand-pair .ggm-logo-img { width: 48px; height: 48px; object-fit: contain; border-radius: 10px; }
+@media (min-width: 820px) { .ggm-logo-pair .ggm-logo-img { width: 60px; height: 60px; } }
+.ggm-mk { width: 48px; height: 48px; }
+.ggm-sl button, .ggm-back, .ggm-chip, .ggm-cbtn, .ggm-lock, .ggm-x, .ggm-how summary { min-height: 48px; }
+.ggm-cbtn, .ggm-x { min-width: 48px; }
+.ggm-sl ol { display: flex; flex-direction: column; gap: 4px; }
+.ggm-step b { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; margin-right: 10px; border-radius: 50%; background: #CE9C45; color: #001D42; letter-spacing: 0; }
+.ggm-infow { margin: 8px 0 14px; }
+.ggm-info { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 8px 18px; border-radius: 999px; border: 2px solid #CE9C45; background: #FFFFFF; color: #001D42; font: inherit; font-size: 16px; font-weight: 800; cursor: pointer; }
+.ggm-info::before { content: "i"; display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; border: 2px solid currentColor; font-size: 13px; font-weight: 900; }
+.ggm-shead { min-height: 64px; touch-action: manipulation; }
+.ggm-sx { display: none !important; }
+body.ggm .ggm-cue, .ggm-cue { display: flex; align-items: center; justify-content: center; gap: 10px; width: max-content; max-width: 100%; min-height: 52px; margin: 28px auto 8px; padding: 10px 22px; border-radius: 999px; border: 2px solid #CE9C45; background: #001D42; color: #F3DC8F; font-size: 17px; font-weight: 800; text-decoration: none; }
+.ggp-body .ggm-prog { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; }
+.ggp-body .ggm-prog li { padding: 4px 10px; border: 1.5px solid #F3DC8F; border-radius: 999px; font-size: 15px; }
+.ggp-body .ggm-ptag { font-size: 15px; color: #F3DC8F !important; }
+.ggm-study .ggm-tabs { display: none; }
+.ggm-bpair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: 560px; margin-top: 12px; }
+.ggm-bpair .ggm-bslot { margin: 0; width: auto; max-width: none; }
+.ggm-bpair .ggm-bslot-img { width: 100%; height: auto; aspect-ratio: 1; }

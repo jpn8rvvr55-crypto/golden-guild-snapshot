@@ -1,7 +1,7 @@
 <!doctype html>
 <!--
   Golden Guild: company structure, financial snapshot and timeline (interactive).
-  Content:  assets/data/report.js   (edit figures, labels, org nodes, timeline, IP log here)
+  Content:  assets/data/report.js   (edit figures, labels, org nodes, timeline, arc steps here)
   Logic:    assets/js/app.js        (renders the page from the data file)
   Styling:  assets/css/styles.css   (layout, type sizes, colors)
   Works by double-clicking this file (file://) or via `python3 -m http.server`.
@@ -12,13 +12,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Golden Guild: company structure, financial snapshot and timeline</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/gg-pop.css">
+  <link rel="stylesheet" href="assets/css/visual.css">
 </head>
 <body data-pkg-view="paired">
   <main id="app" class="gg-wrap">
     <noscript>This report needs JavaScript to show its content.</noscript>
   </main>
   <script src="assets/data/report.js"></script>
+  <script src="map/data/markets.js"></script>
+  <script src="assets/js/gg-pop.js"></script>
   <script src="assets/js/app.js"></script>
 </body>
 </html>
