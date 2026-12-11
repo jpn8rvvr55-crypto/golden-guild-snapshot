@@ -194,3 +194,114 @@ body.ggm{animation:ggm-page .6s var(--gg-ease) both}
 .ggm-bslot-img{display:block;width:min(60vw,220px);height:auto;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:24px;padding:6px;box-shadow:0 12px 36px rgba(0,0,0,.45),0 0 0 2px rgba(206,156,69,.7)}
 .ggm-bslot figcaption{font-size:var(--fs-body);line-height:1.4;font-weight:700;color:var(--ggm-ice)}
 .ggm-bslot figcaption span{display:block;font-size:var(--fs-meta);font-weight:500;color:#b9c7d8;margin-top:4px}
+
+/* ==========================================================================
+   Background color scheme (owner directive, voice, Dec 10, 2026, 6:26 PM CT)
+   The map page is data-heavy: soft neutral #F4F5F7 backdrop so pins and scores stay readable.
+   The map canvas itself is painted by map.js (dark basemap), so the canvas alone is
+   lightened with a CSS filter; the star and pin markers are HTML on top of it and keep
+   their category colors, darkened where needed to stay legible on the light basemap.
+   Contrast on #F4F5F7 / white cards: ink #141414 16.9:1, secondary #3d4654 9:1+,
+   muted #4a5568 6.9:1, navy links #001D42 15.3:1, gold text #7a5c0e 5.7:1.
+   The loading intro overlay and the transition wipe stay brand navy.
+   ========================================================================== */
+:root { --ggl-ink: #141414; --ggl-ink2: #3d4654; --ggl-muted: #4a5568; --ggl-navy: #001D42; --ggl-gold-text: #7a5c0e; --ggl-line: #c9ced6; --ggl-card: #ffffff; }
+html { background: var(--gg-neutral, #F4F5F7); }
+body.ggm { background: var(--gg-neutral, #F4F5F7); background-image: none; color: var(--ggl-ink); }
+body.ggm a { color: var(--ggl-navy); }
+body.ggm :focus-visible { outline-color: #0b57d0; }
+
+/* brand intro overlay stays navy */
+.intro { background: radial-gradient(60% 50% at 50% 45%, #0a2f5e 0%, var(--gg-brand-navy, #001D42) 75%); }
+.ggm-intro-wipe { background: radial-gradient(circle, #0a2f5e, var(--gg-brand-navy, #001D42) 70%); }
+
+/* header */
+.ggm-head { background: rgba(244, 245, 247, .9); border-bottom-color: rgba(0, 29, 66, .25); }
+.ggm-back { color: var(--ggl-navy); border-color: rgba(0, 29, 66, .45); }
+.ggm-back:hover { border-color: var(--ggl-navy); background: rgba(0, 29, 66, .06); }
+
+/* hero, logo study */
+.ggm-kicker { color: var(--ggl-gold-text); }
+.ggm-lede { color: var(--ggl-ink2); }
+.ggm-study-h { color: var(--ggl-ink); }
+.ggm-study-h span { color: var(--ggl-muted); }
+.ggm-tab { border-color: var(--ggl-line); background: var(--ggl-card); color: var(--ggl-ink); }
+.ggm-tab small { color: var(--ggl-muted); }
+.ggm-tab[aria-selected="true"] { border-color: var(--ggl-navy); box-shadow: 0 0 0 1px var(--ggl-navy); }
+.ggm-pal i { border-color: rgba(0, 29, 66, .3); }
+.ggm-bslot figcaption { color: var(--ggl-ink); }
+.ggm-bslot figcaption span { color: var(--ggl-muted); }
+.ggm-bslot-img { box-shadow: 0 10px 28px rgba(0, 29, 66, .18), 0 0 0 2px rgba(206, 156, 69, .7); }
+
+/* map canvas: lighten the basemap only */
+.ggm-mapwrap { background: #e9edf3; }
+.maplibregl-canvas { filter: invert(1) hue-rotate(180deg) brightness(1.04); }
+.ggm-loading { background: #e9edf3; color: var(--ggl-ink2); }
+@media (min-width: 820px) { .ggm-mapwrap { border-color: rgba(0, 29, 66, .25); box-shadow: 0 20px 50px rgba(0, 29, 66, .14); } }
+.ggm-cbtn { border-color: rgba(0, 29, 66, .45); background: rgba(255, 255, 255, .94); color: var(--ggl-navy); }
+.ggm-cbtn:hover { border-color: var(--ggl-navy); background: #ffffff; }
+.ggm-lock { background: rgba(255, 255, 255, .95); color: var(--ggl-navy); border-color: var(--ggl-navy); box-shadow: 0 4px 18px rgba(0, 29, 66, .18); }
+.ggm-lock[aria-pressed="true"] { background: var(--ggl-navy); color: #ffffff; }
+
+/* markers on the light basemap: keep category hues, darken for contrast, white halo for separation */
+.ggm-mk-hockey { color: #b8860b; }
+.ggm-mk-hockey svg { filter: drop-shadow(0 0 1.5px #ffffff) drop-shadow(0 0 1.5px #ffffff) drop-shadow(0 1px 2px rgba(0, 29, 66, .45)); }
+.ggm-mk-basketball { color: #1f4e9e; }
+.ggm-mk-basketball svg { filter: drop-shadow(0 0 1.5px #ffffff) drop-shadow(0 0 1.5px #ffffff) drop-shadow(0 1px 2px rgba(0, 29, 66, .4)); }
+.ggm-mk-dual { color: #b3263a; }
+.ggm-mk-dual svg { filter: drop-shadow(0 0 1.5px #ffffff) drop-shadow(0 0 1.5px #ffffff) drop-shadow(0 1px 2px rgba(0, 29, 66, .4)); }
+.ggm-mk-star svg path { stroke: #ffffff; stroke-opacity: .95; stroke-width: 1.4; }
+.ggm-mk-pin { color: #5b6b80; }
+.ggm-mk-pin svg { filter: drop-shadow(0 0 1.5px #ffffff); }
+.ggm-mk-pin svg circle { stroke: #ffffff; stroke-width: 1.5; }
+
+/* legend */
+.ggm-chip { border-color: rgba(0, 29, 66, .35); background: var(--ggl-card); color: var(--ggl-ink); }
+.ggm-chip:hover { border-color: var(--ggl-navy); }
+.ggm-sw-hockey { background: #b8860b; box-shadow: none; }
+.ggm-sw-basketball { background: #1f4e9e; }
+.ggm-sw-dual { background: #b3263a; }
+.ggm-sw-pin { background: #5b6b80; }
+.ggm-how { border-color: var(--ggl-line); background: var(--ggl-card); }
+.ggm-how summary::after { color: var(--ggl-gold-text); }
+.ggm-how p, .ggm-how ul { color: var(--ggl-ink2); }
+.ggm-src { color: var(--ggl-muted); }
+
+/* star lists and scores */
+.ggm-sl { background: var(--ggl-card); border-color: var(--ggl-line); }
+.ggm-sl button { color: var(--ggl-ink); }
+.ggm-sl button:hover { background: rgba(0, 29, 66, .06); }
+.ggm-sl .rk { color: var(--ggl-gold-text); }
+
+/* market card */
+.ggm-card { background: #ffffff; color: var(--ggl-ink); border-top-color: var(--ggl-navy); box-shadow: 0 -12px 40px rgba(0, 29, 66, .22); }
+@media (min-width: 820px) { .ggm-card { border-color: rgba(0, 29, 66, .35); } }
+.ggm-x { border-color: rgba(0, 29, 66, .45); background: #ffffff; color: var(--ggl-navy); }
+.ggm-x:hover { border-color: var(--ggl-navy); }
+.ggm-cb-hockey { background: #f8efdc; color: #6b4f0a; }
+.ggm-cb-basketball { background: #e3ecfa; color: #1f4e9e; }
+.ggm-cb-dual { background: #fbe4e7; color: #9b1f31; }
+.ggm-cb-none { background: #eceef1; color: var(--ggl-ink2); }
+.ggm-card .ggm-rank { color: var(--ggl-ink2); }
+.ggm-score b { color: var(--ggl-gold-text); }
+.ggm-bar i { background: #e3e7ee; }
+.ggm-bar i::after { background: linear-gradient(90deg, #001D42, #1f4e9e); }
+.ggm-dl dt { color: var(--ggl-muted); }
+
+/* roadmap timeline */
+.ggm-stage::before { background: var(--gg-neutral, #F4F5F7); border-color: #8a6a12; box-shadow: none; }
+.ggm-stage.is-open::before { background: #ce9c45; }
+.ggm-sbox { background: var(--ggl-card); border-color: var(--ggl-line); }
+.ggm-stage.is-open .ggm-sbox { border-color: #8a6a12; box-shadow: 0 12px 32px rgba(0, 29, 66, .12); }
+.ggm-shead { color: var(--ggl-ink); }
+.ggm-sn { color: var(--ggl-gold-text); }
+.ggm-stl { color: var(--ggl-ink2); }
+.ggm-sx { border-color: rgba(0, 29, 66, .4); background: #ffffff; color: var(--ggl-navy); }
+.ggm-sbody li { color: var(--ggl-ink); }
+.ggm-sbody li::before { background: #8a6a12; }
+.ggm-ssrc { color: var(--ggl-muted); }
+.ggm-prog li { border-color: rgba(122, 92, 14, .55); background: #f8efdc; color: #6b4f0a; }
+.ggm-prog li:last-child { background: var(--ggl-navy); color: #ffffff; }
+.ggm-ptag { border-color: rgba(122, 92, 14, .55); color: #6b4f0a; background: #f8efdc; }
+.ggm-rmload { color: var(--ggl-ink2); }
+.ggm-foot p { color: var(--ggl-muted); }

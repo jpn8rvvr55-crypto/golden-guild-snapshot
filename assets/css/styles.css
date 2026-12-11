@@ -381,3 +381,73 @@ label.btmu-next { background: var(--tl-gold); color: #0f1b2d; }
 @media (min-width: 640px) {
   .rp-btn { flex: 0 0 auto; }
 }
+
+/* ==========================================================================
+   ---- 18. Background color scheme (owner directive, voice, Dec 10, 2026, 6:26 PM CT) ----
+   Brand-facing areas: Golden Guild Hockey League main navy #001D42.
+     Root page: everything from the top through section 1 (page header,
+     "Built to Move Up" sales presentation opener, section navigation,
+     Organization tree / company structure).
+   Data-heavy areas: soft neutral #F4F5F7.
+     Root page: sections 2-9 (financial snapshot, timeline, market tracks, fees,
+     footnotes, personal-content scan, Creative IP Log, Breakout Roadmap) and footer.
+   Styles only: no content changes. The page canvas is navy; data sections paint
+   a full-bleed neutral band with a box-shadow spread, clipped horizontally so
+   phones never scroll sideways.
+   ========================================================================== */
+:root {
+  --gg-brand-navy: #001D42;
+  --gg-neutral: #F4F5F7;
+  --gg-on-navy: #FFFFFF;
+  --gg-on-navy-2: #D6E0EE;   /* secondary text on navy, 12.6:1 */
+  --gg-on-navy-gold: #F3DC8F; /* gold accent on navy, 12.3:1 */
+  --gg-on-navy-line: rgba(243, 220, 143, .45);
+}
+html { background: var(--gg-brand-navy); overflow-x: clip; }
+body { background: var(--gg-brand-navy); }
+
+/* Brand band: header, opener, section nav */
+#app > header h1 { color: var(--gg-on-navy); }
+#app > header .gg-sub { color: var(--gg-on-navy-2); }
+.btmu { background: var(--gg-brand-navy); }
+.site-tools { border-bottom-color: var(--gg-on-navy-line); }
+.site-tools .chip, .site-tools .btn { background: #FFFFFF; color: #141414; border-color: var(--gg-on-navy-gold); }
+
+/* Brand band: section 1, Organization tree */
+#sec-org { border-bottom-color: var(--gg-on-navy-line); }
+#sec-org .gg-h2, #sec-org .org-support-h { color: var(--gg-on-navy); }
+#sec-org .gg-sec-caret { border-color: var(--gg-on-navy-gold); color: var(--gg-on-navy); }
+#sec-org .org-toolbar .btn { background: #FFFFFF; color: #141414; border-color: var(--gg-on-navy-gold); }
+#sec-org .org-support { border-top-color: var(--gg-on-navy-line); }
+#sec-org .rp { border-top-color: var(--gg-on-navy-line); }
+#sec-org .rp-title, #sec-org .rp-notice { color: var(--gg-on-navy); }
+#app > header :focus-visible, .site-tools :focus-visible, #sec-org > .gg-sec-sum:focus-visible, #sec-org .org-toolbar :focus-visible { outline-color: var(--gg-on-navy-gold); }
+
+/* Neutral band: data sections 2-9 and footer */
+#sec-financial, #sec-timeline, #sec-market, #sec-fees, #sec-footnotes, #sec-scan, #sec-iplog, #sec-breakout-roadmap,
+.site-footer {
+  position: relative; z-index: 0;
+  margin-left: -16px; margin-right: -16px; padding-left: 16px; padding-right: 16px;
+  background: var(--gg-neutral);
+  box-shadow: 0 0 0 100vmax var(--gg-neutral);
+  clip-path: inset(0 -100vmax);
+}
+#sec-financial { padding-top: 6px; }
+.site-footer { margin-top: 0; padding-top: 20px; padding-bottom: 28px; border-top-width: 0; }
+.site-footer { clip-path: inset(0 -100vmax -100vmax -100vmax); } /* carry the neutral band to the bottom edge */
+
+@media (min-width: 820px) {
+  #sec-financial, #sec-timeline, #sec-market, #sec-fees, #sec-footnotes, #sec-scan, #sec-iplog, #sec-breakout-roadmap,
+  .site-footer { margin-left: -24px; margin-right: -24px; padding-left: 24px; padding-right: 24px; }
+}
+@media print {
+  html, body { background: #FFFFFF; }
+  #app > header h1, #sec-org .gg-h2, #sec-org .org-support-h, #sec-org .rp-title, #sec-org .rp-notice { color: #141414; }
+  #app > header .gg-sub { color: #3d3d3d; }
+  .btmu, .btmu * { color: #141414 !important; }
+  .btmu { background: #FFFFFF; }
+}
+/* 404 page (no report sections): navy backdrop with light text */
+body:not([data-pkg-view]) h1, body:not([data-pkg-view]) .gg-sub, body:not([data-pkg-view]) a { color: var(--gg-on-navy); }
+/* Contrast fix: org notes that sit directly on the navy band (not inside a card) */
+#sec-org .org-support > .org-note { color: var(--gg-on-navy-2); }

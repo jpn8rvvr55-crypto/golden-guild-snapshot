@@ -70,3 +70,9 @@ body.ggi{overflow-x:hidden}
 @media (max-height:720px){.ggi-pair .intro-logo{width:min(30vw,150px)}.ggi-mark{gap:6px}}
 @media (max-height:460px){.ggi-pair .intro-logo{width:min(20vw,110px)}}
 @media (prefers-reduced-motion:reduce){.ggi-mark figcaption{opacity:1;animation:none}}
+
+/* ---- Background color scheme (owner directive, voice, Dec 10, 2026, 6:26 PM CT) ----
+   Intro splash is brand-facing: Golden Guild Hockey League main navy #001D42 backdrop.
+   Light text on #001D42: ice #eef6fb 15.3:1, tag #dfe8f2 ~13:1, quiet link #b9c7d8 9.7:1, gold #f3dc8f 12.3:1. */
+:root { --ggi-navy: #001D42; --ggi-navy2: #06264f; --ggi-navy3: #0a2f5e; }
+html, body { background: #001D42; }

@@ -30,6 +30,22 @@ button{min-height:52px;padding:0 24px;border-radius:999px;border:2px solid var(-
 button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .meta{color:var(--ink2);font-size:16px;margin-top:16px}
 .err{color:#FFD9A0}
+
+/* Background color scheme (owner directive, voice, Dec 10, 2026, 6:26 PM CT):
+   the A/B results page is a data dashboard, so it uses the soft neutral #F4F5F7.
+   Cards are white; text navy #001D42 (16.7:1) and #3d4654; gold text darkened to #7a5c0e (6.2:1 on white). */
+:root{--neutral:#F4F5F7}
+html,body{background:var(--neutral);color:var(--navy)}
+h1,h2{color:var(--navy)}
+.sub,.meta,.lab,.card .tag{color:#3d4654}
+.note,.card{background:#FFFFFF;border-color:rgba(206,156,69,.75)}
+.note b{color:#7a5c0e}
+.row{border-top-color:rgba(0,29,66,.18)}
+.val{color:var(--navy)}
+.val small,.verdict{color:#7a5c0e}
+button{background:var(--navy);border-color:var(--navy);color:#FFFFFF}
+button:focus-visible{outline-color:var(--navy)}
+.err{color:#9b1f31}
 </style>
 </head>
 <body>

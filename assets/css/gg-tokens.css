@@ -34,3 +34,6 @@ html { background: var(--gg-navy-1); }
   @view-transition { navigation: none; }
   .gg-spin { animation-duration: 2.4s; }
 }
+
+/* Background color scheme (owner directive, voice, Dec 10, 2026, 6:26 PM CT): shared brand navy and soft neutral. */
+:root { --gg-brand-navy: #001D42; --gg-neutral: #F4F5F7; }

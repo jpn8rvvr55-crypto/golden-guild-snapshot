@@ -487,3 +487,35 @@ body[data-pkg-view="dual"] .gg-side[data-pkg="single"] { display: none; }
   .intro, .topbar, .hero, .now-playing, .fx-canvas { display: none !important; }
   details > * { display: block !important; }
 }
+
+/* ==========================================================================
+   Background color scheme (owner directive, voice, Dec 10, 2026, 6:26 PM CT)
+   Brand-facing: Golden Guild Hockey League main navy #001D42.
+     Top bar, hero / landing, the five presentation beats, and the Organization
+     tree (company structure) panel.
+   Data-heavy: soft neutral #F4F5F7.
+     The company snapshot report area (title block and sections 2-9, footer).
+     Its section panels keep their dark surfaces and light text.
+   ========================================================================== */
+:root { --gg-brand-navy: #001D42; --gg-neutral: #F4F5F7; }
+html { background: var(--gg-brand-navy); }
+body {
+  background:
+    radial-gradient(1200px 700px at 85% -10%, rgba(212,175,55,.10), transparent 60%),
+    radial-gradient(900px 600px at -10% 30%, rgba(159,205,228,.07), transparent 60%),
+    var(--gg-brand-navy);
+}
+.topbar { background: linear-gradient(180deg, rgba(0,29,66,.92), rgba(0,29,66,.7)); }
+.beats { background: var(--gg-brand-navy); }
+.menu-sheet-inner { background: linear-gradient(180deg, #06264f, var(--gg-brand-navy)); }
+
+.report { background: var(--gg-neutral); }
+.report .kicker { color: #7a5c0e; }            /* 5.7:1 on #F4F5F7 */
+.report .kicker::before { background: linear-gradient(90deg, #8a6a12, transparent); }
+.report .report-title { color: #001D42; }       /* 15.3:1 on #F4F5F7 */
+.report .gg-sub { color: #3d4654; }
+.report .site-footer { color: #3d4654; border-top-color: #c9ced6; }
+.report #sec-org { background: var(--gg-brand-navy); }
+/* Contrast fix: the preview's section panels were translucent navy, which turned gray
+   over the neutral report background. Make the data panels solid navy so their light text stays legible. */
+.report .gg-section { background: #071a36; }
