@@ -1861,7 +1861,7 @@ window.GG_REPORT = {
           "id": "league",
           "title": "Golden Guild Franchise Group LLC",
           "tag": "League operating company = the franchisor · planned",
-          "body": "One franchisor for hockey and basketball, which launch together. Sells the dual-sport package (primary product), plus hockey-only and basketball-only packages.",
+          "body": "Hockey and basketball under one Golden Guild brand, launching together. Sells the dual-sport package (primary product), plus hockey-only and basketball-only packages.",
           "children": [
             {
               "id": "league-rel",
@@ -2275,16 +2275,18 @@ window.GG_REPORT = {
         "name": "Golden Guild Hockey League",
         "logo": "assets/brand/GGHL-hockey-logo-FINAL-approved-2026-12-10.jpg",
         "scene": "assets/media/btmu-poster-hockey.jpg",
+        "sceneAlt": "Photorealistic hockey rink: boards, protective glass and ice under arena lights",
         "sport": "hockey"
       },
       {
         "name": "Golden Guild Basketball League",
         "logo": "assets/brand/GGBL-basketball-logo-FINAL-approved-2026-12-10.jpg",
-        "scene": "",
+        "scene": "assets/media/step2-basketball-court.jpg",
+        "sceneAlt": "Photorealistic empty basketball arena: polished hardwood court, glass backboard and hoop, glass courtside barrier and hazy arena lights",
         "sport": "basketball"
       }
     ],
-    "tagline": "One franchisor for hockey and basketball, which launch together."
+    "tagline": "Hockey and basketball under one Golden Guild brand, launching together."
   },
   "benefits": {
     "_comment": "Franchise package benefits entry tile (owner directive, voice, Dec 10, 2026, 6:49 PM CT). Every excerpt is quoted from existing site content; no earnings figures.",
@@ -2302,7 +2304,7 @@ window.GG_REPORT = {
       {
         "icon": "trophy",
         "label": "Two Leagues, one launch",
-        "excerpt": "One franchisor for hockey and basketball, which launch together.",
+        "excerpt": "Hockey and basketball under one Golden Guild brand, launching together.",
         "more": "#arc-connect"
       },
       {

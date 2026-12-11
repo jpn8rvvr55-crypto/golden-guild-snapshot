@@ -586,7 +586,7 @@
   function partLeagues() {
     var L = R.leagues || {};
     return '<div class="arc-leagues">' + (L.items || []).map(function (l, i) {
-      var scene = l.scene ? '<img class="arc-scene-img" src="' + esc(BASE + l.scene) + '" alt="" loading="lazy" decoding="async" data-cam="' + (i ? "-0.08" : "0.08") + '">' :
+      var scene = l.scene ? '<img class="arc-scene-img" src="' + esc(BASE + l.scene) + '" alt="' + esc(l.sceneAlt || "") + '" loading="lazy" decoding="async" data-cam="' + (i ? "-0.08" : "0.08") + '">' :
         '<svg class="arc-scene-court" viewBox="0 0 400 240" aria-hidden="true" data-cam="-0.08"><rect x="10" y="10" width="380" height="220" rx="6"/><path d="M200 10v220"/><circle cx="200" cy="120" r="34"/><path d="M10 70h70v100H10M390 70h-70v100h70"/><path d="M80 120a50 50 0 0 1 0 0"/><circle cx="62" cy="120" r="9"/><circle cx="338" cy="120" r="9"/></svg>';
       return '<figure class="arc-scene arc-scene-' + esc(l.sport) + '" data-rv style="--d:' + (i * 160) + 'ms"><div class="arc-scene-art">' + scene + '<span class="arc-scene-glow" aria-hidden="true"></span></div>' +
         '<img class="arc-scene-logo" src="' + esc(BASE + l.logo) + '" alt="' + esc(l.name) + ' logo" width="512" height="512" loading="lazy" decoding="async">' +
