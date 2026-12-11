@@ -770,7 +770,7 @@ window.GG_REPORT = {
                 },
                 {
                   "k": "Count on file",
-                  "v": "6 small showrooms under 1,000 seats, plus MGM Grand Garden Arena (owner-moved)"
+                  "v": "6 small showrooms under 1,000 seats, plus MGM Grand Garden Arena"
                 },
                 {
                   "k": "Status",
@@ -789,7 +789,7 @@ window.GG_REPORT = {
           "items": [
             {
               "id": "i65",
-              "label": "Orleans Arena (Las Vegas)",
+              "label": "Orleans Arena (Las Vegas) · prospect, no agreement",
               "fields": [
                 {
                   "k": "Where it sits now",
@@ -804,7 +804,7 @@ window.GG_REPORT = {
             },
             {
               "id": "i66",
-              "label": "MGM Grand Garden Arena (Paradise, NV)",
+              "label": "MGM Grand Garden Arena (Paradise, NV) · prospect, no agreement",
               "fields": [
                 {
                   "k": "Where it sits now",
@@ -812,18 +812,18 @@ window.GG_REPORT = {
                 },
                 {
                   "k": "Note",
-                  "v": "Potential future venue; the court side is unconfirmed. Owner-moved despite 17,000 seats."
+                  "v": "Potential future venue; the court side is unconfirmed."
                 }
               ],
               "type": "card"
             },
             {
               "id": "i67",
-              "label": "Mohegan Sun Arena (Uncasville, CT)",
+              "label": "Mohegan Sun Arena (Uncasville, CT) · prospect, no agreement",
               "fields": [
                 {
                   "k": "Where it sits now",
-                  "v": "Basketball-only track (owner-moved)"
+                  "v": "Basketball-only track"
                 },
                 {
                   "k": "Note",
@@ -1017,18 +1017,9 @@ window.GG_REPORT = {
               "type": "card"
             },
             {
-              "id": "i83",
-              "label": "Marques Houtman",
-              "notes": [
-                "1099 solopreneur vendor. Flags: his name is Marques Houtman per owner on Dec 10, 2026; the files draft confidentiality plus a no-poaching clause, not NDAs alone; his own entity, Urban International Media Group (uimg.biz), is the vendor; Massachusetts employment counsel review: Per due diligence."
-              ],
-              "type": "card"
-            },
-            {
               "id": "i84",
               "label": "Evolv",
               "notes": [
-                "Evolv matters handled personally by the owner."
               ],
               "type": "card"
             },
@@ -1135,7 +1126,7 @@ window.GG_REPORT = {
               "id": "i96",
               "label": "4 · Mohegan Sun Arena",
               "notes": [
-                "Sits on the basketball-only track (owner-moved), and its market, Uncasville, is pending on the dual-sport Tier 1 gate. The 1:55 instruction placed it in Tier 2; the 1:56 no-ice rule put it on basketball-only. The screen reflects the later rule."
+                "Sits on the basketball-only track, and its market, Uncasville, is pending on the dual-sport Tier 1 gate. The 1:55 instruction placed it in Tier 2; the 1:56 no-ice rule put it on basketball-only. The screen reflects the later rule."
               ],
               "type": "card"
             },
@@ -1917,13 +1908,12 @@ window.GG_REPORT = {
               "id": "crm",
               "title": "Guild Master CRM LLC",
               "tag": "Planned · not formed yet",
-              "body": "Owns the Guild Master CRM software and its mark. Invoices CRM customers and is the internal system that runs onboarding, scheduling, content and fan engagement."
+              "body": "Owns the Guild Master CRM software and its mark. Invoices CRM customers. Independent CRM company; serves Golden Guild and outside customers; arm's-length agreements."
             },
             {
               "id": "evolv",
               "title": "Evolv ISO company",
-              "tag": "Planned · not formed yet",
-              "body": "Evolv matters handled personally by the owner."
+              "tag": "independent; not yet formed"
             },
             {
               "id": "apparel",
@@ -1948,15 +1938,8 @@ window.GG_REPORT = {
         }
       ]
     },
-    "supportTitle": "Cross-entity support: serves every entity above",
+    "supportTitle": "Cross-entity support",
     "support": [
-      {
-        "id": "marques",
-        "title": "Marques Houtman",
-        "tag": "Urban International Media Group · uimg.biz · 1099 solopreneur vendor",
-        "body": "Subcontracted per entity under Golden Guild Holdings LLC. Pay mix depends on the project; NDAs only. His company, Urban International Media Group (uimg.biz), is an associated company of the Golden Guild organization, not a Golden Guild subsidiary.",
-        "note": "Per owner, Dec 9 (the per-entity framing)."
-      },
       {
         "id": "tm-attorney",
         "title": "Trademark attorney",
