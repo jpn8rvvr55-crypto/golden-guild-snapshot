@@ -219,10 +219,14 @@ window.GG_REPORT = {
             },
             {
               "id": "i16",
-              "label": "Tier 2 Markets: mall or casino retrofit; none cleared",
-              "pill": "Inputs missing",
+              "label": "Tier 2 Markets: mall or casino retrofit; 110 found · 47 cleared",
+              "pill": "Screened Dec 10",
+              "source": "mall-arena-study/tier2-retrofit-search-20261210 golden-guild-tier2-retrofit-candidates.xlsx",
               "notes": [
-                "No mall candidates on file. Casino retrofit group: 6 small showrooms under 1,000 seats plus MGM Grand Garden Arena (moved there by the owner). Site inspection / condition rating: Per due diligence. Conversion cost: Per due diligence. Retrofit timeline: Per due diligence. Still missing: modular baseline timeline, vacancy %."
+                "Retrofit standard: Two-story anchor conversion (e.g., Dillard's): open floor as arena floor, upper level for seating and concourse concessions, three-tier bowl; gates: room for ~1,000 seats and event parking (ADA per due diligence).",
+                "Top 10 by Tier 2 score (0–100): Valley West Mall, West Des Moines IA 77.8 · Towne Mall Galleria, Middletown OH 73.4 · Eastpoint Mall, Dundalk MD 72.9 · Enfield Square, Enfield CT 72.9 · Sunrise Mall, East Massapequa NY 72.3 · Heritage Park Mall, Midwest City OK 71.7 · Galleria at White Plains, White Plains NY 70.2 · DeSoto Square Mall, Bradenton FL 69.8 · Oak View Mall, Omaha NE 68.8 · Northlake Mall, Tucker GA 68.7. Plus 37 more cleared.",
+                "103 distressed or repurposed malls in 94 markets, plus 7 casino venues. 35 malls route to Tier 1 (arena already in market), 15 are unverified (floor area not sourced) and 6 fall below the demographic and vibe cutoff. Casinos: 0 cleared (4 route to Tier 1, 2 unverified, 1 too small).",
+                "Site inspection / condition rating, conversion cost, retrofit and modular timelines, permits and ADA: Per due diligence."
               ],
               "type": "card"
             },
@@ -281,9 +285,9 @@ window.GG_REPORT = {
             },
             {
               "id": "i22",
-              "label": "Scoring-Tool Tier 2 Cost Gate: ≤1.00× $15M modular default",
+              "label": "Scoring-Tool Tier 2 Cost Gate: Per due diligence (was ≤1.00× $15M modular default)",
               "notes": [
-                "Default, owner can override. Not yet re-run against the $8–9.25M Tier 2 retrofit target (footnote 5)."
+                "Downgraded to info only by owner directive, Dec 10, 2026, 6:21 PM CT (footnote 5)."
               ],
               "source": "expansion-screen.xlsx Tier Methodology",
               "type": "card"
@@ -683,17 +687,17 @@ window.GG_REPORT = {
             },
             {
               "id": "i56",
-              "label": "Tier 2 Scoring-Tool Gates: mall condition ≥3 of 5 · cost ≤1.00× $15M modular default",
+              "label": "Tier 2 Gates (owner, Dec 10): sourced distressed mall · room for ~1,000 seats · event parking · no Tier 1 arena · demographic & vibe fit",
               "notes": [
-                "No mall candidates on file in the main screen. See footnote 5."
+                "Condition rating and cost vs the modular baseline are now Per due diligence (info only). See footnote 5."
               ],
-              "source": "expansion-screen.xlsx Tier Methodology",
+              "source": "mall-arena-study/tier2-retrofit-search-20261210 golden-guild-tier2-retrofit-candidates.xlsx Method",
               "type": "card"
             },
             {
               "id": "i57",
-              "label": "Under-Threshold Mall Sub-Study: 39 markets · 0 pass all gates · 39 pending",
-              "source": "mall-arena-study/under-threshold golden-guild-under-threshold-mall-retrofit.xlsx Summary",
+              "label": "Under-Threshold Mall Sub-Study: 39 markets · 31 cleared under the Dec 10 gates (was 0)",
+              "source": "mall-arena-study/tier2-retrofit-search-20261210 golden-guild-tier2-retrofit-candidates.xlsx",
               "type": "card"
             },
             {
@@ -707,8 +711,8 @@ window.GG_REPORT = {
             },
             {
               "id": "i59",
-              "label": "Casino Retrofit Group (Tier 2): 6 showrooms under 1,000 seats + MGM Grand Garden Arena; none cleared",
-              "source": "expansion-screen.xlsx T2 Casino Retrofit",
+              "label": "Casino Retrofit Group (Tier 2): 6 showrooms under 1,000 seats + MGM Grand Garden Arena; 0 cleared (4 route to Tier 1, 2 footprint unverified, 1 too small)",
+              "source": "mall-arena-study/tier2-retrofit-search-20261210 golden-guild-tier2-retrofit-candidates.xlsx Casino Retrofit",
               "type": "card"
             }
           ]
@@ -758,11 +762,11 @@ window.GG_REPORT = {
               "fields": [
                 {
                   "k": "Definition",
-                  "v": "Mall-retrofit markets, potential later franchises. Tier 2 Retrofit: $8–9.25M (cap $10M, aim <$10M). The scoring tool's Tier 2 cost gate still uses the $15M modular-baseline default (footnote 5)."
+                  "v": "Mall-retrofit markets, potential later franchises. Tier 2 Retrofit: $8–9.25M (cap $10M, aim <$10M). Cost vs the modular baseline: Per due diligence (footnote 5)."
                 },
                 {
                   "k": "Count on file",
-                  "v": "No mall candidates on file in the main screen"
+                  "v": "103 mall candidates in 94 markets; 47 cleared (Dec 10 search)"
                 },
                 {
                   "k": "Status",
@@ -1204,7 +1208,7 @@ window.GG_REPORT = {
               "id": "i97",
               "label": "5 · Scoring tool Tier 2 cost gate",
               "notes": [
-                "The expansion scoring tool's Tier 2 cost gate still uses the $15M default from the modular baseline; it has not been re-run against the new $8M–$9.25M Tier 2 retrofit target."
+                "Owner directive, Dec 10, 2026, 6:21 PM CT: the Tier 2 cost gate is now Per due diligence (info only). The $8M–$9.25M Tier 2 retrofit target stays as the reference."
               ],
               "type": "card"
             },
