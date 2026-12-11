@@ -5,13 +5,13 @@
    Counts are anonymous tallies kept on the free Abacus counter service (no cookies, no personal data).
    Results page: /ab-results/ (not linked from the site). Test override: add ?variant=cartoon or ?variant=realistic (not counted). */
 window.GG_INTRO = {
-  /* Fallback single video (used when abTest.enabled is false). This is the earlier "covering" cut. */
-  videoSrc: "media/btmu-narrated-covering.mp4",
-  poster: "media/btmu-poster-covering.jpg",
+  /* Single video (used when abTest.enabled is false): latest premium cinematic hockey/basketball alternating cut, v2 (owner, Dec 11 2026 1:04 PM CT). */
+  videoSrc: "media/btmu-narrated-premium-v2.mp4",
+  poster: "media/btmu-poster-premium-v2.jpg",
   captions: "media/btmu-narration.vtt",
   mapUrl: "../map/?from=intro",
   abTest: {
-    enabled: true,
+    enabled: false,
     id: "intro-video-v1",
     split: { cartoon: 50, realistic: 50 },
     storageKey: "gg-ab-intro-video-v1",

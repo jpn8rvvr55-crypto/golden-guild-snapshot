@@ -56,6 +56,29 @@
     setTimeout(function(){ location.href = C.mapUrl || "../map/"; }, reduce ? 50 : 1100);
   }
 
+  /* Sound: start with sound on. If the browser refuses unmuted playback, play muted with the gold
+     "Tap for sound" button, and unmute on the visitor's first interaction anywhere. The same button is the
+     mute toggle: once sound is on it reads "Mute sound" and lets the visitor shut sound off (owner, Dec 11 2026 1:04 PM CT). */
+  var sound = { blocked: false, userMuted: false };
+  function syncSoundBtn(){
+    var on = !vid.muted;
+    unmute.hidden = false;
+    unmute.textContent = on ? "Mute sound" : (sound.blocked ? "Tap for sound" : "Turn sound on");
+    unmute.setAttribute("aria-pressed", on ? "false" : "true");
+    unmute.classList.toggle("ggi-btn-gold", !on);
+  }
+  function turnSoundOn(){
+    vid.muted = false; vid.volume = 1; sound.blocked = false;
+    if (vid.paused) vid.play().catch(function(){});
+    syncSoundBtn();
+  }
+  function onFirstGesture(e){
+    if (sound.userMuted || !vid.muted || film.hidden || leaving) return;
+    if (e.target && e.target.closest && e.target.closest("#unmute, #cc, #skip")) return; // those buttons handle themselves
+    turnSoundOn();
+  }
+  ["pointerdown", "touchend", "click", "keydown"].forEach(function(ev){ document.addEventListener(ev, onFirstGesture, true); });
+
   enter.addEventListener("click", function(){
     splash.hidden = true; film.hidden = false;
     vid.muted = false; vid.volume = 1;
@@ -64,14 +87,20 @@
       if (vid.readyState >= 1) seek(); else vid.addEventListener("loadedmetadata", seek, { once: true });
     }
     var p = vid.play();
-    if (p && p.catch) p.catch(function(){
+    if (p && p.then) p.then(function(){ syncSoundBtn(); }).catch(function(){
       // Sound blocked: fall back to muted playback with a tap-to-unmute button and captions on.
-      vid.muted = true; unmute.hidden = false; setCaptions(true);
-      vid.play().catch(function(){ unmute.hidden = false; });
+      sound.blocked = true;
+      vid.muted = true; setCaptions(true);
+      vid.play().catch(function(){});
+      syncSoundBtn();
     });
+    else syncSoundBtn();
     skip.focus({ preventScroll: true });
   });
-  unmute.addEventListener("click", function(){ vid.muted = false; vid.play(); unmute.hidden = true; });
+  unmute.addEventListener("click", function(){
+    if (vid.muted) { sound.userMuted = false; turnSoundOn(); }
+    else { vid.muted = true; sound.userMuted = true; syncSoundBtn(); }
+  });
   skip.addEventListener("click", function(){ if (!leaving && ab && ab.done.views) count("clicks"); goMap(); });
   vid.addEventListener("playing", function(){ count("views"); }, { once: true });
   vid.addEventListener("ended", function(){ count("finishes"); goMap(); });
