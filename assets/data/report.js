@@ -1078,9 +1078,9 @@ window.GG_REPORT = {
             },
             {
               "id": "i83",
-              "label": "Marques",
+              "label": "Marques Houtman",
               "notes": [
-                "1099 solopreneur vendor. Flags: shown as Marques only (legal name pending); the files draft confidentiality plus a no-poaching clause, not NDAs alone; his own entity is the vendor; Massachusetts employment counsel review is a placeholder."
+                "1099 solopreneur vendor. Flags: his name is Marques Houtman per owner on Dec 10, 2026; the files draft confidentiality plus a no-poaching clause, not NDAs alone; his own entity, Urban International Media Group (uimg.biz), is the vendor; Massachusetts employment counsel review is a placeholder."
               ],
               "type": "card"
             },
@@ -1278,7 +1278,7 @@ window.GG_REPORT = {
               "id": "i102",
               "label": "Other Sports Beyond Hockey and Basketball",
               "notes": [
-                "The League Franchisor LLC (name TBD) stays open to adding other sports beyond hockey and basketball."
+                "The Golden Guild Franchise Group LLC stays open to adding other sports beyond hockey and basketball."
               ],
               "type": "card"
             },
@@ -1363,7 +1363,7 @@ window.GG_REPORT = {
       "children": [
         {
           "id": "league",
-          "title": "League Franchisor LLC [name TBD]",
+          "title": "Golden Guild Franchise Group LLC",
           "tag": "League operating company = the franchisor · planned",
           "body": "One franchisor for hockey and basketball, which launch together. Sells the dual-sport package (primary product), plus hockey-only and basketball-only packages.",
           "children": [
@@ -1457,9 +1457,9 @@ window.GG_REPORT = {
     "support": [
       {
         "id": "marques",
-        "title": "Marques",
-        "tag": "1099 solopreneur vendor · legal name pending",
-        "body": "Subcontracted per entity under Golden Guild Holdings LLC. Pay mix depends on the project; NDAs only.",
+        "title": "Marques Houtman",
+        "tag": "Urban International Media Group · uimg.biz · 1099 solopreneur vendor",
+        "body": "Subcontracted per entity under Golden Guild Holdings LLC. Pay mix depends on the project; NDAs only. His company, Urban International Media Group (uimg.biz), is an associated company of the Golden Guild organization, not a Golden Guild subsidiary.",
         "note": "Per owner, Dec 9 (the per-entity framing)."
       },
       {
