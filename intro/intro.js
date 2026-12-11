@@ -26,7 +26,7 @@
       try { localStorage.setItem(AB.storageKey, pick); } catch(e){}
     }
     vcfg = AB.variants[pick];
-    ab = { variant: pick, source: source, counted: source !== "override", done: {} };
+    ab = { variant: pick, source: source, counted: source !== "override" && params.get("nocount") !== "1" && !navigator.webdriver, done: {} };
     document.documentElement.setAttribute("data-gg-variant", pick);
     window.__ggab = ab;
   }
@@ -35,7 +35,7 @@
     if (!ab || !ab.counted || ab.done[metric]) return;
     ab.done[metric] = true;
     try {
-      var K = AB.counter, host = location.hostname, ns = K.namespace + (host === K.prodHost ? "" : "-dev");
+      var K = AB.counter, host = location.hostname, ns = K.namespace + ((K.prodHosts || [K.prodHost]).indexOf(host) >= 0 ? "" : "-dev");
       fetch(K.base + "/hit/" + ns + "/" + ab.variant + "-" + metric, { mode: "cors", credentials: "omit", cache: "no-store", referrerPolicy: "no-referrer", keepalive: true }).catch(function(){});
     } catch(e){}
   }

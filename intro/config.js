@@ -11,14 +11,15 @@ window.GG_INTRO = {
   captions: "media/btmu-narration.vtt",
   mapUrl: "../map/?from=intro",
   abTest: {
-    enabled: false,
-    id: "intro-video-v1",
+    enabled: true,
+    id: "intro-video-v2",
     split: { cartoon: 50, realistic: 50 },
-    storageKey: "gg-ab-intro-video-v1",
+    storageKey: "gg-ab-intro-video-v2",
     variants: {
       cartoon:   { label: "Cartoon/comic",  videoSrc: "media/btmu-narrated-cartoon.mp4",   poster: "media/btmu-poster-cartoon.jpg",   captions: "media/btmu-narration.vtt" },
-      realistic: { label: "Realistic",      videoSrc: "media/btmu-narrated-realistic.mp4", poster: "media/btmu-poster-realistic.jpg", captions: "media/btmu-narration.vtt" }
+      realistic: { label: "Realistic",      videoSrc: "media/btmu-narrated-premium-v2.mp4", poster: "media/btmu-poster-premium-v2.jpg", captions: "media/btmu-narration.vtt" }
     },
-    counter: { base: "https://abacus.jasoncameron.dev", namespace: "goldenguild-intro-ab1", prodHost: "jpn8rvvr55-crypto.github.io" }
+    counter: { base: "https://abacus.jasoncameron.dev", namespace: "goldenguild-intro-ab2", prodHosts: ["goldenguildusa.com", "www.goldenguildusa.com", "jpn8rvvr55-crypto.github.io"] },
+    previous: { id: "intro-video-v1", namespace: "goldenguild-intro-ab1", prodHosts: ["jpn8rvvr55-crypto.github.io"] }
   }
 };
