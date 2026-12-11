@@ -593,6 +593,21 @@
         '<figcaption>' + esc(l.name) + '</figcaption></figure>';
     }).join("") + '</div>' + (L.tagline ? '<p class="arc-tagline" data-rv>' + icon("trophy", "vi vi-s") + esc(L.tagline) + '</p>' : "");
   }
+  /* Decorative lower-48 states outline behind the teaser pins (owner approval, voice, Dec 10, 2026, 10:00 PM CT).
+     Paths: assets/data/us-states-teaser.js. Treatment copied from the full map (map/map.js layers states-shadow,
+     states-fill, states-glow, states-line, with the approved logo theme's gold glow and line); stacked copies give the 3D edge. */
+  function statesOutline() {
+    var d = window.GG_US_STATES_TEASER; if (!d) return "";
+    var edge = [5, 4, 3, 2, 1].map(function (dy) { return '<use href="#mt-us" transform="translate(0 ' + dy + ')" class="mt-us-edge"/>'; }).join("");
+    return '<g class="mt-states" aria-hidden="true">' +
+      '<defs><path id="mt-us" d="' + d + '"/>' +
+      '<filter id="mt-us-sb" x="-10%" y="-10%" width="120%" height="130%"><feGaussianBlur stdDeviation="4"/></filter>' +
+      '<filter id="mt-us-gb" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.6"/></filter></defs>' +
+      '<use href="#mt-us" transform="translate(0 10)" class="mt-us-shadow" filter="url(#mt-us-sb)"/>' + edge +
+      '<use href="#mt-us" class="mt-us-fill"/>' +
+      '<use href="#mt-us" class="mt-us-glow" filter="url(#mt-us-gb)"/>' +
+      '<use href="#mt-us" class="mt-us-line"/></g>';
+  }
   function partMapTeaser() {
     var M = window.GG_MARKETS || [];
     var pins = M.filter(function (m) { return m.lon > -125 && m.lon < -66 && m.lat > 24 && m.lat < 50; }).map(function (m, i) {
@@ -600,7 +615,7 @@
       return '<circle class="mt-pin mt-' + esc(m.star || "pin") + '" cx="' + x + '" cy="' + y + '" r="' + (m.star ? 7 : 4.5) + '" style="--d:' + Math.min(i * 14, 1400) + 'ms"><title>#' + esc(m.rank) + ' ' + esc(m.city) + ', ' + esc(m.state) + ' \u00b7 ' + esc(m.score) + '</title></circle>';
     }).join("");
     return '<div class="arc-map" data-rv><div class="arc-map-art"><svg class="arc-map-svg" viewBox="0 0 600 340" role="img" aria-label="Top ' + M.length + ' target markets pinned across the lower 48" data-cam="0.06" data-pan="1">' +
-      '<rect x="0" y="0" width="600" height="340" rx="18" class="mt-bg"/>' + pins + '</svg></div>' +
+      '<rect x="0" y="0" width="600" height="340" rx="18" class="mt-bg"/>' + statesOutline() + pins + '</svg></div>' +
       '<div class="arc-map-side"><span class="arc-big">' + M.length + '</span><span class="arc-big-l">target markets scored and pinned</span>' +
       '<span class="mp-legend mt-legend"><span class="mp-lg"><i class="mt-k mt-hockey"></i>Hockey</span><span class="mp-lg"><i class="mt-k mt-basketball"></i>Basketball</span><span class="mp-lg"><i class="mt-k mt-dual"></i>Dual-sport</span><span class="mp-lg"><i class="mt-k mt-pin"></i>Other</span></span>' +
       '<a class="arc-btn" href="' + BASE + 'map/">' + icon("pin", "vi vi-s") + 'Open the market map</a></div></div>';

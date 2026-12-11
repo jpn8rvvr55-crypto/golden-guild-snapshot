@@ -319,6 +319,13 @@ ol.mp::before { content: ""; position: absolute; left: 29px; top: 30px; bottom: 
 .arc-map-art { border-radius: 18px; overflow: hidden; background: var(--v-navy); border: 2px solid var(--v-line); }
 .arc-map-svg { display: block; width: 100%; height: auto; will-change: transform; }
 .mt-bg { fill: var(--v-navy); }
+/* lower-48 states outline behind the teaser pins, styled like the full map page (map/map.js); decorative, never catches taps */
+.mt-states { pointer-events: none; }
+.mt-us-shadow { fill: #000; stroke: #000; stroke-width: 6; stroke-linejoin: round; opacity: .55; }
+.mt-us-edge { fill: #0A1A30; stroke: #0A1A30; stroke-width: .6; }
+.mt-us-fill { fill: #13253F; fill-opacity: .96; fill-rule: evenodd; }
+.mt-us-glow { fill: none; stroke: #CE9C45; stroke-width: 3; opacity: .28; }
+.mt-us-line { fill: none; stroke: #F2D598; stroke-width: .8; stroke-opacity: .55; stroke-linejoin: round; }
 .mt-pin { fill: #9FB0C5; stroke: var(--v-navy); stroke-width: 1.5; transform-box: fill-box; transform-origin: center bottom; }
 .mt-hockey { fill: #5FD3E6; } .mt-basketball { fill: #F08A3C; } .mt-dual { fill: var(--v-gold); }
 .mt-legend { color: var(--v-ink-2); margin: 8px 0; }
