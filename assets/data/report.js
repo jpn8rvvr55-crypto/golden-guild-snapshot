@@ -222,13 +222,13 @@ window.GG_REPORT = {
               "label": "Tier 2 Markets: mall or casino retrofit; none cleared",
               "pill": "Inputs missing",
               "notes": [
-                "No mall candidates on file. Casino retrofit group: 6 small showrooms under 1,000 seats plus MGM Grand Garden Arena (moved there by the owner). Retrofit cost and timeline are missing."
+                "No mall candidates on file. Casino retrofit group: 6 small showrooms under 1,000 seats plus MGM Grand Garden Arena (moved there by the owner). Site inspection / condition rating: Per due diligence. Conversion cost: Per due diligence. Retrofit timeline: Per due diligence. Still missing: modular baseline timeline, vacancy %."
               ],
               "type": "card"
             },
             {
               "id": "i17",
-              "label": "Basketball-Only Sub-Track: 310 candidates (build-out cost not on file)",
+              "label": "Basketball-Only Sub-Track: 310 candidates (build-out cost: Per due diligence)",
               "pill": "Separate track",
               "notes": [
                 "Court of 1,000+ seats, no qualifying rink. Separate track."
@@ -290,15 +290,15 @@ window.GG_REPORT = {
             },
             {
               "id": "i23",
-              "label": "Tier 1 Reference Cost: not on file",
+              "label": "Tier 1 Reference Cost: Per due diligence",
               "source": "mall-arena-study golden-guild-mall-arena-feasibility.xlsx Missing_Inputs",
               "type": "card"
             },
             {
               "id": "i24",
-              "label": "Per-Mall Conversion Estimate: not on file",
+              "label": "Per-Mall Conversion Estimate: Per due diligence",
               "notes": [
-                "Pending a contractor estimate."
+                "Per due diligence."
               ],
               "source": "mall-arena-study feasibility.xlsx Side_by_Side",
               "type": "card"
@@ -323,13 +323,13 @@ window.GG_REPORT = {
             },
             {
               "id": "i27",
-              "label": "Basketball-Only Build-Out Cost and Timeline: not on file",
+              "label": "Basketball-Only Build-Out Cost and Timeline: Per due diligence",
               "source": "expansion-screen.xlsx T1B Basketball-Only",
               "type": "card"
             },
             {
               "id": "i28",
-              "label": "Portable Ice Floor Cost and Timeline: not on file",
+              "label": "Portable Ice Floor Cost and Timeline: Per due diligence",
               "notes": [
                 "48 casino venues with no ice documented."
               ],
@@ -1072,7 +1072,7 @@ window.GG_REPORT = {
               "id": "i82",
               "label": "Trademarks",
               "notes": [
-                "All three filings held until the companies are registered; marks reserved now; attorney is a placeholder."
+                "All three filings held until the companies are registered; marks reserved now; attorney: Per due diligence."
               ],
               "type": "card"
             },
@@ -1080,7 +1080,7 @@ window.GG_REPORT = {
               "id": "i83",
               "label": "Marques Houtman",
               "notes": [
-                "1099 solopreneur vendor. Flags: his name is Marques Houtman per owner on Dec 10, 2026; the files draft confidentiality plus a no-poaching clause, not NDAs alone; his own entity, Urban International Media Group (uimg.biz), is the vendor; Massachusetts employment counsel review is a placeholder."
+                "1099 solopreneur vendor. Flags: his name is Marques Houtman per owner on Dec 10, 2026; the files draft confidentiality plus a no-poaching clause, not NDAs alone; his own entity, Urban International Media Group (uimg.biz), is the vendor; Massachusetts employment counsel review: Per due diligence."
               ],
               "type": "card"
             },
@@ -1149,7 +1149,7 @@ window.GG_REPORT = {
             {
               "id": "r92",
               "item": "Open items",
-              "detail": "1. Legal review: counsel needs to review the sweepstakes and drawing rules, protections for minors, the token and points structure, earnings-claim exposure and sponsor data use. 2. Check-in scanning: a technical way to verify attendance (scanning at check-in) needs to be defined and built before anything can launch.",
+              "detail": "1. Legal review: Per due diligence. Counsel needs to review the sweepstakes and drawing rules, protections for minors, the token and points structure, earnings-claim exposure and sponsor data use. 2. Check-in scanning: a technical way to verify attendance (scanning at check-in) needs to be defined and built before anything can launch.",
               "emphasis": false
             }
           ],
@@ -1465,13 +1465,13 @@ window.GG_REPORT = {
       {
         "id": "tm-attorney",
         "title": "Trademark attorney",
-        "tag": "Placeholder role · unnamed",
+        "tag": "Per due diligence",
         "body": "Routes all trademark work. The three filings (hockey, basketball, umbrella mark) are held until the companies are registered; marks are reserved now."
       },
       {
         "id": "counsel",
         "title": "Franchise counsel · Securities counsel · Accountant/CPA",
-        "tag": "Placeholder roles · unnamed",
+        "tag": "Per due diligence",
         "body": "Business-in-a-box slots for licensed sign-off. They stay open until a person is named."
       },
       {
@@ -1481,7 +1481,91 @@ window.GG_REPORT = {
         "body": "Internal support that drafts pre-reviews only. Never a sign-off."
       }
     ],
-    "supportNote": "Other role slots in the register: corporate counsel, auditor, Massachusetts employment counsel, privacy counsel, registered agent, second payment approver. Every company except Holdings is unformed, and nothing is signed in a company's name before it exists."
+    "supportNote": "Other role slots in the register: corporate counsel, auditor, Massachusetts employment counsel, privacy counsel, registered agent, second payment approver. Every company except Holdings is unformed, and nothing is signed in a company's name before it exists.",
+    "reviewPanel": {
+      "id": "review-panel-open-seats",
+      "title": "Review panel: open seats",
+      "notice": "Taps save on this device. Say your choice to Iris to make it official on the panel.",
+      "storageKey": "gg-review-panel-seats",
+      "removedTitle": "Removed from consideration",
+      "filled": [
+        {
+          "id": "marketing",
+          "name": "Marketing (seat 41)",
+          "covers": "Brand, campaign and audience strategy.",
+          "badge": "Filled"
+        }
+      ],
+      "seats": [
+        {
+          "id": "sponsorship",
+          "name": "Sponsorship sales and partnerships",
+          "covers": "Sponsor pricing, packaging and renewals.",
+          "status": "open"
+        },
+        {
+          "id": "concessions",
+          "name": "Concessions, food and beverage, hospitality",
+          "covers": "Concession splits, suites, F&B margins.",
+          "status": "open"
+        },
+        {
+          "id": "merchandise",
+          "name": "Merchandise and brand licensing",
+          "covers": "Merch margin, licensing, fan retail.",
+          "status": "open"
+        },
+        {
+          "id": "media-rights",
+          "name": "Media rights, broadcast and streaming",
+          "covers": "Streaming, broadcast, rights packaging.",
+          "status": "open"
+        },
+        {
+          "id": "insurance",
+          "name": "Insurance and risk",
+          "covers": "Venue, event, participant and kit coverage, plus claims.",
+          "status": "open"
+        },
+        {
+          "id": "municipal",
+          "name": "Government and municipal relations, permits",
+          "covers": "City approvals, fire marshal, permits.",
+          "badge": "Per due diligence",
+          "status": "open"
+        },
+        {
+          "id": "player-development",
+          "name": "Player development, scouting and registration",
+          "covers": "Registration pipeline, rookie development, officials.",
+          "status": "open"
+        },
+        {
+          "id": "crew-staffing",
+          "name": "HR, labor and crew staffing",
+          "covers": "Game-night crew, volunteer versus employee rules, training.",
+          "status": "open"
+        },
+        {
+          "id": "youth-programs",
+          "name": "Community and youth programs",
+          "covers": "Youth leagues, schools, community partners.",
+          "status": "open"
+        },
+        {
+          "id": "arena-development",
+          "name": "Arena development",
+          "covers": "Arena-developer expertise for arena builds and retrofits.",
+          "status": "open"
+        },
+        {
+          "id": "equipment-lending",
+          "name": "Equipment lending",
+          "covers": "Equipment-lender expertise for equipment and kit lending and financing.",
+          "status": "open"
+        }
+      ]
+    },
   },
   /* ===== 3. TIMELINE: main nodes in roadmap order, plus the parked gamification side branch ===== */
   "timeline": {
@@ -1522,7 +1606,7 @@ window.GG_REPORT = {
         "notes": [
           "Tier 1: existing facilities meeting the 1,000-seat minimum for both rink and court. 138 pass (107 scored; 751 pending).",
           "Study revised Dec 9, 2026 (revision date, not a target).",
-          "Missing: Tier 1 reference cost and timeline."
+          "Tier 1 reference cost and timeline: Per due diligence."
         ]
       },
       {
@@ -1536,7 +1620,7 @@ window.GG_REPORT = {
           "Conditional go on a watchlist for compact conversions. No mall candidates on file in the main screen.",
           "Tier 2 Retrofit: $8–9.25M (cap $10M, aim <$10M). Modular Baseline: $12–15M (not required for entry).",
           "Cost tracks: Modular Arena Build Baseline — $12M Starting Point to $15M Range (not required for entry); Facilities Lease Range — $6,000–$11,000/month (SPHL and single-A pro clubs benchmark; college arena and civic coliseum comparables). Leasing is a valid entry path alongside building.",
-          "Missing: modular timeline, per-mall conversion costs."
+          "Missing: modular timeline. Per-mall conversion costs: Per due diligence."
         ]
       },
       {
@@ -1548,7 +1632,7 @@ window.GG_REPORT = {
         "status": "39 markets; 0 pass all Tier 2 gates; 39 pending",
         "notes": [
           "39 qualifying vacant-mall markets (19 qualifying, 17 caution, 3 dying).",
-          "Mall condition rating needs site inspection or a condition report."
+          "Mall condition rating / site inspection: Per due diligence."
         ]
       },
       {
@@ -1560,7 +1644,7 @@ window.GG_REPORT = {
         "status": "310 candidates; 283 exclusively basketball-only",
         "notes": [
           "Separate track that does not change the dual-sport Tier 1 gate. Owner refinement Dec 9, 1:56 PM CT (decision date, not a target).",
-          "Build-out cost and timeline missing."
+          "Build-out cost and timeline: Per due diligence."
         ]
       },
       {
@@ -1594,7 +1678,7 @@ window.GG_REPORT = {
         "date": "Filing date TBD",
         "status": "All three filings held",
         "notes": [
-          "All three filings (hockey, basketball, umbrella mark) held until all companies are registered and the documentation is prepared. Marks reserved now through internal clearance and docketing only. Attorney is a placeholder. Hold decided Dec 9, 11:56 AM CT.",
+          "All three filings (hockey, basketball, umbrella mark) held until all companies are registered and the documentation is prepared. Marks reserved now through internal clearance and docketing only. Attorney: Per due diligence. Hold decided Dec 9, 11:56 AM CT.",
           "Guild Master CRM name: licensed trademark attorney clearance before the Apr 5, 2027 production launch (release gate RG-1)."
         ]
       },

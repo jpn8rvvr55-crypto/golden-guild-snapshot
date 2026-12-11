@@ -127,7 +127,97 @@
       '<div class="org-tree">' + orgNode(o.root, true) + '</div>' +
       '<div class="org-support"><div class="org-support-h">' + esc(o.supportTitle) + '</div><div class="org-support-grid">' +
       (o.support || []).map(function (s) { s = Object.assign({ dashed: true }, s); return orgNode(s); }).join("") + '</div>' +
-      (o.supportNote ? '<p class="org-note">' + esc(o.supportNote) + '</p>' : "") + '</div>';
+      (o.supportNote ? '<p class="org-note">' + esc(o.supportNote) + '</p>' : "") + '</div>' +
+      (o.reviewPanel ? '<div id="rp-host">' + reviewPanel(o.reviewPanel) + '</div>' : "");
+  }
+
+  /* ---------- 4b. Review panel: open seats (owner directive, voice, Dec 10, 2026, 6:17 PM CT) ----------
+     Static site: a tap only saves the choice in this browser (localStorage). No network calls.
+     An official status set in report.js (approved / denied / reserved) overrides the saved choice. */
+  var RP_KEY = "gg-review-panel-seats";
+  function rpLocal() {
+    try { return JSON.parse(window.localStorage.getItem(RP_KEY) || "{}") || {}; } catch (e) { return {}; }
+  }
+  function rpSave(m) {
+    try { window.localStorage.setItem(RP_KEY, JSON.stringify(m)); } catch (e) { /* storage unavailable: choice lasts for this view only */ }
+  }
+  var rpSession = null;
+  function rpChoices() { return rpSession || (rpSession = rpLocal()); }
+  function rpOfficial(s) {
+    var v = String(s.status || "open").toLowerCase();
+    return (v === "approved" || v === "denied" || v === "reserved") ? v : "open";
+  }
+  function rpState(s) {
+    var off = rpOfficial(s);
+    if (off !== "open") return { state: off, official: true };
+    var l = rpChoices()[s.id];
+    return { state: (l === "approved" || l === "denied" || l === "reserved") ? l : "open", official: false };
+  }
+  function rpButtons(s) {
+    var n = esc(s.name);
+    return '<div class="rp-actions" role="group" aria-label="Choice for ' + n + '">' +
+      '<button type="button" class="rp-btn rp-approve" data-rp-seat="' + esc(s.id) + '" data-rp-choice="approved" aria-label="Approve ' + n + '">Approve</button>' +
+      '<button type="button" class="rp-btn rp-deny" data-rp-seat="' + esc(s.id) + '" data-rp-choice="denied" aria-label="Deny ' + n + '">Deny</button>' +
+      '<button type="button" class="rp-btn rp-reserve" data-rp-seat="' + esc(s.id) + '" data-rp-choice="reserved" aria-label="Reserve ' + n + ' for later">Reserve for Later</button>' +
+      '</div>';
+  }
+  function rpSeat(s, st) {
+    var h = '<div class="rp-seat rp-' + st.state + '" data-rp-id="' + esc(s.id) + '"><div class="rp-head"><div class="rp-name">' + esc(s.name) + '</div>' +
+      (s.badge ? '<span class="rp-badge rp-badge-dd">' + esc(s.badge) + '</span>' : "") + '</div>';
+    if (s.covers) h += '<p class="rp-covers">' + esc(s.covers) + '</p>';
+    if (st.state === "approved") h += '<div class="rp-state rp-state-ok">Approved \u2014 adding to panel' + (st.official ? ' <span class="rp-official">(official)</span>' : "") + '</div>';
+    if (st.state === "reserved") h += '<div><span class="rp-badge rp-badge-res">Reserved for later</span>' + (st.official ? ' <span class="rp-official">(official)</span>' : "") + '</div>';
+    if (!st.official) h += rpButtons(s);
+    if (!st.official && st.state !== "open") h += '<button type="button" class="rp-link" data-rp-seat="' + esc(s.id) + '" data-rp-choice="open">Clear my choice</button>';
+    return h + '</div>';
+  }
+  function reviewPanel(p) {
+    if (!p) return "";
+    var list = "", removed = "", nRemoved = 0;
+    (p.filled || []).forEach(function (f) {
+      list += '<div class="rp-seat rp-filled" data-rp-id="' + esc(f.id) + '"><div class="rp-head"><div class="rp-name">' + esc(f.name) + '</div>' +
+        '<span class="rp-badge rp-badge-filled">' + esc(f.badge || "Filled") + '</span></div>' +
+        (f.covers ? '<p class="rp-covers">' + esc(f.covers) + '</p>' : "") + '</div>';
+    });
+    (p.seats || []).forEach(function (s) {
+      var st = rpState(s);
+      if (st.state === "denied") {
+        nRemoved++;
+        removed += '<div class="rp-seat rp-denied" data-rp-id="' + esc(s.id) + '"><div class="rp-head"><div class="rp-name">' + esc(s.name) + '</div>' +
+          '<span class="rp-badge rp-badge-den">Denied' + (st.official ? " (official)" : "") + '</span></div>' +
+          (st.official ? "" : '<button type="button" class="rp-btn rp-undo" data-rp-seat="' + esc(s.id) + '" data-rp-choice="open" aria-label="Undo deny for ' + esc(s.name) + '">Undo</button>') + '</div>';
+      } else {
+        list += rpSeat(s, st);
+      }
+    });
+    return '<section class="rp"' + attr("id", p.id || "review-panel-open-seats") + ' aria-labelledby="rp-title">' +
+      '<h3 class="rp-title" id="rp-title">' + esc(p.title) + '</h3>' +
+      '<p class="rp-notice">' + esc(p.notice) + '</p>' +
+      '<div class="rp-list">' + list + '</div>' +
+      (nRemoved ? '<details class="rp-removed"><summary class="rp-removed-sum">' + esc(p.removedTitle || "Removed from consideration") + ' (' + nRemoved + ')</summary><div class="rp-list">' + removed + '</div></details>' : "") +
+      '<p class="rp-live" aria-live="polite"></p></section>';
+  }
+  function rpWire(root) {
+    (root || document).querySelectorAll("[data-rp-choice]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-rp-seat"), choice = btn.getAttribute("data-rp-choice");
+        var m = rpChoices();
+        if (choice === "open") delete m[id]; else m[id] = choice;
+        rpSession = m;
+        rpSave(m);
+        var host = document.getElementById("rp-host");
+        var p = window.GG_REPORT && window.GG_REPORT.org && window.GG_REPORT.org.reviewPanel;
+        if (!host || !p) return;
+        var wasOpen = host.querySelector(".rp-removed") ? host.querySelector(".rp-removed").open : false;
+        host.innerHTML = reviewPanel(p);
+        var det = host.querySelector(".rp-removed");
+        if (det && (wasOpen || choice === "denied")) det.open = true;
+        rpWire(host);
+        var again = host.querySelector('[data-rp-seat="' + id + '"][data-rp-choice="' + (choice === "open" ? "approved" : choice) + '"]') ||
+          host.querySelector('[data-rp-id="' + id + '"] button');
+        if (again) again.focus();
+      });
+    });
   }
 
   /* ---------- 5. Timeline ---------- */
@@ -337,6 +427,8 @@
         document.querySelectorAll(".org-node").forEach(function (d) { d.open = open; });
       });
     });
+    // Review panel seat buttons (saved on this device only)
+    rpWire(document.getElementById("rp-host"));
     // Section open/close all
     document.querySelectorAll("[data-sections]").forEach(function (btn) {
       btn.addEventListener("click", function () {
