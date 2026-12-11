@@ -97,7 +97,7 @@ window.GG_REPORT = {
                 "detail": "Window: within 90 days after signing or before the first combine, whichever comes first"
               },
               "dual": {
-                "headline": "Dual-Sport Add Other Sport: does not apply",
+                "headline": "Dual-Sport Add Other Sport: N/A",
                 "detail": "Applies only to single-sport buyers"
               },
               "source": "fee-sections draft §2.7"
@@ -106,7 +106,7 @@ window.GG_REPORT = {
               "id": "p07",
               "fee": "Dual-Sport Discount Clawback",
               "single": {
-                "headline": "Single-Sport Clawback: does not apply",
+                "headline": "Single-Sport Clawback: N/A",
                 "detail": "Applies only to dual-sport buyers"
               },
               "dual": {
@@ -429,7 +429,7 @@ window.GG_REPORT = {
                 "detail": "Window: within 90 days after signing or before the first combine, whichever comes first"
               },
               "dual": {
-                "headline": "Dual-Sport Add Other Sport: does not apply",
+                "headline": "Dual-Sport Add Other Sport: N/A",
                 "detail": "Applies only to single-sport buyers"
               },
               "source": "fee-sections draft §2.7"
@@ -438,7 +438,7 @@ window.GG_REPORT = {
               "id": "p37",
               "fee": "Dual-Sport Discount Clawback",
               "single": {
-                "headline": "Single-Sport Clawback: does not apply",
+                "headline": "Single-Sport Clawback: N/A",
                 "detail": "Applies only to dual-sport buyers"
               },
               "dual": {
@@ -933,7 +933,7 @@ window.GG_REPORT = {
                 "detail": "Window: within 90 days after signing or before the first combine, whichever comes first"
               },
               "dual": {
-                "headline": "Dual-Sport Add Other Sport: does not apply",
+                "headline": "Dual-Sport Add Other Sport: N/A",
                 "detail": "Applies only to single-sport buyers"
               },
               "source": "fee-sections draft §2.7"
@@ -942,7 +942,7 @@ window.GG_REPORT = {
               "id": "p71",
               "fee": "Dual-Sport Discount Clawback",
               "single": {
-                "headline": "Single-Sport Clawback: does not apply",
+                "headline": "Single-Sport Clawback: N/A",
                 "detail": "Applies only to dual-sport buyers"
               },
               "dual": {
