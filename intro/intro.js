@@ -11,8 +11,36 @@
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   try { sessionStorage.setItem("gg-intro", "1"); } catch(e){} // the splash is the intro; later pages skip their own load animation
-  vid.src = C.videoSrc; if (C.poster) vid.poster = C.poster;
-  if (C.captions) { var t = document.createElement("track"); t.kind = "captions"; t.srclang = "en"; t.label = "English"; t.src = C.captions; vid.appendChild(t); }
+
+  /* ---- A/B test: pick a variant (random 50/50 on first visit, remembered; ?variant= overrides and is never counted) ---- */
+  var AB = C.abTest, ab = null, vcfg = { videoSrc: C.videoSrc, poster: C.poster, captions: C.captions };
+  if (AB && AB.enabled && AB.variants) {
+    var names = Object.keys(AB.variants), pick = null, source = "random", ov = params.get("variant");
+    if (ov && AB.variants[ov]) { pick = ov; source = "override"; }
+    if (!pick) { try { var st = localStorage.getItem(AB.storageKey); if (st && AB.variants[st]) { pick = st; source = "stored"; } } catch(e){} }
+    if (!pick) {
+      var total = 0, i; for (i = 0; i < names.length; i++) total += (AB.split && AB.split[names[i]]) || 0;
+      var r = Math.random() * (total || names.length), acc = 0;
+      for (i = 0; i < names.length; i++) { acc += total ? (AB.split[names[i]] || 0) : 1; if (r < acc) { pick = names[i]; break; } }
+      pick = pick || names[0];
+      try { localStorage.setItem(AB.storageKey, pick); } catch(e){}
+    }
+    vcfg = AB.variants[pick];
+    ab = { variant: pick, source: source, counted: source !== "override", done: {} };
+    document.documentElement.setAttribute("data-gg-variant", pick);
+    window.__ggab = ab;
+  }
+  /* Anonymous counts only: a GET to the counter, once per metric per page load. No cookies, no ids, no referrer; fails silently. */
+  function count(metric){
+    if (!ab || !ab.counted || ab.done[metric]) return;
+    ab.done[metric] = true;
+    try {
+      var K = AB.counter, host = location.hostname, ns = K.namespace + (host === K.prodHost ? "" : "-dev");
+      fetch(K.base + "/hit/" + ns + "/" + ab.variant + "-" + metric, { mode: "cors", credentials: "omit", cache: "no-store", referrerPolicy: "no-referrer", keepalive: true }).catch(function(){});
+    } catch(e){}
+  }
+  vid.src = vcfg.videoSrc; if (vcfg.poster) vid.poster = vcfg.poster;
+  if (vcfg.captions) { var t = document.createElement("track"); t.kind = "captions"; t.srclang = "en"; t.label = "English"; t.src = vcfg.captions; vid.appendChild(t); }
 
   function setCaptions(on){
     var tt = vid.textTracks && vid.textTracks[0]; if (tt) tt.mode = on ? "showing" : "hidden";
@@ -22,6 +50,7 @@
 
   function goMap(){
     if (leaving) return; leaving = true;
+    if (ab && ab.done.views) count("tomap"); // reached the map after the video started (tap or automatic)
     try { vid.pause(); } catch(e){}
     wipe.classList.add("on");
     setTimeout(function(){ location.href = C.mapUrl || "../map/"; }, reduce ? 50 : 1100);
@@ -43,13 +72,14 @@
     skip.focus({ preventScroll: true });
   });
   unmute.addEventListener("click", function(){ vid.muted = false; vid.play(); unmute.hidden = true; });
-  skip.addEventListener("click", goMap);
-  vid.addEventListener("ended", goMap);
+  skip.addEventListener("click", function(){ if (!leaving && ab && ab.done.views) count("clicks"); goMap(); });
+  vid.addEventListener("playing", function(){ count("views"); }, { once: true });
+  vid.addEventListener("ended", function(){ count("finishes"); goMap(); });
   vid.addEventListener("error", function(){ if (!film.hidden) goMap(); });
   var vload = document.getElementById("vload");
   function ready(){ vload.classList.add("done"); film.classList.add("is-ready"); }
   vid.addEventListener("playing", ready); vid.addEventListener("loadeddata", ready); vid.addEventListener("canplay", function(){ if (!vid.paused) ready(); });
   vid.addEventListener("waiting", function(){ if (!film.hidden) vload.classList.remove("done"); });
-  vid.addEventListener("timeupdate", function(){ if (vid.duration) prog.style.width = (100 * vid.currentTime / vid.duration) + "%"; });
-  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && !film.hidden) goMap(); });
+  vid.addEventListener("timeupdate", function(){ if (vid.duration) { prog.style.width = (100 * vid.currentTime / vid.duration) + "%"; if (vid.currentTime / vid.duration >= 0.95) count("finishes"); } });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && !film.hidden) { if (!leaving && ab && ab.done.views) count("clicks"); goMap(); } });
 })();

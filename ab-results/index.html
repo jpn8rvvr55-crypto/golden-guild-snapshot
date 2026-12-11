@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#001D42">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/brand/favicon-32.png">
+<title>Golden Guild · Intro video A/B results</title>
+<style>
+:root{--navy:#001D42;--navy2:#0a2a58;--gold:#CE9C45;--gold-l:#E8C98A;--ink:#FFFFFF;--ink2:#D6E0EE;--line:rgba(206,156,69,.55)}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--navy);color:var(--ink);font:18px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{width:min(100%,720px);margin:0 auto;padding:28px 20px calc(48px + env(safe-area-inset-bottom))}
+h1{margin:0 0 8px;font-size:clamp(30px,8vw,40px);line-height:1.15;color:var(--gold-l)}
+h2{margin:0 0 4px;font-size:26px;line-height:1.2;color:var(--gold-l)}
+p{margin:0 0 16px}
+.sub{color:var(--ink2);font-size:18px}
+.note{border:2px solid var(--line);border-radius:16px;padding:16px 18px;margin:20px 0;background:var(--navy2)}
+.note b{color:var(--gold-l)}
+.card{border:2px solid var(--gold);border-radius:18px;padding:20px 18px;margin:20px 0;background:var(--navy2)}
+.card .tag{color:var(--ink2);font-size:18px;margin-bottom:12px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-top:1px solid rgba(255,255,255,.18)}
+.row:first-of-type{border-top:0}
+.lab{font-size:18px;color:var(--ink2)}
+.val{font-size:28px;font-weight:700;color:var(--ink);text-align:right;white-space:nowrap}
+.val small{display:block;font-size:18px;font-weight:600;color:var(--gold-l)}
+.verdict{font-size:20px;font-weight:700;color:var(--gold-l)}
+button{min-height:52px;padding:0 24px;border-radius:999px;border:2px solid var(--gold);background:var(--gold);color:var(--navy);font-family:inherit;font-weight:700;font-size:18px;line-height:1;cursor:pointer;touch-action:manipulation}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.meta{color:var(--ink2);font-size:16px;margin-top:16px}
+.err{color:#FFD9A0}
+</style>
+</head>
+<body>
+<main>
+  <h1>Intro video A/B test</h1>
+  <p class="sub">Which “Built to Move Up” cut holds people better: the cartoon/comic cut or the realistic cut? Each visitor sees one, picked at random.</p>
+  <div class="note" id="verdict-box"><span class="verdict" id="verdict">Loading the counts…</span></div>
+  <section class="card" id="card-cartoon" aria-labelledby="h-cartoon"><h2 id="h-cartoon">Cartoon/comic</h2><div class="tag">Sunday-funnies style</div><div class="rows"></div></section>
+  <section class="card" id="card-realistic" aria-labelledby="h-realistic"><h2 id="h-realistic">Realistic</h2><div class="tag">Premium cinematic style</div><div class="rows"></div></section>
+  <div class="note"><b>Read this with care.</b> Small numbers can mislead. Until each cut has at least 100 views, a gap between the two is mostly chance, so wait before picking a winner. Counts are page loads, not unique people, so someone who comes back is counted again. Visitors who block trackers or ad scripts are missed. Anyone with the link could in theory push the numbers, so treat this as a guide, not a ledger.</div>
+  <div class="note"><b>What is counted.</b> <b>Views</b>: the video started. <b>Finished</b>: watched at least 95%. <b>Tapped Skip</b>: tapped Skip (or pressed Esc) during the video. <b>Reached the map</b>: went on to the market map after the video started, by tapping Skip or by the automatic move when it ends. Each is counted once per page load. Test links with <code>?variant=</code> are never counted.</div>
+  <p><button id="refresh" type="button">Refresh counts</button></p>
+  <p class="meta" id="meta"></p>
+</main>
+<script src="../intro/config.js"></script>
+<script>
+(function(){
+  "use strict";
+  var C = (window.GG_INTRO || {}).abTest, $ = function(id){ return document.getElementById(id); };
+  if (!C) { $("verdict").textContent = "The A/B test is not set up."; return; }
+  var K = C.counter, host = location.hostname, ns = K.namespace + (host === K.prodHost ? "" : "-dev");
+  var names = Object.keys(C.variants), metrics = ["views","finishes","clicks","tomap"];
+  function get(v, m){
+    return fetch(K.base + "/get/" + ns + "/" + v + "-" + m, { mode: "cors", credentials: "omit", cache: "no-store", referrerPolicy: "no-referrer" })
+      .then(function(r){ if (r.status === 404) return 0; if (!r.ok) throw new Error(r.status); return r.json().then(function(j){ return +j.value || 0; }); });
+  }
+  function pct(a, b){ return b > 0 ? (Math.round(1000 * a / b) / 10) + "%" : "–"; }
+  function row(label, val, rate){ return '<div class="row"><span class="lab">' + label + '</span><span class="val">' + val + (rate ? '<small>' + rate + '</small>' : '') + '</span></div>'; }
+  function load(){
+    $("verdict").textContent = "Loading the counts…";
+    var jobs = [];
+    names.forEach(function(v){ metrics.forEach(function(m){ jobs.push(get(v, m).then(function(n){ return { v: v, m: m, n: n }; })); }); });
+    Promise.all(jobs).then(function(res){
+      var d = {}; names.forEach(function(v){ d[v] = {}; });
+      res.forEach(function(x){ d[x.v][x.m] = x.n; });
+      names.forEach(function(v){
+        var x = d[v], box = $("card-" + v); if (!box) return;
+        $("h-" + v).textContent = C.variants[v].label;
+        box.querySelector(".rows").innerHTML =
+          row("Views (video started)", x.views) +
+          row("Finished (95%+)", x.finishes, pct(x.finishes, x.views) + " of views") +
+          row("Tapped Skip", x.clicks, pct(x.clicks, x.views) + " of views") +
+          row("Reached the map", x.tomap, pct(x.tomap, x.views) + " of views");
+      });
+      var a = names[0], b = names[1], va = d[a].views, vb = d[b].views, msg;
+      if (va + vb === 0) msg = "No views yet. The test is live and waiting for visitors.";
+      else if (va < 100 || vb < 100) msg = "Too early to call. " + C.variants[a].label + ": " + va + " views. " + C.variants[b].label + ": " + vb + " views. Wait for 100 or more each.";
+      else {
+        var fa = d[a].finishes / va, fb = d[b].finishes / vb, lead = fa > fb ? a : b, trail = fa > fb ? b : a;
+        msg = Math.abs(fa - fb) < 0.03 ? "Close race. The finish rates are within 3 points of each other, so there is no clear leader yet."
+          : C.variants[lead].label + " leads on finish rate, " + pct(d[lead].finishes, d[lead].views) + " against " + pct(d[trail].finishes, d[trail].views) + ". Treat it as a lean, not proof.";
+      }
+      $("verdict").textContent = msg; $("verdict").className = "verdict";
+      $("meta").textContent = "Updated " + new Date().toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) + " · test id " + C.id + (host === K.prodHost ? "" : " · test counters (not the live numbers)");
+    }).catch(function(){
+      $("verdict").textContent = "The counter service did not answer. Try Refresh in a minute."; $("verdict").className = "verdict err";
+    });
+  }
+  $("refresh").addEventListener("click", load); load();
+})();
+</script>
+</body>
+</html>
