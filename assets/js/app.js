@@ -43,7 +43,7 @@
   function side(pkg, d, heading) {
     if (!d) return "";
     return '<div class="gg-side" data-pkg="' + pkg + '"><div class="gg-side-h">' + esc(heading) + '</div>' +
-      '<div class="gg-side-t">' + esc(d.headline) + '</div>' +
+      (/: N\/A$/.test(d.headline || "") ? '<div class="gg-side-t">' + esc(d.headline.replace(/: N\/A$/, "")) + '</div><div class="gg-na">N/A</div>' : '<div class="gg-side-t">' + esc(d.headline) + '</div>') +
       (d.detail ? '<div class="gg-side-d">' + esc(d.detail) + '</div>' : "") + '</div>';
   }
 
