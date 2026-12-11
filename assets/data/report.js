@@ -2053,6 +2053,22 @@ window.GG_REPORT = {
         ]
       },
       {
+        "id": "industrial",
+        "kind": "future",
+        "track": "Market tracks",
+        "name": "Industrial Shell Study · Abandoned Factory, Warehouse and Industrial Buildings",
+        "date": "Target date TBD",
+        "status": "First-pass feasibility: rough all-in $85–$249 per sq ft",
+        "notes": [
+          "Unused factory, warehouse and industrial building shells, still intact after long vacancy, as arena venues for hockey and basketball. Rough all-in cost: $85–$249 per sq ft for a distressed shell, against $217–$246 for a mall anchor box and about $217 for a casino (outside analog, low confidence). At 48,800 sq ft: about $4.1M–$12.2M industrial vs $10.6M–$12.0M mall. The low end is likely understated; the industrial precedents are 2006–2018 dollars.",
+          "Starting universe: 416 of 642 ranked markets that clear the 32.7 demographic and vibe cutoff and have no Tier 1 arena. No candidate buildings are named or scored yet.",
+          "Gates: intact long-vacant shell; footprint at least 37,296 sq ft (144 × 259 ft); clear height at least about 30 ft (owner-approved Dec 11, 2026); event parking; market not already Tier 1; demographic and vibe fit at least 32.7.",
+          "Scoring rubric, 100 points (owner-approved Dec 11, 2026): vacancy and long-idle evidence 20; physical retrofit feasibility 20; price and incentive advantage 15; community theme fit 10; community vibe and support 20; growth and demographics 10; competition 5.",
+          "Clear height and column-free span decide whether a shell works. No published example yet shows a 1,000+ seat three-tier bowl inside a pure vacant shell.",
+          "Roof, slab, structural, zoning, environmental review, ADA, permits and professional cost and timeline estimates: Per due diligence."
+        ]
+      },
+      {
         "id": "entity",
         "kind": "future",
         "track": "Company",
