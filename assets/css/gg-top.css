@@ -1,0 +1,25 @@
+/* Scroll-to-top arrow (owner directive, voice, Dec 10, 2026, 8:40 PM CT).
+   Bottom-LEFT corner (owner, 8:41 PM CT): the bottom-right corner is reserved (64px or more) for a future chat launcher.
+   Navy #001D42 circle, gold arrow, 56px tap target, safe-area aware, fades in after about one viewport of scrolling. */
+:root { --gg-reserved-br: 64px; } /* keep the bottom-right corner clear for a later launcher */
+.gg-top {
+  position: fixed; z-index: 80;
+  left: calc(16px + env(safe-area-inset-left, 0px));
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  width: 56px; height: 56px; min-width: 56px; min-height: 56px;
+  padding: 0; margin: 0; border-radius: 50%;
+  border: 2px solid #D4AF37; background: #001D42; color: #F3DC8F;
+  display: grid; place-items: center; cursor: pointer;
+  box-shadow: 0 10px 28px -10px rgba(0, 10, 30, .7);
+  opacity: 0; visibility: hidden; transform: translateY(10px); pointer-events: none;
+  transition: opacity .45s cubic-bezier(.22, 1, .36, 1), transform .45s cubic-bezier(.22, 1, .36, 1), visibility 0s linear .45s;
+  -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+}
+.gg-top.is-on { opacity: 1; visibility: visible; transform: none; pointer-events: auto; transition: opacity .45s cubic-bezier(.22, 1, .36, 1), transform .45s cubic-bezier(.22, 1, .36, 1), visibility 0s; }
+.gg-top:focus-visible { outline: 3px solid #F3DC8F; outline-offset: 3px; }
+.gg-top:active { transform: scale(.94); }
+.gg-top svg { width: 28px; height: 28px; display: block; }
+/* Hidden while a pop-up is open so it never sits over the pop-up layer */
+body:has(.ggp-layer:not([hidden])) .gg-top { opacity: 0; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .gg-top, .gg-top.is-on { transition: none; transform: none; } }
+@media print { .gg-top { display: none; } }
