@@ -11,7 +11,7 @@ Every page and section maps to one step. Each step has a visual hype beat and en
 | 1 | Hook | navy | Big visual first impression: logos, headline, film |
 | 2 | Connect | navy | Who we are: the brand marks, one tagline |
 | 3 | Discover | neutral | The opportunity in data: map, market tracks |
-| 4 | Present | navy | The offer: benefits entry tile, move-up ladder |
+| 4 | Present | navy | The offer: benefits entry tile, Included Franchise Benefits, move-up ladder |
 | 5 | Prove | neutral | Evidence: structure, timeline, roadmap, financials |
 | 6 | Reassure | neutral | Fees in plain view, checkpoints, footnotes behind a tap |
 | 7 | Close | navy | One clear next step, in-page only |
@@ -32,6 +32,7 @@ arc: { steps: [
 - `leagues`: the League marks at equal size with a scene poster
 - `mapTeaser`: dot map preview linking to the full map
 - `benefits`: the entry tile (navy card, gold rim, logos, 6–8 icon chips, CTA). Data: `benefits.chips[]` with `icon`, `label`, `excerpt` and `more` (an in-page anchor)
+- `included`: Included Franchise Benefits (owner directive, voice, Dec 10, 2026, 8:31 PM CT), right after the entry tile. Group hub (tap to filter, plus All), icon tiles with a one-line label and a status chip, tap pop-ups. Data: `includedBenefits.categories[].tiles[]` with `icon` (icon key or `lg:hockey` / `lg:basketball` / `lg:pair`), `name`, `line`, optional `status` and `src` (source file, not shown). It absorbs the former Scoreboard coverage block: the 10 boards sit in Game-day displays.
 - `ladder`: the single-A to double-A progression rungs
 - `tabs:<id>,<id>`: a tab set of sections
 - `section:<id>`: one section from `sections[]`

@@ -1278,23 +1278,575 @@ window.GG_REPORT = {
       ]
     }
   ],
-  /* ===== SCOREBOARD COVERAGE: moved from the scoreboards site's Boards tab (owner directive, voice, Dec 10, 2026, 8:23 PM CT).
-     Shown under the Organization tree in step 5 Prove. Only the entities that have boards are shown; the "Left out" list is not shown (owner clarification, voice, Dec 10, 2026, 8:24 PM CT).
-     Names and tags are exactly as they were in the scoreboards IN list. icon: an icon key, or "lg:<sport>" / "lg:pair" for the approved League logos. ===== */
-  "scoreboardCoverage": {
-    "title": "Scoreboard coverage",
-    "badge": "Board",
-    "included": [
-      { "icon": "lg:pair", "name": "Golden Guild", "tag": "Master board" },
-      { "icon": "lg:hockey", "name": "Hockey League", "tag": "League" },
-      { "icon": "lg:basketball", "name": "Basketball League", "tag": "League" },
-      { "icon": "franchise", "name": "Franchise Group", "tag": "League operating company" },
-      { "icon": "modular", "name": "Modular arena \u00b7 Ice", "tag": "Venue template" },
-      { "icon": "court", "name": "Modular arena \u00b7 Court", "tag": "Venue template" },
-      { "icon": "mall", "name": "Tier 2 mall retrofit", "tag": "Venue template" },
-      { "icon": "casino", "name": "Casino retrofit", "tag": "Venue template" },
-      { "icon": "leased", "name": "Leased arena", "tag": "Venue template" },
-      { "icon": "owned", "name": "Owned arena", "tag": "Venue template" }
+  /* ===== INCLUDED FRANCHISE BENEFITS: replaces the Scoreboard coverage block (owner directive, voice, Dec 10, 2026, 8:31 PM CT). Rendered in step 4 Present, right after the franchise package entry tile. ===== */
+  "includedBenefits": {
+    "_comment": "INCLUDED FRANCHISE BENEFITS (owner directive, voice, Dec 10, 2026, 8:31-8:32 PM CT): everything a franchise receives, reframed as franchise offerings. Absorbs the former scoreboardCoverage block (the 10 boards are in Game-day displays). Source of truth: /workspace/scratch/franchise-benefits-20261210/HOLDINGS-CATALOGUE.md section 1.1.A. src = file the tile comes from (not shown on the page). status = chip; no status means included as documented. No prices here: the base model and the decision log stay the only price sources. League admins retain overriding authority.",
+    "title": "Included Franchise Benefits",
+    "sub": "Tap a group. Tap any tile.",
+    "allLabel": "All",
+    "note": "League admins retain overriding authority.",
+    "tbdNote": "Details to come.",
+    "categories": [
+      {
+        "id": "league",
+        "icon": "trophy",
+        "name": "League & rights",
+        "tiles": [
+          {
+            "icon": "lg:pair",
+            "name": "Dual-sport license",
+            "line": "Hockey and basketball together, equal billing.",
+            "src": "funding-package/OWNER-DECISION-LOG.md #7, #9"
+          },
+          {
+            "icon": "star",
+            "name": "Single-sport option",
+            "line": "Hockey-only or basketball-only package.",
+            "src": "funding-package/OWNER-DECISION-LOG.md #9"
+          },
+          {
+            "icon": "tag",
+            "name": "Launch-window license",
+            "line": "Reduced license fee from purchase to ready-for-use.",
+            "src": "funding-package/OWNER-DECISION-LOG.md #6"
+          },
+          {
+            "icon": "check",
+            "name": "License built in",
+            "line": "Standard and Luxury include the dual-sport license.",
+            "src": "funding-package/OWNER-DECISION-LOG.md #2, #3"
+          },
+          {
+            "icon": "shield",
+            "name": "League home",
+            "line": "Play under League rules. League admins keep the final say.",
+            "src": "golden-guild-snapshot/assets/data/report.js org league-rel; funding-package/OWNER-DECISION-LOG.md #10"
+          },
+          {
+            "icon": "lg:pair",
+            "name": "Two League marks",
+            "line": "Approved GGHL and GGBL logos.",
+            "src": "golden-guild-snapshot/assets/data/report.js leagues"
+          },
+          {
+            "icon": "up",
+            "name": "Single-A to double-A",
+            "line": "Groomed and positioned to move up.",
+            "src": "funding-package/OWNER-DECISION-LOG.md #23"
+          }
+        ]
+      },
+      {
+        "id": "venue",
+        "icon": "modular",
+        "name": "Venues & arena kit",
+        "tiles": [
+          {
+            "icon": "tiers",
+            "name": "Three tiers",
+            "line": "Basic, Standard or Luxury.",
+            "src": "funding-package/OWNER-DECISION-LOG.md #1-#3"
+          },
+          {
+            "icon": "plus",
+            "name": "Max features",
+            "line": "Every tier ships fully featured.",
+            "src": "funding-package/OWNER-DECISION-LOG.md #4"
+          },
+          {
+            "icon": "modular",
+            "name": "Modular arena kit",
+            "line": "Ice kit and court kit at the core.",
+            "src": "funding-package/OWNER-DECISION-LOG.md #17"
+          },
+          {
+            "icon": "ice",
+            "name": "Synthetic ice",
+            "line": "League-approved playing surface.",
+            "src": "funding-package/OWNER-DECISION-LOG.md #10; funding-package/2026-12-09-kit-component-breakdown.md"
+          },
+          {
+            "icon": "court",
+            "name": "Court overlay",
+            "line": "Basketball floor over the rink.",
+            "src": "funding-package/2026-12-09-kit-component-breakdown.md"
+          },
+          {
+            "icon": "boards",
+            "name": "Dasher boards",
+            "line": "Full rink boards for hockey.",
+            "src": "funding-package/2026-12-09-kit-component-breakdown.md"
+          },
+          {
+            "icon": "bldg",
+            "name": "Foam-block shell",
+            "line": "Coated shell with heated walkways.",
+            "src": "funding-package/2026-12-09-kit-component-breakdown.md"
+          },
+          {
+            "icon": "seat",
+            "name": "Seats & suites",
+            "line": "Seating and suites scale by tier.",
+            "src": "funding-package/OWNER-DECISION-LOG.md #1-#3"
+          },
+          {
+            "icon": "bolt",
+            "name": "Power on board",
+            "line": "Peak battery; solar plus battery on Luxury.",
+            "src": "funding-package/OWNER-DECISION-LOG.md #2, #3"
+          },
+          {
+            "icon": "truck",
+            "name": "Foam plant & trucks",
+            "line": "In-house foam plant and two flatbeds on Luxury.",
+            "src": "funding-package/2026-12-09-final-three-tier-pricing.md 2c"
+          },
+          {
+            "icon": "booth",
+            "name": "Concession booths",
+            "line": "Foam booths in the full build.",
+            "src": "funding-package/2026-12-09-kit-component-breakdown.md"
+          },
+          {
+            "icon": "gate",
+            "name": "Controlled-reveal entry",
+            "line": "Three walled sides, one gated opening.",
+            "src": "funding-package/OWNER-DECISION-LOG.md #17"
+          },
+          {
+            "icon": "wall",
+            "name": "Sponsor walls",
+            "line": "Branding built into the exterior walls.",
+            "src": "funding-package/OWNER-DECISION-LOG.md #17"
+          },
+          {
+            "icon": "light",
+            "name": "LED & floodlights",
+            "line": "Arena lighting in the tech stack.",
+            "src": "funding-package/2026-12-09-kit-component-breakdown.md"
+          },
+          {
+            "icon": "wifi",
+            "name": "Starlink connectivity",
+            "line": "Satellite internet hardware.",
+            "src": "funding-package/2026-12-09-kit-component-breakdown.md"
+          },
+          {
+            "icon": "cpu",
+            "name": "Smart controls",
+            "line": "Controls, app and integration.",
+            "src": "funding-package/2026-12-09-kit-component-breakdown.md"
+          },
+          {
+            "icon": "door",
+            "name": "Lease or build",
+            "line": "Leasing is a valid entry path.",
+            "src": "golden-guild-snapshot/assets/data/report.js benefits"
+          },
+          {
+            "icon": "note",
+            "name": "Permits & inspections",
+            "line": "Site approvals for each venue.",
+            "src": "golden-guild-snapshot/assets/data/report.js reviewPanel municipal",
+            "status": "Per due diligence"
+          }
+        ]
+      },
+      {
+        "id": "displays",
+        "icon": "board",
+        "name": "Game-day displays",
+        "tiles": [
+          {
+            "icon": "lg:pair",
+            "name": "Master board",
+            "line": "Golden Guild board for every arena.",
+            "src": "golden-guild-snapshot/assets/data/report.js scoreboardCoverage (3f02c2a); golden-guild-scoreboards/README.md",
+            "status": "Demo build"
+          },
+          {
+            "icon": "lg:hockey",
+            "name": "Hockey League board",
+            "line": "GGHL game board.",
+            "src": "golden-guild-scoreboards/README.md",
+            "status": "Demo build"
+          },
+          {
+            "icon": "lg:basketball",
+            "name": "Basketball League board",
+            "line": "GGBL game board.",
+            "src": "golden-guild-scoreboards/README.md",
+            "status": "Demo build"
+          },
+          {
+            "icon": "franchise",
+            "name": "Franchise Group board",
+            "line": "League operating company board.",
+            "src": "golden-guild-snapshot/assets/data/report.js scoreboardCoverage (3f02c2a)",
+            "status": "Awaiting owner approval"
+          },
+          {
+            "icon": "modular",
+            "name": "Modular arena · Ice",
+            "line": "Venue board template.",
+            "src": "golden-guild-scoreboards/README.md",
+            "status": "Demo build"
+          },
+          {
+            "icon": "court",
+            "name": "Modular arena · Court",
+            "line": "Venue board template.",
+            "src": "golden-guild-scoreboards/README.md",
+            "status": "Demo build"
+          },
+          {
+            "icon": "mall",
+            "name": "Tier 2 mall retrofit",
+            "line": "Venue board template.",
+            "src": "golden-guild-scoreboards/README.md",
+            "status": "Demo build"
+          },
+          {
+            "icon": "casino",
+            "name": "Casino retrofit",
+            "line": "Venue board template.",
+            "src": "golden-guild-scoreboards/README.md",
+            "status": "Demo build"
+          },
+          {
+            "icon": "leased",
+            "name": "Leased arena",
+            "line": "Venue board template.",
+            "src": "golden-guild-scoreboards/README.md",
+            "status": "Demo build"
+          },
+          {
+            "icon": "owned",
+            "name": "Owned arena",
+            "line": "Venue board template.",
+            "src": "golden-guild-scoreboards/README.md",
+            "status": "Demo build"
+          },
+          {
+            "icon": "ticker",
+            "name": "Score tickers",
+            "line": "Scroll, paged and wall tickers.",
+            "src": "golden-guild-scoreboards/README.md ticker/",
+            "status": "Demo build"
+          },
+          {
+            "icon": "film",
+            "name": "Intros & openers",
+            "line": "Intros, outros, segment openers.",
+            "src": "golden-guild-scoreboards/README.md intros/",
+            "status": "Demo build"
+          },
+          {
+            "icon": "lower",
+            "name": "Lower thirds",
+            "line": "On-screen name and score bars.",
+            "src": "golden-guild-scoreboards/README.md lower-thirds/",
+            "status": "Demo build"
+          },
+          {
+            "icon": "swap",
+            "name": "Transitions",
+            "line": "Smooth scene changes.",
+            "src": "golden-guild-scoreboards/README.md transitions/",
+            "status": "Demo build"
+          },
+          {
+            "icon": "flag",
+            "name": "Banners & styles",
+            "line": "Company banners and style gallery.",
+            "src": "golden-guild-scoreboards/README.md banners/",
+            "status": "Demo build"
+          },
+          {
+            "icon": "phone",
+            "name": "Game-day homepage",
+            "line": "Homepage mock with live ticker.",
+            "src": "golden-guild-scoreboards/README.md mock/",
+            "status": "Demo build"
+          },
+          {
+            "icon": "board",
+            "name": "Scoreboard hardware",
+            "line": "Scoreboards in the arena kit.",
+            "src": "funding-package/2026-12-09-kit-component-breakdown.md"
+          }
+        ]
+      },
+      {
+        "id": "fan",
+        "icon": "star",
+        "name": "Fan experience",
+        "tiles": [
+          {
+            "icon": "phone",
+            "name": "Fan experience site",
+            "line": "Named for the package.",
+            "src": "owner-named; no file",
+            "status": "Details to come"
+          },
+          {
+            "icon": "people",
+            "name": "Fan portal",
+            "line": "Pass, events, tokens, votes in one place.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M12",
+            "status": "Planned"
+          },
+          {
+            "icon": "trophy",
+            "name": "Fan GM Pass",
+            "line": "Fans vote on curated team decisions.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M11, M12",
+            "status": "Planned"
+          },
+          {
+            "icon": "star",
+            "name": "Rookie Stars",
+            "line": "Follow rising athletes, with guardian consent.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M12, M25",
+            "status": "Planned"
+          },
+          {
+            "icon": "coin",
+            "name": "Fan tokens",
+            "line": "Earn and redeem on a secure ledger.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M20",
+            "status": "Planned"
+          },
+          {
+            "icon": "ticket",
+            "name": "Memberships & passes",
+            "line": "QR and wallet passes.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M11",
+            "status": "Planned"
+          },
+          {
+            "icon": "path",
+            "name": "Youth pathway",
+            "line": "Programs with a parent portal.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M25",
+            "status": "Planned"
+          },
+          {
+            "icon": "cal",
+            "name": "Gamified attendance",
+            "line": "Future feature.",
+            "src": "golden-guild-snapshot/assets/data/report.js fees gamified attendance",
+            "status": "Parked"
+          },
+          {
+            "icon": "dice",
+            "name": "Side bets",
+            "line": "Named for the package.",
+            "src": "owner-named; no file",
+            "status": "Per due diligence"
+          }
+        ]
+      },
+      {
+        "id": "content",
+        "icon": "film",
+        "name": "Content & creators",
+        "tiles": [
+          {
+            "icon": "spark",
+            "name": "Creator environment",
+            "line": "Named for the package.",
+            "src": "owner-named; no file",
+            "status": "Details to come"
+          },
+          {
+            "icon": "film",
+            "name": "Content studio",
+            "line": "Video and photo editor with brand kits.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M16",
+            "status": "Planned"
+          },
+          {
+            "icon": "lock",
+            "name": "Asset library",
+            "line": "Approved assets with rights checks.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M3",
+            "status": "Planned"
+          },
+          {
+            "icon": "share",
+            "name": "Social publishing",
+            "line": "Post and track across channels.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M4.8",
+            "status": "Planned"
+          },
+          {
+            "icon": "note",
+            "name": "Content support",
+            "line": "Assets, posting and rights checks.",
+            "src": "golden-guild-snapshot/assets/data/report.js org partners"
+          },
+          {
+            "icon": "rocket",
+            "name": "Launch marketing",
+            "line": "Kickoff marketing with every sale.",
+            "src": "funding-package/2026-12-09-final-three-tier-pricing.md 2"
+          },
+          {
+            "icon": "play",
+            "name": "Streaming app",
+            "line": "Games streamed with live overlays.",
+            "src": "streaming-app track (cloud agent)",
+            "status": "In build"
+          }
+        ]
+      },
+      {
+        "id": "ops",
+        "icon": "people",
+        "name": "Operations & support",
+        "tiles": [
+          {
+            "icon": "spark",
+            "name": "AI Market Concierge",
+            "line": "Guides your market from day one.",
+            "src": "golden-guild-snapshot/assets/data/report.js org partners; concierge/arch_74.md"
+          },
+          {
+            "icon": "flag",
+            "name": "Step-by-step onboarding",
+            "line": "Setup in clear steps.",
+            "src": "golden-guild-snapshot/assets/data/report.js org partners"
+          },
+          {
+            "icon": "people",
+            "name": "Training on site",
+            "line": "Trainers and travel included.",
+            "src": "funding-package/2026-12-09-final-three-tier-pricing.md 2; funding-package/OWNER-DECISION-LOG.md #22a"
+          },
+          {
+            "icon": "cal",
+            "name": "Operations help",
+            "line": "Scheduling, staffing, venues.",
+            "src": "golden-guild-snapshot/assets/data/report.js org partners"
+          },
+          {
+            "icon": "chart",
+            "name": "Sales & marketing help",
+            "line": "Local campaigns, sponsors, leads.",
+            "src": "golden-guild-snapshot/assets/data/report.js org partners"
+          },
+          {
+            "icon": "up",
+            "name": "Team-to-League path",
+            "line": "Development from team to League.",
+            "src": "golden-guild-snapshot/assets/data/report.js org partners"
+          },
+          {
+            "icon": "pin",
+            "name": "Scored target markets",
+            "line": "Top 100 ranked markets.",
+            "src": "golden-guild-snapshot/assets/data/report.js benefits; golden-guild-prospecting/"
+          },
+          {
+            "icon": "shield",
+            "name": "League oversight log",
+            "line": "Progress logged for the League.",
+            "src": "league-oversight-log/"
+          }
+        ]
+      },
+      {
+        "id": "tech",
+        "icon": "cpu",
+        "name": "Tech platform",
+        "tiles": [
+          {
+            "icon": "pen",
+            "name": "E-signature portal",
+            "line": "Releases, waivers and agreements.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M2",
+            "status": "Planned"
+          },
+          {
+            "icon": "bldg",
+            "name": "Venue manager",
+            "line": "Spaces and ice, court or stage setups.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M5",
+            "status": "Planned"
+          },
+          {
+            "icon": "cal",
+            "name": "Bookings",
+            "line": "Conflict-free scheduling.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M6",
+            "status": "Planned"
+          },
+          {
+            "icon": "swap",
+            "name": "Ice-to-court planner",
+            "line": "Conversion windows and crew tasks.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M7",
+            "status": "Planned"
+          },
+          {
+            "icon": "lg:pair",
+            "name": "Dual-franchise calendar",
+            "line": "One calendar for both teams.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M8, M21",
+            "status": "Planned"
+          },
+          {
+            "icon": "people",
+            "name": "Player, coach, staff portals",
+            "line": "Schedules, rosters, shifts.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M10",
+            "status": "Planned"
+          },
+          {
+            "icon": "handshake",
+            "name": "Sponsor portal",
+            "line": "Sponsor self-service and dashboard.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M13, M23",
+            "status": "Planned"
+          },
+          {
+            "icon": "truck",
+            "name": "Vendor portal",
+            "line": "Vendor onboarding and documents.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M14",
+            "status": "Planned"
+          },
+          {
+            "icon": "mail",
+            "name": "Marketing suite",
+            "line": "Email and SMS journeys, automations.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M4.1-M4.6",
+            "status": "Planned"
+          },
+          {
+            "icon": "mic",
+            "name": "Voice assistant",
+            "line": "Run the CRM by voice.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M4.VA",
+            "status": "Planned"
+          },
+          {
+            "icon": "chart",
+            "name": "Campaign attribution",
+            "line": "See which campaigns work.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M19",
+            "status": "Planned"
+          },
+          {
+            "icon": "lock",
+            "name": "Secure sign-in",
+            "line": "Biometric sign-in, consent controls.",
+            "src": "gg-wt-wordban/docs/ARCHITECTURE.md M18, M26",
+            "status": "Planned"
+          }
+        ]
+      }
     ]
   },
   /* ===== 2. ORGANIZATION TREE: root node, its children, cross-entity support ===== */
@@ -1762,6 +2314,7 @@ window.GG_REPORT = {
         "cue": "Next: the proof",
         "parts": [
           "benefits",
+          "included",
           "ladder"
         ]
       },
@@ -1826,6 +2379,10 @@ window.GG_REPORT = {
     "cta": {
       "label": "See the package",
       "href": "#arc-reassure"
+    },
+    "cta2": {
+      "label": "Everything included",
+      "href": "#included"
     },
     "chips": [
       {

@@ -69,7 +69,32 @@
     mall: '<path d="M3 9l2-5h14l2 5"/><path d="M3 9h18v11H3z"/><path d="M9 20v-6h6v6"/><path d="M3 9c0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0"/>',
     casino: '<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.2" fill="currentColor"/><circle cx="15" cy="15" r="1.2" fill="currentColor"/><circle cx="15" cy="9" r="1.2" fill="currentColor"/><circle cx="9" cy="15" r="1.2" fill="currentColor"/>',
     leased: '<circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v4M15 12v3"/>',
-    owned: '<ellipse cx="12" cy="8" rx="9" ry="4"/><path d="M3 8v8c0 2.2 4 4 9 4s9-1.8 9-4V8"/><path d="M8 11v7M16 11v7"/>'
+    owned: '<ellipse cx="12" cy="8" rx="9" ry="4"/><path d="M3 8v8c0 2.2 4 4 9 4s9-1.8 9-4V8"/><path d="M8 11v7M16 11v7"/>',
+    /* Included Franchise Benefits icons (owner directive, voice, Dec 10, 2026, 8:31 PM CT) */
+    tiers: '<rect x="4" y="14" width="16" height="6" rx="1.5"/><rect x="6" y="8" width="12" height="6" rx="1.5"/><rect x="8" y="3" width="8" height="5" rx="1.5"/>',
+    plus: '<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',
+    ice: '<path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/><path d="M10 4.5l2 1.5 2-1.5M10 19.5l2-1.5 2 1.5"/>',
+    boards: '<rect x="3" y="6" width="18" height="12" rx="6"/><path d="M12 6v12"/><circle cx="12" cy="12" r="2"/>',
+    bolt: '<path d="M13 3L5 14h6l-1 7 8-11h-6z"/>',
+    truck: '<path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',
+    booth: '<path d="M4 10l2-6h12l2 6M4 10h16v10H4zM9 20v-5h6v5"/>',
+    wall: '<path d="M3 5h18v14H3zM3 10h18M3 15h18M9 5v5M15 10v5M9 15v4"/>',
+    light: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/>',
+    wifi: '<path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/>',
+    cpu: '<rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
+    ticker: '<rect x="2" y="8" width="20" height="8" rx="2"/><path d="M6 12h3M12 12h2M17 12h1"/>',
+    lower: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15h12v5H3z"/>',
+    swap: '<path d="M4 8h13l-3-3M20 16H7l3 3"/>',
+    phone: '<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/>',
+    ticket: '<path d="M3 8a2 2 0 0 0 0 4v0a2 2 0 0 0 0 4v2h18v-2a2 2 0 0 1 0-4 2 2 0 0 1 0-4V6H3z"/><path d="M14 6v12" stroke-dasharray="2 2"/>',
+    dice: '<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.2"/><circle cx="15" cy="15" r="1.2"/><circle cx="15" cy="9" r="1.2"/><circle cx="9" cy="15" r="1.2"/>',
+    spark: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>',
+    share: '<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.8l7.6-3.6M8.2 13.2l7.6 3.6"/>',
+    play: '<circle cx="12" cy="12" r="9"/><path d="M10 8.5l5.5 3.5-5.5 3.5z"/>',
+    pen: '<path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3M4 20h16"/>',
+    handshake: '<path d="M3 11l4-4 4 2 3-2 4 1 3 3M3 11l5 5c1 1 2 1 3 0l1-1 1 1c1 1 2 1 3 0l3-3"/>',
+    mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+    mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/>',
   };
   function icon(k, cls) {
     return '<svg class="' + (cls || "vi") + '" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + (P[k] || P.dot) + '</svg>';
@@ -412,7 +437,7 @@
     var kids = (n.children && n.children.length) ? '<div class="og-kids og-kids-' + n.children.length + '">' + n.children.map(function (k) { return orgTree(k, depth + 1); }).join("") + '</div>' : "";
     return '<div class="og-node og-d' + depth + '">' + orgTile(n) + fns + kids + '</div>';
   }
-  /* Scoreboard coverage: visual tiles for the entities that have boards (moved from the scoreboards Boards tab). */
+  /* Tile art: League logos (lg:hockey, lg:basketball, lg:pair) or an icon. Used by Included Franchise Benefits. */
   function sbcArt(k) {
     var lg = (R.leagues && R.leagues.items) || [];
     function logo(sport) {
@@ -423,27 +448,14 @@
     if (/^lg:/.test(k)) return '<span class="sbc-art">' + logo(k.slice(3)) + '</span>';
     return '<span class="sbc-art">' + icon(k, "vi sbc-ic") + '</span>';
   }
-  function scoreboardCoverage() {
-    var C = R.scoreboardCoverage;
-    if (!C || !(C.included || []).length) return "";
-    var badge = C.badge || "Board";
-    return '<div class="sbc" id="scoreboard-coverage" data-rv><h4 class="sbc-h">' + icon("board", "vi vi-s") + esc(C.title) +
-      '<span class="vchip vchip-pill sbc-n">' + C.included.length + ' ' + esc(badge.toLowerCase()) + 's</span></h4>' +
-      '<div class="sbc-grid">' + C.included.map(function (t) {
-        var d = '<p><span class="pp-chip">' + esc(t.tag) + '</span> <span class="pp-chip">' + esc(badge) + '</span></p>';
-        return '<div class="vt-w"><button type="button" class="sbc-t" data-pop aria-haspopup="dialog" aria-expanded="false" data-pop-title="' + esc(t.name) + '" data-excerpt="' + esc(t.tag + ' \u00b7 ' + badge) + '">' +
-          sbcArt(t.icon) + '<span class="sbc-txt"><span class="sbc-name">' + esc(t.name) + '</span><span class="sbc-tag">' + esc(t.tag) + '</span></span>' +
-          '<span class="sbc-b" aria-label="' + esc(badge) + '">' + icon("check", "vi sbc-chk") + '<span>' + esc(badge) + '</span></span></button>' + popSrc(t.name, d) + '</div>';
-      }).join("") + '</div></div>';
-  }
+  /* Scoreboard coverage was absorbed into Included Franchise Benefits (Game-day displays), Dec 10, 2026, 8:31 PM CT. */
 
   function org(o) {
     return '<div class="og">' + orgTree(o.root, 0) + '</div>' +
       '<div class="org-support"><div class="org-support-h">' + icon("people", "vi vi-s") + esc(o.supportTitle) + '</div><div class="og-support">' +
       (o.support || []).map(function (s) { s = Object.assign({ dashed: true }, s); return keep(s) ? '<div class="og-legacy">' + orgNode(s) + '</div>' : orgTile(s); }).join("") + '</div>' +
       (o.supportNote ? '<p class="org-note">' + esc(o.supportNote) + '</p>' : "") + '</div>' +
-      (o.reviewPanel ? '<div id="rp-host">' + reviewPanel(o.reviewPanel) + '</div>' : "") +
-      scoreboardCoverage();
+      (o.reviewPanel ? '<div id="rp-host">' + reviewPanel(o.reviewPanel) + '</div>' : "");
   }
 
   /* ---------- 4b. Review panel: open seats (owner directive, voice, Dec 10, 2026, 6:17 PM CT) ----------
@@ -687,7 +699,49 @@
         var more = c.more ? '<p><a class="arc-btn arc-btn-pop" href="' + esc(c.more) + '">More \u2192</a></p>' : "";
         return '<div class="vt-w"><button type="button" class="bt-chip" data-rv style="--d:' + (i * 70) + 'ms" data-pop aria-haspopup="dialog" aria-expanded="false" data-pop-title="' + esc(c.label) + '" data-excerpt="' + esc(cut(c.excerpt, 90)) + '">' +
           icon(c.icon, "vi bt-ic") + '<span>' + esc(c.label) + '</span></button>' + popSrc(c.label, '<p>' + esc(c.excerpt) + '</p>' + more) + '</div>';
-      }).join("") + '</div>' + (B.cta ? '<a class="arc-btn arc-btn-gold" href="' + esc(B.cta.href) + '">' + esc(B.cta.label) + ' \u2192</a>' : "") + '</div>';
+      }).join("") + '</div>' + '<div class="bt-ctas">' + (B.cta2 ? '<a class="arc-btn arc-btn-gold" href="' + esc(B.cta2.href) + '">' + esc(B.cta2.label) + ' \u2193</a>' : "") + (B.cta ? '<a class="arc-btn bt-cta-2" href="' + esc(B.cta.href) + '">' + esc(B.cta.label) + ' \u2192</a>' : "") + '</div></div>';
+  }
+  /* Included Franchise Benefits (owner directive, voice, Dec 10, 2026, 8:31 PM CT): everything a franchise receives.
+     Group hub (tap to filter, 48px+), icon tiles with a one-line label and a status chip, tap pop-ups. No hover dependence. */
+  function ibChip(st) {
+    if (!st) return "";
+    var c = /due diligence/i.test(st) ? " vchip-dd" : /owner approval/i.test(st) ? " vchip-own" : "";
+    return '<span class="vchip ib-st' + c + '">' + esc(st) + '</span>';
+  }
+  function partIncluded() {
+    var I = R.includedBenefits; if (!I || !(I.categories || []).length) return "";
+    var cats = I.categories, total = 0;
+    cats.forEach(function (c) { total += c.tiles.length; });
+    var first = cats[0].id;
+    var hub = '<div class="ib-hub" role="group" aria-label="Benefit groups">' + cats.map(function (c, i) {
+      return '<button type="button" class="ib-g" data-ib="' + esc(c.id) + '" aria-pressed="' + (i ? "false" : "true") + '">' + icon(c.icon, "vi ib-g-ic") +
+        '<span class="ib-g-n">' + esc(c.name) + '</span><span class="ib-g-c">' + c.tiles.length + '</span></button>';
+    }).join("") + '<button type="button" class="ib-g ib-g-all" data-ib="all" aria-pressed="false">' + icon("check", "vi ib-g-ic") +
+      '<span class="ib-g-n">' + esc(I.allLabel || "All") + '</span><span class="ib-g-c">' + total + '</span></button></div>';
+    var groups = cats.map(function (c) {
+      return '<div class="ib-grp" data-ib-grp="' + esc(c.id) + '"' + (c.id === first ? "" : " hidden") + '><h4 class="ib-grp-h">' + icon(c.icon, "vi vi-s") + esc(c.name) + '</h4><div class="ib-grid">' +
+        c.tiles.map(function (t, k) {
+          var tbd = t.status === "Details to come" || (/owner-named/.test(t.src || "") );
+          var d = '<p>' + esc(t.line) + '</p><p><span class="pp-chip">' + esc(c.name) + '</span>' + (t.status ? '<span class="pp-chip">' + esc(t.status) + '</span>' : '<span class="pp-chip">Included</span>') + '</p>' +
+            (tbd && I.tbdNote ? '<p>' + esc(I.tbdNote) + '</p>' : "");
+          return '<div class="vt-w ib-w" style="--k:' + k + '"><button type="button" class="ib-t' + (t.status ? " ib-t-st" : "") + '" data-pop aria-haspopup="dialog" aria-expanded="false" data-pop-title="' + esc(t.name) + '" data-excerpt="' + esc(t.line) + '">' +
+            sbcArt(t.icon) + '<span class="ib-txt"><span class="ib-name">' + esc(t.name) + '</span><span class="ib-line">' + esc(t.line) + '</span>' + ibChip(t.status) + '</span></button>' + popSrc(t.name, d) + '</div>';
+        }).join("") + '</div></div>';
+    }).join("");
+    return '<div class="ib" id="included" data-rv><div class="ib-head"><h3 class="ib-h">' + icon("trophy", "vi ib-h-ic") + esc(I.title) + '</h3><span class="vchip vchip-pill ib-total">' + total + ' included</span></div>' +
+      '<p class="ib-sub">' + esc(I.sub) + '</p>' + hub + '<div class="ib-body">' + groups + '</div>' + (I.note ? '<p class="ib-note">' + icon("shield", "vi vi-s") + esc(I.note) + '</p>' : "") + '</div>';
+  }
+  function ibWire(root) {
+    if (!root) return;
+    root.addEventListener("click", function (e) {
+      var b = e.target.closest && e.target.closest(".ib-g"); if (!b) return;
+      var id = b.getAttribute("data-ib");
+      root.querySelectorAll(".ib-g").forEach(function (g) { g.setAttribute("aria-pressed", g === b ? "true" : "false"); });
+      root.querySelectorAll(".ib-grp").forEach(function (g) {
+        var on = id === "all" || g.getAttribute("data-ib-grp") === id;
+        g.hidden = !on; if (on) { g.classList.remove("ib-anim"); void g.offsetWidth; g.classList.add("ib-anim"); }
+      });
+    });
   }
   function partLadder() {
     var rungs = BEATS.slice().reverse();
@@ -737,6 +791,7 @@
     if (k === "leagues") return partLeagues();
     if (k === "mapTeaser") return partMapTeaser();
     if (k === "benefits") return partBenefits();
+    if (k === "included") return partIncluded();
     if (k === "ladder") return partLadder();
     if (k === "tabs") return partTabs(arg.split(","));
     if (k === "section") return SECS[arg] ? panel(SECS[arg], false) : "";
@@ -854,6 +909,7 @@
     });
     // Review panel seat buttons (saved on this device only)
     rpWire(document.getElementById("rp-host"));
+    ibWire(document.getElementById("included"));
   }
 
   /* Motion: reveal once on entering view; scroll-linked camera (transform only, rAF, passive listeners,
