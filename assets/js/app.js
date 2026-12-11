@@ -458,7 +458,6 @@
       includedBenefitsBlock();
   }
 
-  /* Private copy of the removed section: /workspace/owner-review-panel/ (owner directive, voice, Dec 10, 2026, 8:52 PM CT). */
 
 
   /* ---------- 5. Milestone path (timeline and Breakout Roadmap) ----------
