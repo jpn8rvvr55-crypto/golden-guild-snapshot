@@ -85,14 +85,54 @@
     video = $("#hero-video"); hero = $("#hero");
     var btn = $("#play-film"), pill = $("#now-playing");
     var saveData = navigator.connection && navigator.connection.saveData;
+    /* Sound on load, same behavior as the intro (owner, Dec 11 2026 4:52 PM CT: "the preview page is no longer
+       loading with sound on"). Try unmuted playback first. If the browser refuses it, play muted with captions on
+       and the gold "Tap for sound" button; the first interaction anywhere unmutes. The same button is the mute
+       toggle: once sound is on it reads "Mute sound". */
+    var sbtn = $("#hero-sound"), snd = { blocked: false, userMuted: false, auto: false };
+    function syncSound() {
+      if (!sbtn) return;
+      var on = !video.muted;
+      sbtn.hidden = !snd.auto;
+      sbtn.textContent = on ? "Mute sound" : (snd.blocked ? "Tap for sound" : "Turn sound on");
+      sbtn.setAttribute("aria-pressed", on ? "false" : "true");
+      sbtn.classList.toggle("ggi-btn-gold", !on);
+      // gold while sound is off (invite), quiet outline once sound is on (toggle), as on the intro
+      sbtn.style.background = on ? "rgba(11,20,36,.62)" : "linear-gradient(180deg,var(--gg-gold-3),var(--gg-gold))";
+      sbtn.style.color = on ? "var(--gg-ice)" : "#1a1405";
+      sbtn.style.borderColor = on ? "rgba(244,248,252,.45)" : "var(--gg-gold)";
+    }
+    function captions(on) { var tt = video.textTracks && video.textTracks[0]; if (tt) tt.mode = on ? "showing" : "hidden"; }
+    function soundOn() {
+      video.muted = false; video.volume = 1; snd.blocked = false;
+      if (video.paused) { var q = video.play(); if (q && q.catch) q.catch(function () {}); }
+      syncSound();
+    }
+    function firstGesture(e) {
+      if (!snd.auto || snd.userMuted || !video.muted) return;
+      if (e.target && e.target.closest && e.target.closest("#hero-sound, #play-film")) return;
+      soundOn();
+    }
+    ["pointerdown", "touchend", "click", "keydown"].forEach(function (ev) { document.addEventListener(ev, firstGesture, true); });
+    if (sbtn) sbtn.addEventListener("click", function () {
+      if (video.muted) { snd.userMuted = false; soundOn(); }
+      else { video.muted = true; snd.userMuted = true; syncSound(); }
+    });
     if (!reduced && !saveData) {
-      video.muted = true;
-      var p = video.play(); if (p && p.catch) p.catch(function () {});
+      snd.auto = true; video.loop = false; video.muted = false; video.volume = 1;
+      var p = video.play();
+      if (p && p.then) p.then(function () { syncSound(); }).catch(function () {
+        snd.blocked = true; video.muted = true; captions(true);
+        var q = video.play(); if (q && q.catch) q.catch(function () {});
+        syncSound();
+      });
+      else syncSound();
     }
     function setLabel() {
       $(".pf-label", btn).textContent = filmOn ? (video.paused ? "Resume the narrated film" : "Pause the narrated film") : "Play the narrated film";
     }
     btn.addEventListener("click", function () {
+      if (snd.auto && !filmOn) { snd.auto = false; if (sbtn) sbtn.hidden = true; }
       if (!filmOn) {
         filmOn = true; hero.classList.add("film-on");
         video.loop = false; video.muted = false; video.currentTime = 0; video.controls = true;

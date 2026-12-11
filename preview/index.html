@@ -93,9 +93,11 @@
           poster="../intro/media/btmu-poster-premium-v5.jpg"
           aria-label="Narrated video: an AI voice reads Golden Guild: Built to Move Up over cinematic hockey-rink visuals.">
           <source src="../intro/media/btmu-narrated-premium-v5.mp4" type="video/mp4">
+          <track kind="captions" srclang="en" label="English" src="../intro/media/btmu-narration.vtt">
         </video>
         <div class="hero-shade" aria-hidden="true"></div>
       </div>
+      <button type="button" id="hero-sound" class="ggi-btn ggi-btn-gold" aria-pressed="false" hidden style="position:absolute;z-index:4;top:calc(var(--topbar-h, 64px) + 12px);right:max(14px,env(safe-area-inset-right));margin:0;min-height:48px;min-width:48px;padding:0 20px;border-radius:999px;border:1px solid var(--gg-gold);background:linear-gradient(180deg,var(--gg-gold-3),var(--gg-gold));color:#1a1405;font:600 17px/1 Manrope,system-ui,sans-serif;cursor:pointer;touch-action:manipulation;box-shadow:0 0 0 0 rgba(242,220,138,.6)">Tap for sound</button>
       <canvas class="fx-canvas" id="fx-hero" aria-hidden="true"></canvas>
       <div class="hero-rink" aria-hidden="true" data-depth="0.25">
         <svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="150" /><circle cx="200" cy="200" r="8"/><path d="M0 200H400"/></svg>
