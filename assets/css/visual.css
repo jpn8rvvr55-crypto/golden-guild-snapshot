@@ -477,3 +477,13 @@ ol.mp::before { content: ""; position: absolute; left: 29px; top: 30px; bottom: 
 /* Soft "coming soon" line for owner-named tiles (owner decision, voice, Dec 10, 2026, 8:46 PM CT): friendly, not a pending label. */
 .ib-soon { display: inline-flex; align-items: center; gap: 6px; margin-top: 3px; padding: 3px 12px; border-radius: 999px; font-size: 15px; font-weight: 700; line-height: 1.35;
   background: rgba(206, 156, 69, .14); color: var(--v-gold-d); border: 1px dashed rgba(206, 156, 69, .6); }
+
+/* Center the 3 Cross-entity support tiles (owner-approved Dec 11, 2026, 10:46 AM CT: "Yes, center them"). Scoped to .og-support only. */
+/* Tablet portrait, 2-column grid: the lone 3rd tile spans the row and is centered at one column's width. */
+@media (min-width: 640px) and (max-width: 1099px) {
+  .og-support:has(> :nth-child(3):last-child) > :nth-child(3):last-child { grid-column: 1 / -1; justify-self: center; width: calc((100% - 10px) / 2); }
+}
+/* Tablet landscape and desktop, 4-column grid: 3 tracks at the original quarter width, centered as a group. */
+@media (min-width: 1100px) {
+  .og-support:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, calc((100% - 30px) / 4)); justify-content: center; }
+}
