@@ -412,3 +412,30 @@ ol.mp::before { content: ""; position: absolute; left: 29px; top: 30px; bottom: 
 .vr-axis span { white-space: nowrap; }
 .og-fn .vchip-pill { background: var(--v-gold-l); color: var(--v-navy); border-color: var(--v-gold-l); }
 .rp-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* ---- Scoreboard coverage (moved from the scoreboards Boards tab; owner directive, voice, Dec 10, 2026, 8:23 PM CT) ---- */
+.sbc { margin-top: 26px; padding-top: 18px; border-top: 2px dashed var(--v-line, #D9DEE7); scroll-margin-top: 80px; }
+.sbc-h { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; font-size: 21px; font-weight: 800; color: var(--v-navy); }
+.sbc-n { margin-left: auto; font-size: 15px; }
+.sbc-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.sbc-grid > .vt-w { display: flex; min-width: 0; }
+.sbc-t { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 72px; margin: 0; padding: 10px 12px; text-align: left; font: inherit; cursor: pointer;
+  color: var(--v-navy); background: #FFFFFF; border: 2px solid var(--v-gold); border-radius: 16px; }
+.sbc-t:active { transform: scale(.985); }
+.sbc-t[aria-expanded="true"] { box-shadow: 0 0 0 4px rgba(243, 220, 143, .6); }
+.sbc-art { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 2px; width: 52px; height: 52px; border-radius: 12px; background: #F4F5F7; }
+.sbc-pair { width: 76px; }
+.sbc-ic { width: 32px; height: 32px; color: var(--v-navy); }
+.sbc-logo { width: 46px; height: 46px; object-fit: contain; border-radius: 8px; mix-blend-mode: multiply; }
+.sbc-pair .sbc-logo { width: 36px; height: 36px; }
+.sbc-txt { flex: 1 1 auto; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.sbc-name { font-size: 18px; font-weight: 800; line-height: 1.25; overflow-wrap: break-word; }
+.sbc-tag { font-size: 15px; font-weight: 600; line-height: 1.3; color: #4A5568; }
+.sbc-b { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 4px; padding: 5px 10px; border-radius: 999px; font-size: 15px; font-weight: 800;
+  background: var(--v-navy); color: var(--v-gold-l); }
+.sbc-chk { width: 16px; height: 16px; }
+@media (min-width: 640px) { .sbc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
+@media (min-width: 1100px) { .sbc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+#sec-org .sbc { border-top-color: rgba(243, 220, 143, .35); }
+#sec-org .sbc-h { color: #FFFFFF; }
+#sec-org .sbc-h .vi { color: var(--v-gold-l); }

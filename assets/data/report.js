@@ -1278,6 +1278,25 @@ window.GG_REPORT = {
       ]
     }
   ],
+  /* ===== SCOREBOARD COVERAGE: moved from the scoreboards site's Boards tab (owner directive, voice, Dec 10, 2026, 8:23 PM CT).
+     Shown under the Organization tree in step 5 Prove. Only the entities that have boards are shown; the "Left out" list is not shown (owner clarification, voice, Dec 10, 2026, 8:24 PM CT).
+     Names and tags are exactly as they were in the scoreboards IN list. icon: an icon key, or "lg:<sport>" / "lg:pair" for the approved League logos. ===== */
+  "scoreboardCoverage": {
+    "title": "Scoreboard coverage",
+    "badge": "Board",
+    "included": [
+      { "icon": "lg:pair", "name": "Golden Guild", "tag": "Master board" },
+      { "icon": "lg:hockey", "name": "Hockey League", "tag": "League" },
+      { "icon": "lg:basketball", "name": "Basketball League", "tag": "League" },
+      { "icon": "franchise", "name": "Franchise Group", "tag": "League operating company" },
+      { "icon": "modular", "name": "Modular arena \u00b7 Ice", "tag": "Venue template" },
+      { "icon": "court", "name": "Modular arena \u00b7 Court", "tag": "Venue template" },
+      { "icon": "mall", "name": "Tier 2 mall retrofit", "tag": "Venue template" },
+      { "icon": "casino", "name": "Casino retrofit", "tag": "Venue template" },
+      { "icon": "leased", "name": "Leased arena", "tag": "Venue template" },
+      { "icon": "owned", "name": "Owned arena", "tag": "Venue template" }
+    ]
+  },
   /* ===== 2. ORGANIZATION TREE: root node, its children, cross-entity support ===== */
   "org": {
     "root": {

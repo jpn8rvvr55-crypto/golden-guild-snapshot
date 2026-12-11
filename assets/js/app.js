@@ -59,7 +59,17 @@
     coin: '<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/>',
     lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
     film: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/>',
-    dot: '<circle cx="12" cy="12" r="4"/>'
+    dot: '<circle cx="12" cy="12" r="4"/>',
+    /* Scoreboard coverage icons (moved from the scoreboards site, owner directive Dec 10, 2026, 8:23 PM CT) */
+    board: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="M8 10h3M13 10h3"/>',
+    check: '<path d="M5 12.5l4.5 4.5L19 7"/>',
+    franchise: '<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M12 7.5v4M12 11.5l-6 4.5M12 11.5l6 4.5"/>',
+    modular: '<path d="M3 20V8l9-4 9 4v12"/><path d="M9 20v-6h6v6"/>',
+    court: '<rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M12 5v14"/><circle cx="12" cy="12" r="2.6"/><path d="M3 9.5h3v5H3M21 9.5h-3v5h3"/>',
+    mall: '<path d="M3 9l2-5h14l2 5"/><path d="M3 9h18v11H3z"/><path d="M9 20v-6h6v6"/><path d="M3 9c0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0"/>',
+    casino: '<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.2" fill="currentColor"/><circle cx="15" cy="15" r="1.2" fill="currentColor"/><circle cx="15" cy="9" r="1.2" fill="currentColor"/><circle cx="9" cy="15" r="1.2" fill="currentColor"/>',
+    leased: '<circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v4M15 12v3"/>',
+    owned: '<ellipse cx="12" cy="8" rx="9" ry="4"/><path d="M3 8v8c0 2.2 4 4 9 4s9-1.8 9-4V8"/><path d="M8 11v7M16 11v7"/>'
   };
   function icon(k, cls) {
     return '<svg class="' + (cls || "vi") + '" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + (P[k] || P.dot) + '</svg>';
@@ -402,12 +412,38 @@
     var kids = (n.children && n.children.length) ? '<div class="og-kids og-kids-' + n.children.length + '">' + n.children.map(function (k) { return orgTree(k, depth + 1); }).join("") + '</div>' : "";
     return '<div class="og-node og-d' + depth + '">' + orgTile(n) + fns + kids + '</div>';
   }
+  /* Scoreboard coverage: visual tiles for the entities that have boards (moved from the scoreboards Boards tab). */
+  function sbcArt(k) {
+    var lg = (R.leagues && R.leagues.items) || [];
+    function logo(sport) {
+      var l = lg.filter(function (x) { return x.sport === sport; })[0];
+      return l ? '<img class="sbc-logo" src="' + esc(BASE + l.logo) + '" alt="" width="512" height="512" loading="lazy" decoding="async">' : "";
+    }
+    if (k === "lg:pair") return '<span class="sbc-art sbc-pair">' + logo("hockey") + logo("basketball") + '</span>';
+    if (/^lg:/.test(k)) return '<span class="sbc-art">' + logo(k.slice(3)) + '</span>';
+    return '<span class="sbc-art">' + icon(k, "vi sbc-ic") + '</span>';
+  }
+  function scoreboardCoverage() {
+    var C = R.scoreboardCoverage;
+    if (!C || !(C.included || []).length) return "";
+    var badge = C.badge || "Board";
+    return '<div class="sbc" id="scoreboard-coverage" data-rv><h4 class="sbc-h">' + icon("board", "vi vi-s") + esc(C.title) +
+      '<span class="vchip vchip-pill sbc-n">' + C.included.length + ' ' + esc(badge.toLowerCase()) + 's</span></h4>' +
+      '<div class="sbc-grid">' + C.included.map(function (t) {
+        var d = '<p><span class="pp-chip">' + esc(t.tag) + '</span> <span class="pp-chip">' + esc(badge) + '</span></p>';
+        return '<div class="vt-w"><button type="button" class="sbc-t" data-pop aria-haspopup="dialog" aria-expanded="false" data-pop-title="' + esc(t.name) + '" data-excerpt="' + esc(t.tag + ' \u00b7 ' + badge) + '">' +
+          sbcArt(t.icon) + '<span class="sbc-txt"><span class="sbc-name">' + esc(t.name) + '</span><span class="sbc-tag">' + esc(t.tag) + '</span></span>' +
+          '<span class="sbc-b" aria-label="' + esc(badge) + '">' + icon("check", "vi sbc-chk") + '<span>' + esc(badge) + '</span></span></button>' + popSrc(t.name, d) + '</div>';
+      }).join("") + '</div></div>';
+  }
+
   function org(o) {
     return '<div class="og">' + orgTree(o.root, 0) + '</div>' +
       '<div class="org-support"><div class="org-support-h">' + icon("people", "vi vi-s") + esc(o.supportTitle) + '</div><div class="og-support">' +
       (o.support || []).map(function (s) { s = Object.assign({ dashed: true }, s); return keep(s) ? '<div class="og-legacy">' + orgNode(s) + '</div>' : orgTile(s); }).join("") + '</div>' +
       (o.supportNote ? '<p class="org-note">' + esc(o.supportNote) + '</p>' : "") + '</div>' +
-      (o.reviewPanel ? '<div id="rp-host">' + reviewPanel(o.reviewPanel) + '</div>' : "");
+      (o.reviewPanel ? '<div id="rp-host">' + reviewPanel(o.reviewPanel) + '</div>' : "") +
+      scoreboardCoverage();
   }
 
   /* ---------- 4b. Review panel: open seats (owner directive, voice, Dec 10, 2026, 6:17 PM CT) ----------
