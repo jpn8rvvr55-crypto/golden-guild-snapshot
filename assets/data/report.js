@@ -1285,7 +1285,6 @@ window.GG_REPORT = {
     "sub": "Tap a group. Tap any tile.",
     "allLabel": "All",
     "note": "League admins retain overriding authority.",
-    "tbdNote": "Details to come.",
     "categories": [
       {
         "id": "league",
@@ -1585,9 +1584,9 @@ window.GG_REPORT = {
           {
             "icon": "phone",
             "name": "Fan experience site",
-            "line": "Named for the package.",
+            "line": "More details soon",
             "src": "owner-named; no file",
-            "status": "Details to come"
+            "soon": true
           },
           {
             "icon": "people",
@@ -1641,9 +1640,9 @@ window.GG_REPORT = {
           {
             "icon": "dice",
             "name": "Side bets",
-            "line": "Named for the package.",
+            "line": "Details on the way",
             "src": "owner-named; no file",
-            "status": "Per due diligence"
+            "soon": true
           }
         ]
       },
@@ -1655,9 +1654,9 @@ window.GG_REPORT = {
           {
             "icon": "spark",
             "name": "Creator environment",
-            "line": "Named for the package.",
+            "line": "More to share soon",
             "src": "owner-named; no file",
-            "status": "Details to come"
+            "soon": true
           },
           {
             "icon": "film",

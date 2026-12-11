@@ -723,11 +723,10 @@
     var groups = cats.map(function (c) {
       return '<div class="ib-grp" data-ib-grp="' + esc(c.id) + '"' + (c.id === first ? "" : " hidden") + '><h4 class="ib-grp-h">' + icon(c.icon, "vi vi-s") + esc(c.name) + '</h4><div class="ib-grid">' +
         c.tiles.map(function (t, k) {
-          var tbd = t.status === "Details to come" || (/owner-named/.test(t.src || "") );
-          var d = '<p>' + esc(t.line) + '</p><p><span class="pp-chip">' + esc(c.name) + '</span>' + (t.status ? '<span class="pp-chip">' + esc(t.status) + '</span>' : '<span class="pp-chip">Included</span>') + '</p>' +
-            (tbd && I.tbdNote ? '<p>' + esc(I.tbdNote) + '</p>' : "");
+          var d = t.soon ? '<p><span class="pp-chip">' + esc(c.name) + '</span></p><p><span class="ib-soon ib-soon-pop">\u2728 ' + esc(t.line) + '</span></p>'
+            : '<p>' + esc(t.line) + '</p><p><span class="pp-chip">' + esc(c.name) + '</span>' + (t.status ? '<span class="pp-chip">' + esc(t.status) + '</span>' : '<span class="pp-chip">Included</span>') + '</p>';
           return '<div class="vt-w ib-w" style="--k:' + k + '"><button type="button" class="ib-t' + (t.status ? " ib-t-st" : "") + '" data-pop aria-haspopup="dialog" aria-expanded="false" data-pop-title="' + esc(t.name) + '" data-excerpt="' + esc(t.line) + '">' +
-            sbcArt(t.icon) + '<span class="ib-txt"><span class="ib-name">' + esc(t.name) + '</span><span class="ib-line">' + esc(t.line) + '</span>' + ibChip(t.status) + '</span></button>' + popSrc(t.name, d) + '</div>';
+            sbcArt(t.icon) + '<span class="ib-txt"><span class="ib-name">' + esc(t.name) + '</span>' + (t.soon ? '<span class="ib-soon">\u2728 ' + esc(t.line) + '</span>' : '<span class="ib-line">' + esc(t.line) + '</span>' + ibChip(t.status)) + '</span></button>' + popSrc(t.name, d) + '</div>';
         }).join("") + '</div></div>';
     }).join("");
     return '<div class="ib" id="included-franchise-benefits" data-rv><div class="ib-head"><h3 class="ib-h">' + icon("trophy", "vi ib-h-ic") + esc(I.title) + '</h3><span class="vchip vchip-pill ib-total">' + total + ' included</span></div>' +

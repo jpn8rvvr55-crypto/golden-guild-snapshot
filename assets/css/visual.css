@@ -470,3 +470,6 @@ ol.mp::before { content: ""; position: absolute; left: 29px; top: 30px; bottom: 
   .ib-g-n { grid-column: 1 / -1; grid-row: 2; font-size: 16px; overflow-wrap: normal; word-break: normal; hyphens: none; }
 }
 #sec-org .ib { background: #F4F5F7; margin-top: 26px; }
+/* Soft "coming soon" line for owner-named tiles (owner decision, voice, Dec 10, 2026, 8:46 PM CT): friendly, not a pending label. */
+.ib-soon { display: inline-flex; align-items: center; gap: 6px; margin-top: 3px; padding: 3px 12px; border-radius: 999px; font-size: 15px; font-weight: 700; line-height: 1.35;
+  background: rgba(206, 156, 69, .14); color: var(--v-gold-d); border: 1px dashed rgba(206, 156, 69, .6); }
