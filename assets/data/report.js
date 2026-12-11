@@ -1446,7 +1446,7 @@ window.GG_REPORT = {
             "icon": "note",
             "name": "Permits & inspections",
             "line": "Site approvals for each venue.",
-            "src": "golden-guild-snapshot/assets/data/report.js reviewPanel municipal",
+            "src": "golden-guild-snapshot/assets/data/report.js org municipal seat (private copy)",
             "status": "Per due diligence"
           }
         ]
@@ -1977,90 +1977,6 @@ window.GG_REPORT = {
       }
     ],
     "supportNote": "Other role slots in the register: corporate counsel, auditor, Massachusetts employment counsel, privacy counsel, registered agent, second payment approver. Every company except Holdings is unformed, and nothing is signed in a company's name before it exists.",
-    "reviewPanel": {
-      "id": "review-panel-open-seats",
-      "title": "Review panel: open seats",
-      "notice": "Taps save on this device. Say your choice to Iris to make it official on the panel.",
-      "storageKey": "gg-review-panel-seats",
-      "removedTitle": "Removed from consideration",
-      "filled": [
-        {
-          "id": "marketing",
-          "name": "Marketing (seat 41)",
-          "covers": "Brand, campaign and audience strategy.",
-          "badge": "Filled"
-        }
-      ],
-      "seats": [
-        {
-          "id": "sponsorship",
-          "name": "Sponsorship sales and partnerships",
-          "covers": "Sponsor pricing, packaging and renewals.",
-          "status": "open"
-        },
-        {
-          "id": "concessions",
-          "name": "Concessions, food and beverage, hospitality",
-          "covers": "Concession splits, suites, F&B margins.",
-          "status": "open"
-        },
-        {
-          "id": "merchandise",
-          "name": "Merchandise and brand licensing",
-          "covers": "Merch margin, licensing, fan retail.",
-          "status": "open"
-        },
-        {
-          "id": "media-rights",
-          "name": "Media rights, broadcast and streaming",
-          "covers": "Streaming, broadcast, rights packaging.",
-          "status": "open"
-        },
-        {
-          "id": "insurance",
-          "name": "Insurance and risk",
-          "covers": "Venue, event, participant and kit coverage, plus claims.",
-          "status": "open"
-        },
-        {
-          "id": "municipal",
-          "name": "Government and municipal relations, permits",
-          "covers": "City approvals, fire marshal, permits.",
-          "badge": "Per due diligence",
-          "status": "open"
-        },
-        {
-          "id": "player-development",
-          "name": "Player development, scouting and registration",
-          "covers": "Registration pipeline, rookie development, officials.",
-          "status": "open"
-        },
-        {
-          "id": "crew-staffing",
-          "name": "HR, labor and crew staffing",
-          "covers": "Game-night crew, volunteer versus employee rules, training.",
-          "status": "open"
-        },
-        {
-          "id": "youth-programs",
-          "name": "Community and youth programs",
-          "covers": "Youth leagues, schools, community partners.",
-          "status": "open"
-        },
-        {
-          "id": "arena-development",
-          "name": "Arena development",
-          "covers": "Arena-developer expertise for arena builds and retrofits.",
-          "status": "open"
-        },
-        {
-          "id": "equipment-lending",
-          "name": "Commercial lending",
-          "covers": "Commercial-lending expertise: arena and commercial real-estate mortgages, equipment financing and leasing, construction loans, franchise financing (incl. SBA 7(a)/504) and other commercial instruments. No consumer or home lending.",
-          "status": "open"
-        }
-      ]
-    },
   },
   /* ===== 3. TIMELINE: main nodes in roadmap order, plus the parked gamification side branch ===== */
   "timeline": {
