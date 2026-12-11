@@ -287,6 +287,9 @@ ol.mp::before { content: ""; position: absolute; left: 29px; top: 30px; bottom: 
 .arc-logos { display: flex; justify-content: center; gap: 18px; }
 .arc-logo { width: clamp(108px, 22vw, 180px); height: auto; aspect-ratio: 1; border-radius: 22px; border: 3px solid var(--v-gold); box-shadow: 0 16px 40px rgba(0, 0, 0, .45); background: var(--v-navy); }
 .arc-kicker { margin: 8px 0 0; font-size: 15px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--v-gold-l); }
+/* Headline under the two logos: two fixed centered lines (owner spec, voice, Dec 11, 2026, ~3:01 AM CT). padding-left equals the letter-spacing so the trailing letter-space after the last glyph does not pull each centered line left. */
+.arc-kicker { padding-left: .1em; }
+.arc-kicker .arc-kicker-l { display: block; text-wrap: balance; }
 .arc-h1 { margin: 0; font-size: clamp(42px, 9vw, 84px); line-height: 1; font-weight: 900; color: #FFFFFF; letter-spacing: -.02em; }
 .arc-h1 em { font-style: normal; color: var(--v-gold-l); }
 .arc-hero .gg-sub { margin: 0; color: #D6E0EE; }

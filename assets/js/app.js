@@ -579,7 +579,7 @@
   function partHero() {
     var m = R.meta || {}, sub = String(m.subtitle || ""), subShort = (sub.match(/^.*?\.(\s|$)/) || [sub])[0].trim();
     return '<header class="arc-hero"><div class="arc-hero-bg" data-cam="0.18" data-push="0.06" aria-hidden="true"></div>' +
-      logos("arc-logos-hero") + '<p class="arc-kicker">' + esc(m.title) + '</p><h1 class="arc-h1">Built to <em>Move Up</em></h1>' +
+      logos("arc-logos-hero") + '<p class="arc-kicker"><span class="arc-kicker-l">Golden Guild;</span><span class="arc-kicker-l">Company structure, financial snapshot, &amp; roadmap</span></p><h1 class="arc-h1">Built to <em>Move&nbsp;Up</em></h1>' +
       '<p class="gg-sub">' + esc(subShort) + '</p>' + (subShort !== sub ? infoBtn("About this snapshot", sub) : "") + ctaCards("arc-ctas-hero") + '</header>';
   }
   function partFilm() { return opener(); }
