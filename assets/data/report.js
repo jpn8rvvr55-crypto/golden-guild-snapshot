@@ -2055,8 +2055,8 @@ window.GG_REPORT = {
         },
         {
           "id": "equipment-lending",
-          "name": "Equipment lending",
-          "covers": "Equipment-lender expertise for equipment and kit lending and financing.",
+          "name": "Commercial lending",
+          "covers": "Commercial-lending expertise: arena and commercial real-estate mortgages, equipment financing and leasing, construction loans, franchise financing (incl. SBA 7(a)/504) and other commercial instruments. No consumer or home lending.",
           "status": "open"
         }
       ]
